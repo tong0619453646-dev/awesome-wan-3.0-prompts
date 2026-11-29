@@ -3,7 +3,7 @@
 <a href="https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-wan-3.0-prompts"><img src="assets/banner.jpg" alt="Awesome Wan 3.0 Prompts" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-59_official_cases-111111)](#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-85_official_cases-111111)](#menu)
 [![Try Wan 3.0 on APIKO](https://img.shields.io/badge/Try_Wan_3.0-on_APIKO-4F46E5)](https://apiko.app/models/wan3.0-text-to-video?utm_source=github&utm_medium=badge&utm_campaign=awesome-wan-3.0-prompts&utm_content=model_try)
 [![Wan 3.0 API docs](https://img.shields.io/badge/Wan_3.0-API_docs-111111)](https://apiko.app/docs/api-manual/video-series/wan3.0/wan3.0-overview?utm_source=github&utm_medium=badge&utm_campaign=awesome-wan-3.0-prompts&utm_content=docs)
 
@@ -11,6 +11,7 @@
 [![🇨🇳 简体中文](https://img.shields.io/badge/%F0%9F%87%A8%F0%9F%87%B3_%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-%E6%9F%A5%E7%9C%8B-4F46E5)](README_zh-CN.md)
 [![🇹🇼 繁體中文](https://img.shields.io/badge/%F0%9F%87%B9%F0%9F%87%BC_%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87-%E6%9F%A5%E7%9C%8B-4F46E5)](README_zh-TW.md)
 [![🇰🇷 한국어](https://img.shields.io/badge/%F0%9F%87%B0%F0%9F%87%B7_%ED%95%9C%EA%B5%AD%EC%96%B4-%EB%B3%B4%EA%B8%B0-4F46E5)](README_ko.md)
+[![🇯🇵 日本語](https://img.shields.io/badge/%F0%9F%87%AF%F0%9F%87%B5_%E6%97%A5%E6%9C%AC%E8%AA%9E-%E8%A6%8B%E3%82%8B-4F46E5)](README_ja.md)
 
 </div>
 
@@ -19,14 +20,14 @@
 <a id="introduction"></a>
 ## 🌟 Introduction
 
-**59 prompts from Alibaba's official Wan 3.0 creator handbook, each with the video it produced.**
+**85 prompts from Alibaba's official Wan 3.0 creator handbook and Model Studio prompt guide, each with the video it produced.**
 
-They are grouped by what they do, from plain text to video through image, video and audio references to editing and extending a clip. Find one close to your shot, copy it, and change only what you need. Every result and source video plays right here on GitHub.
+They are grouped by what they do, from plain text to video through image, video and audio references to editing and extending a clip. Find one close to your shot, copy it, and change only what you need.
 
 Search and filter them on [apiko.app/wan-3-0-prompts](https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-wan-3.0-prompts&utm_content=intro).
 
 > [!NOTE]
-> The Chinese prompts are the handbook's original text. The English, Traditional Chinese and Korean versions are translations; every case keeps the original under *Original prompt (Chinese)*.
+> The Chinese prompts are the official original text. The English, Traditional Chinese, Korean and Japanese versions are translations; every case keeps the original under *Original prompt (Chinese)*.
 
 <a id="quick-start"></a>
 ## 🚀 Quick start
@@ -81,7 +82,7 @@ Four ways to build a prompt, adapted from the official handbook.
 <a id="menu"></a>
 ## 📑 Menu
 
-- [🎬 Text to video](#text-to-video) (17)
+- [🎬 Text to video](#text-to-video) (19)
   - [Silent Graduate in Gown](#text-to-video-01)
   - [Desperate Call in Empty Hospital](#text-to-video-02)
   - [One-Take Idol Scandal Comedy](#text-to-video-03)
@@ -99,7 +100,9 @@ Four ways to build a prompt, adapted from the official handbook.
   - [Flying Apsara vs Vajra Warrior](#text-to-video-15)
   - [Giant Dice on Havana Streets](#text-to-video-16)
   - [Doodle Monsters Invade a Night Kitchen](#text-to-video-17)
-- [🖼️ Image reference](#image-reference) (15)
+  - [Corgi Chases Bouncing Yarn Ball](#text-to-video-18)
+  - [First-Person LEGO Brick Home Dash](#text-to-video-19)
+- [🖼️ Image reference](#image-reference) (26)
   - [Rainy Platform Goodbye](#image-reference-01)
   - [Five Headpieces Flip Card Showcase](#image-reference-02)
   - [Dragonfly-Style Micro Flyer Chase](#image-reference-03)
@@ -115,15 +118,33 @@ Four ways to build a prompt, adapted from the official handbook.
   - [Two-Model Hard-Cut Fashion Film](#image-reference-13)
   - [Neon City Orb Chase](#image-reference-14)
   - [Black Truffle Nut Crisp Showcase](#image-reference-15)
-- [🎥 Video reference](#video-reference) (3)
+  - [Chinatown Alley Shape-Shifter Brawl](#image-reference-16)
+  - [Three-Operator Game Ad PV](#image-reference-17)
+  - [Tiny Girl & Tiger Escape Carnivore Vines](#image-reference-18)
+  - [Hippo Lumei's Kitchen Dance](#image-reference-19)
+  - [FPV Flight Through Trojan Horse](#image-reference-20)
+  - [FPV Flight Through Xianxia Pavilions](#image-reference-21)
+  - [Factory Pipe Grappling Loop Fight](#image-reference-22)
+  - [Cultivation Cave Summons Dialogue](#image-reference-23)
+  - [Subject to Product Ad Video](#image-reference-24)
+  - [30s Vertical Treehouse Upgrade One-Take](#image-reference-25)
+  - [Emerald Data Particles Logo Reveal](#image-reference-26)
+- [🎥 Video reference](#video-reference) (10)
   - [Skateboard Motion, New Rider](#video-reference-01)
   - [Coffee on Rooftop, Reference Camera](#video-reference-02)
   - [Energy Effect Transfer to Person](#video-reference-03)
+  - [Clay Render to Photoreal Live-Action](#video-reference-04)
+  - [Window Rain Phone Call Lip-Sync](#video-reference-05)
+  - [Cyberpunk Chinatown Motion-Matched Fight](#video-reference-06)
+  - [Hair Dryer Exploded Diagram Motion](#video-reference-07)
+  - [MG Logo Reveal Matching Reference](#video-reference-08)
+  - [Hollywood Musical Group Dance Swap](#video-reference-09)
+  - [White Cyclorama Phone-Shot Dance Copy](#video-reference-10)
 - [🎵 Audio reference](#audio-reference) (3)
   - [Gym Buddies Plan Their Workout](#audio-reference-01)
   - [Idol Dance to Audio Beat](#audio-reference-02)
   - [Man on Phone by the Window](#audio-reference-03)
-- [✂️ Video editing](#video-edit) (15)
+- [✂️ Video editing](#video-edit) (18)
   - [Pool Clutter Removal](#video-edit-01)
   - [Add Vase to Wooden Table](#video-edit-02)
   - [Remove Man on the Left](#video-edit-03)
@@ -139,26 +160,32 @@ Four ways to build a prompt, adapted from the official handbook.
   - [Swap Line to English Dialogue](#video-edit-13)
   - [Reference Hats and Denim Shirt](#video-edit-14)
   - [Man Picks Up Guitar and Plays](#video-edit-15)
+  - [Skateboard Motion, New Rider Swap](#video-edit-16)
+  - [Claymation Style Video Restyle](#video-edit-17)
+  - [Rewrite Story: Man Plays Guitar](#video-edit-18)
 - [⏩ Video extension](#video-extend) (3)
   - [Teahouse Shipment Negotiation](#video-extend-01)
   - [Waltz Invitation in Ballroom](#video-extend-02)
   - [Snowy Path Smile, Both Ways](#video-extend-03)
-- [🎞️ First and last frame](#first-last-frame) (3)
+- [🎞️ First and last frame](#first-last-frame) (6)
   - [Ink Swordsman in Bamboo Grove](#first-last-frame-01)
   - [Woman in Straw Hat Remembers](#first-last-frame-02)
   - [West Lake Water Goddess](#first-last-frame-03)
+  - [Ink-Wash Bamboo Duel](#first-last-frame-04)
+  - [35mm Rose Garden to Rainy Car](#first-last-frame-05)
+  - [Steampunk Snow Village Builder](#first-last-frame-06)
 - [❓ FAQ](#faq)
 - [🔗 Related](#related)
 
 <a id="text-to-video"></a>
 ## 🎬 Text to video
 
-> Whole clips written from a text prompt alone, up to 30 seconds and several shots long. · 17 cases
+> Whole clips written from a text prompt alone, up to 30 seconds and several shots long. · 19 cases
 
 <a id="text-to-video-01"></a>
 ### 1. Silent Graduate in Gown
 
-`wan3.0-text-to-video` · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=text-to-video-01#text-to-video-01)** · [Handbook](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-text-to-video` · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=text-to-video-01#text-to-video-01)** · [Official source](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 One close-up with handheld breathing; her gaze shifts from the camera to her hands, shot in natural light.
 
@@ -185,7 +212,7 @@ This is a frontal close-up shot, mainly showing the head and upper body of a you
 <a id="text-to-video-02"></a>
 ### 2. Desperate Call in Empty Hospital
 
-`wan3.0-text-to-video` · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=text-to-video-02#text-to-video-02)** · [Handbook](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-text-to-video` · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=text-to-video-02#text-to-video-02)** · [Official source](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 Dolly-back tracking shot with running footsteps and cries; cold green grade and quiet corridor build dread.
 
@@ -212,7 +239,7 @@ A modern suspense cinematic long take with a strong pale-green filter that creat
 <a id="text-to-video-03"></a>
 ### 3. One-Take Idol Scandal Comedy
 
-`wan3.0-text-to-video` · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=text-to-video-03#text-to-video-03)** · [Handbook](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-text-to-video` · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=text-to-video-03#text-to-video-03)** · [Official source](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 Fast pans switch between director and actor in one take, with expression flips and staged dialogue beats.
 
@@ -247,7 +274,7 @@ Handheld one-take shot, close-up. At the start, the camera shoots the director. 
 <a id="text-to-video-04"></a>
 ### 4. Cart Crashes Into Billboard
 
-`wan3.0-text-to-video` · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=text-to-video-04#text-to-video-04)** · [Handbook](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-text-to-video` · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=text-to-video-04#text-to-video-04)** · [Official source](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 Four timed segments in one continuous take: a boy rides a shopping cart into a billboard's flat world.
 
@@ -302,7 +329,7 @@ No cut. The lens descends smoothly to the street directly beneath the billboard,
 <a id="text-to-video-05"></a>
 ### 5. Skeleton Soldier Finds a Flower
 
-`wan3.0-text-to-video` · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=text-to-video-05#text-to-video-05)** · [Handbook](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-text-to-video` · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=text-to-video-05#text-to-video-05)** · [Official source](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 Seven timed segments trace a skeletal machine soldier that defies orders to shelter a sprouting flower.
 
@@ -641,7 +668,7 @@ GERMINATION COMPLETE
 <a id="text-to-video-06"></a>
 ### 6. Sea Monster Breaks the Storm
 
-`wan3.0-text-to-video` · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=text-to-video-06#text-to-video-06)** · [Handbook](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-text-to-video` · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=text-to-video-06#text-to-video-06)** · [Official source](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 Ten storyboard shots follow a storm-tossed fishing boat as a giant kaiju-style sea monster rises from the depths.
 
@@ -690,7 +717,7 @@ The score follows the style of a Hollywood disaster monster film. The opening bu
 <a id="text-to-video-07"></a>
 ### 7. Cowgirl Refuels Her Horse
 
-`wan3.0-text-to-video` · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=text-to-video-07#text-to-video-07)** · [Handbook](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-text-to-video` · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=text-to-video-07#text-to-video-07)** · [Official source](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 Calm static wides meet sudden extreme close-ups as a pump nozzle spews grass, turning the absurd reveal into comedy.
 
@@ -790,7 +817,7 @@ The frame freezes on his face, full of doubt about life. The film ends in absurd
 <a id="text-to-video-08"></a>
 ### 8. Explorer and the Glowing Giant Plant
 
-`wan3.0-text-to-video` · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=text-to-video-08#text-to-video-08)** · [Handbook](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-text-to-video` · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=text-to-video-08#text-to-video-08)** · [Official source](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 Four shots move from cautious approach to awe as a huge translucent plant rises from a glowing lake.
 
@@ -817,7 +844,7 @@ A 3D animated fantasy short with four camera setups, moving from cautious approa
 <a id="text-to-video-09"></a>
 ### 9. White-Dress Girl at the Cliff
 
-`wan3.0-text-to-video` · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=text-to-video-09#text-to-video-09)** · [Handbook](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-text-to-video` · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=text-to-video-09#text-to-video-09)** · [Official source](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 Backlit sky shifts from deep blue to orange as a slow-motion leap blooms her torn dress like a flower.
 
@@ -848,7 +875,7 @@ The shot opens on an extreme long shot: the character's figure looks especially 
 <a id="text-to-video-10"></a>
 ### 10. Exhausted Boxer Keeps Punching
 
-`wan3.0-text-to-video` · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=text-to-video-10#text-to-video-10)** · [Handbook](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-text-to-video` · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=text-to-video-10#text-to-video-10)** · [Official source](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 Continuous punches on a heavy bag show recoil and a sweaty, pained face, hinting he is struggling.
 
@@ -875,7 +902,7 @@ A 2D animation with a Japanese sports-anime texture, 30 seconds. In a boxing tra
 <a id="text-to-video-11"></a>
 ### 11. Cold Smile Before the Void
 
-`wan3.0-text-to-video` · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=text-to-video-11#text-to-video-11)** · [Handbook](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-text-to-video` · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=text-to-video-11#text-to-video-11)** · [Official source](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 Single shot slowly rises as a dark-fantasy villain speaks English lines while a palm nebula bursts apart.
 
@@ -910,7 +937,7 @@ Accompanied by void-resonance sound effects and the sound of energy rupturing, t
 <a id="text-to-video-12"></a>
 ### 12. UFO Abducts a Farm Cow
 
-`wan3.0-text-to-video` · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=text-to-video-12#text-to-video-12)** · [Handbook](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-text-to-video` · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=text-to-video-12#text-to-video-12)** · [Official source](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 Cold painterly farm scene: a UFO's green beam lifts a cow while a boy watches from an upstairs window.
 
@@ -937,7 +964,7 @@ A hand-painted style animation with oil-painting brushstrokes and a cool color t
 <a id="text-to-video-13"></a>
 ### 13. Five-Member Monochrome Dance Showpiece
 
-`wan3.0-text-to-video` · 25s · 16:9 · **[▶ Run on APIKO](https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=text-to-video-13#text-to-video-13)** · [Handbook](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-text-to-video` · 25s · 16:9 · **[▶ Run on APIKO](https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=text-to-video-13#text-to-video-13)** · [Official source](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 Five dancers in monochrome hard light hit each beat, with cuts between wide fan formations and slow-motion close-ups.
 
@@ -964,7 +991,7 @@ MV概念风的五人韩国女团硬核大片舞段，纯黑与纯白无缝影棚
 <a id="text-to-video-14"></a>
 ### 14. Plush Space Escape from a Whale
 
-`wan3.0-text-to-video` · 20s · 16:9 · **[▶ Run on APIKO](https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=text-to-video-14#text-to-video-14)** · [Handbook](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-text-to-video` · 20s · 16:9 · **[▶ Run on APIKO](https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=text-to-video-14#text-to-video-14)** · [Official source](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 A plush spaceship flown by three toy animals escapes a giant plush whale through a button asteroid belt across eight timed segments.
 
@@ -1149,7 +1176,7 @@ The ship flies past above the frame toward a colorful button sun, and the clip e
 <a id="text-to-video-15"></a>
 ### 15. Flying Apsara vs Vajra Warrior
 
-`wan3.0-text-to-video` · 18s · 16:9 · **[▶ Run on APIKO](https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=text-to-video-15#text-to-video-15)** · [Handbook](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-text-to-video` · 18s · 16:9 · **[▶ Run on APIKO](https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=text-to-video-15#text-to-video-15)** · [Official source](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 A one-take, Dunhuang-style duel in a golden light column: an apsara dancer and a vajra warrior clash over four timed segments.
 
@@ -1200,7 +1227,7 @@ Do not copy the same character. The apsara dancer and the vajra warrior must hav
 <a id="text-to-video-16"></a>
 ### 16. Giant Dice on Havana Streets
 
-`wan3.0-text-to-video` · 25s · 9:16 · **[▶ Run on APIKO](https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=text-to-video-16#text-to-video-16)** · [Handbook](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-text-to-video` · 25s · 9:16 · **[▶ Run on APIKO](https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=text-to-video-16#text-to-video-16)** · [Official source](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 A 25-second vertical fashion film fades from black-and-white to color as a model kicks a giant dice, ending in yellow doodles.
 
@@ -1895,7 +1922,7 @@ summer fashion film in colorful Havana streets, Caribbean old town editorial, yo
 <a id="text-to-video-17"></a>
 ### 17. Doodle Monsters Invade a Night Kitchen
 
-`wan3.0-text-to-video` · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=text-to-video-17#text-to-video-17)** · [Handbook](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-text-to-video` · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=text-to-video-17#text-to-video-17)** · [Official source](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 First-person night-home footage where crude crayon doodles appear: a star, butterflies, a squid, and a burger monster.
 
@@ -2172,15 +2199,86 @@ MG动画不能使用光滑贝塞尔曲线、均匀描边、纯净矢量填色、
 
 </details>
 
+<a id="text-to-video-18"></a>
+### 18. Corgi Chases Bouncing Yarn Ball
+
+`wan3.0-text-to-video` · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=text-to-video-18#text-to-video-18)** · [Official source](https://help.aliyun.com/zh/model-studio/wan3-video-generation-prompt-guide)
+
+15s Pixar-style 3D short: a fluffy corgi excitedly chases a sneaky yarn ball on a black backdrop until it bonks his face.
+
+<table>
+<tr><th>Output</th></tr>
+<tr><td align="center"><a href="https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=text-to-video-18#text-to-video-18"><img src="https://media.apiko.app/prompts/wan-3-0/text-to-video-18-out.webp" width="640" alt="Corgi Chases Bouncing Yarn Ball"></a></td></tr>
+</table>
+
+**Prompt:**
+
+```text
+[Style / Lighting / Mood] 3D Pixar/Disney animated feature look, hyper-realistic plush fur rendering with soft fluffy hair detail, gentle warm key light + subtle side-backlight, delicate highlight-to-shadow gradation, clean crisp frame, minimalist pure black background isolating the subject, saturated warm palette, cozy healing mood, comedic contrast, adorable expressive character faces, natural emotional progression, 8K ultra-HD, cinematic detail, stylized CG rendering in the spirit of The Secret Life of Pets and Zootopia, no text or watermarks, pure visuals.
+[00:00–00:02 Medium Close-Up] A short-legged corgi sits on a wooden floor with a plump round rump, tail wagging furiously, grinning happily with pure excitement as he stares intently at a colorful yarn ball rolling ahead; warm light hits his fluffy orange-and-white fur with a soft rim glow along the fuzzy edges.
+[00:02–00:04 Close-Up] The corgi leans his muzzle close to snatch the yarn ball, when the ball suddenly veers and slips away; the corgi tilts his head and squints in utter confusion, bright dark eyes reflecting the yarn ball as soft highlights shimmer on its threads.
+[00:04–00:07 Fast Cuts] The corgi repeatedly pounces, snaps, and paws at it and misses every time as the ball rolls and dodges endlessly; the corgi shifts from puzzled to frustrated and annoyed, his wagging tail turning into a stiff twitch while warm lighting wobbles slightly with his lunges to heighten the comedic rhythm.
+[00:07–00:10 Tempo Speeds Up] The corgi tiptoe-pounces and darts back and forth in pursuit, stubby legs bobbing rapidly as he runs and his round rump jiggling along, while the bouncy yarn ball keeps switching directions in exaggerated escapes as light outlines his plump silhouette.
+[00:10–00:12 Slow Motion] The corgi pins the yarn ball firmly under his front paws—only for the ball to wiggle free and slip out a split second later; he lunges into empty air and flops flat onto the floor, chin drooping onto his paws in total defeat and disappointment, slow motion highlighting his plush fur and softened warm glow.
+[00:12–00:15 Climax] The corgi hops and paws the floor on the spot as the yarn ball bounces right up, splats onto his face, and slides down; the corgi freezes in wide-eyed stunned shock, then his face crumples and his ears flop down in total melodramatic despair—holding on his pitiful little face bathed in warm highlights, hilarious and heartwarming.
+
+```
+
+<details>
+<summary>Original prompt (Chinese)</summary>
+
+```text
+【风格/光影/氛围】3D皮克斯/迪士尼动画电影质感，超写实毛绒材质渲染，蓬松柔软的毛发细节，柔和暖调主光+轻微侧逆光，细腻高光与阴影过渡，干净通透的画面，极简黑背景突出主体，高饱和度暖色调，治愈温馨氛围，搞笑反差萌，可爱软萌的角色表情，情绪递进自然，8K超清，电影级细节，卡通渲染，《爱宠大机密》《疯狂动物城》风格，无文字水印，纯画面【00:00-00:02 中近景】短腿柯基蹲坐在木质地板上，屁股墩儿圆滚滚，尾巴疯狂摇摆，咧嘴开心，满脸兴奋期待，紧盯前方滚动的彩色毛线球，暖光打在它蓬松的橙白毛发上，绒毛边缘有柔和的高光。【00:02-00:04 特写】柯基嘴巴凑近想要叼住毛线球，球突然转向滑开，柯基歪头眯眼，满脸不解疑惑，黑亮的眼睛里映出毛线球的影子，光影在毛线球表面形成柔和的反光。【00:04-00:07 快剪】柯基反复扑咬、扒拉接连失败，毛线球滚来滚去不停躲闪，柯基从疑惑变得焦躁恼火，尾巴从摇摆变成僵硬地晃，暖调光影随扑咬动作轻微晃动，强化搞笑节奏【00:07-00:10 节奏加快】柯基踮脚猛扑、来回追击，小短腿跑起来一颠一颠，屁股墩儿跟着晃动，毛线球弹性十足不断变向夸张逃脱，光影勾勒出柯基圆滚滚的身体轮廓。【00:10-00:12 慢动作】柯基前爪稳稳按住毛线球，转瞬球体挣脱溜走，柯基扑空，趴在地上，脑袋耷拉在爪子上，满脸挫败失望，慢镜头下毛发的蓬松质感和光影的柔化效果更显温馨。【00:12-00:15 高潮】柯基原地蹦跳扒地，毛线球弹起糊在它脸上再滑落，柯基先是一脸呆滞震惊，眼睛瞪得大大的，随即垮下脸，耳朵耷拉下来，最终崩溃定格暖调高光打在它委屈的小脸上，搞笑又治愈。\n
+```
+
+</details>
+
+<a id="text-to-video-19"></a>
+### 19. First-Person LEGO Brick Home Dash
+
+`wan3.0-text-to-video` · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=text-to-video-19#text-to-video-19)** · [Official source](https://help.aliyun.com/zh/model-studio/wan3-video-generation-prompt-guide)
+
+15s hyper-real macro FPV dash from a LEGO brick's eyes through giant keyboards, mugs, and footsteps with pure SFX.
+
+<table>
+<tr><th>Output</th></tr>
+<tr><td align="center"><a href="https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=text-to-video-19#text-to-video-19"><img src="https://media.apiko.app/prompts/wan-3-0/text-to-video-19-out.webp" width="640" alt="First-Person LEGO Brick Home Dash"></a></td></tr>
+</table>
+
+**Prompt:**
+
+```text
+Core concept: Cinematic hyper-realism, first-person LEGO-brick perspective, single unbroken one-take glide, hardcore adventure with a crisp cool-toned texture, zero dialogue and zero BGM—only high-fidelity ambient sound effects, 15 seconds of high-speed thrilling hazard dodging emphasizing LEGO plastic sheen and extreme scale contrast.
+Visuals: A LEGO brick's POV plunging into a giant human home environment where floor = wilderness, desk = plateau, books = sheer cliffs, water mug = skyscraper tower, keyboard = towering mechanical array; human hands and footsteps bring intense looming pressure, zero cartoon styling, grounded in household spatial logic.
+Storyboard (15 seconds):
+0–2s: Miniature low-altitude POV catapulting out from the floor/desk edge, skimming at ground level at blistering speed with ultra-wide lens exaggerating scale contrast and pulling the viewer straight into the micro adventure.
+2–5s: High-speed weave brushing past loose LEGO bricks, books, pens, keyboard, and mug, dodging looming hand shadows with low skims, dives, and tight gap threads in extreme obstacle avoidance.
+5–8s: High-stakes run sliding toward the sofa, threading chair legs, launching off book-page cliffs, and narrowly dodging a water mug and thunderous human footsteps as pace accelerates and danger peaks.
+8–11s: Bursting into an active human zone—evading typing fingers, flipping book pages, and reaching for a drink as keyboard clatter roars like machinery and turning pages whip like gale-force winds through razor-thin escapes.
+11–13s: Breaking clear of danger into a half-built LEGO set and loose-parts zone; tension briefly eases, anchoring the LEGO-world identity.
+13–15s: Rapid vertical pull-up locking onto the completed LEGO build with the giant home looming softly behind it, delivering a sharp, memorable finale.
+Audio: Zero BGM; opening wind-shear and plastic scraping sounds; mid-section roaring keyboard clicks, rushing paper, heavy footsteps, and surface vibrations; closing plastic stud-click snaps and faint wind, magnifying the scale contrast.
+
+```
+
+<details>
+<summary>Original prompt (Chinese)</summary>
+
+```text
+核心：电影级超写实，第一人称乐高颗粒视角，一镜到底丝滑穿梭，硬核冒险、冷峻质感，无台词无 BGM，仅高保真环境音，15 秒全程高速惊险避险，放大乐高塑料质感与尺度反差。\n画面：乐高颗粒视角闯入巨型人类家居场景，地板 = 荒野、桌面 = 荒原、书本 = 山崖、水杯 = 摩天塔、键盘 = 机械群，手掌 / 脚步带来强压迫感，无卡通感，贴合家居逻辑。\n分镜（15 秒）\n0-2s：微缩低空视角，从地板 / 桌面边缘弹射冲出，贴地狂飙，超广角强化尺度反差，快速代入微型冒险。\n2-5s：高速穿越，擦过乐高零件、书本、笔、键盘、水杯，躲避手掌阴影，贴地 / 俯冲 / 钻缝，极限避障。\n5-8s：高风险穿梭，滑向沙发、穿椅腿、冲书页断崖、躲水杯 / 人类脚步，节奏加快，险境拉满。\n8-11s：闯入人类活动区，躲避打字、翻书、饮水动作，键盘轰鸣、翻书如狂风，极限避险穿梭。\n11-13s：冲出险境，进入乐高半成品 / 零件区，氛围短暂舒缓，明确乐高视角。\n13-15s：急速拉升定格乐高成品，背景留巨型家居残影，收尾犀利有记忆点。\n音效：无 BGM，开场风切 / 塑料摩擦声；中段键盘 / 纸张 / 脚步 / 震动声；后半段塑料卡扣 / 微弱风声，放大尺度反差。\n
+```
+
+</details>
+
 <a id="image-reference"></a>
 ## 🖼️ Image reference
 
-> Keep a character, product or style from up to ten pictures by calling them Image1, Image2 and so on. · 15 cases
+> Keep a character, product or style from up to ten pictures by calling them Image1, Image2 and so on. · 26 cases
 
 <a id="image-reference-01"></a>
-### 18. Rainy Platform Goodbye
+### 20. Rainy Platform Goodbye
 
-`wan3.0-reference-video` · 20s · 16:9 · **[▶ Run on APIKO](https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-01#image-reference-01)** · [Handbook](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-reference-video` · 20s · 16:9 · **[▶ Run on APIKO](https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-01#image-reference-01)** · [Official source](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 One storyboard reference drives six shots of a rainy platform parting, ending with a note and a train's headlights.
 
@@ -2205,9 +2303,9 @@ Referencing the storyboard image @Image1, Shot 1: a wide view of a small rainy-n
 </details>
 
 <a id="image-reference-02"></a>
-### 19. Five Headpieces Flip Card Showcase
+### 21. Five Headpieces Flip Card Showcase
 
-`wan3.0-reference-video` · 10s · 16:9 · **[▶ Run on APIKO](https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-02#image-reference-02)** · [Handbook](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-reference-video` · 10s · 16:9 · **[▶ Run on APIKO](https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-02#image-reference-02)** · [Official source](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 Five reference portraits flip like cards on a fixed frame, each pausing to show its traditional headpiece details.
 
@@ -2348,9 +2446,9 @@ Do not let characters walk around, do not let characters drift by scaling, do no
 </details>
 
 <a id="image-reference-03"></a>
-### 20. Dragonfly-Style Micro Flyer Chase
+### 22. Dragonfly-Style Micro Flyer Chase
 
-`wan3.0-reference-video` · 10s · 16:9 · **[▶ Run on APIKO](https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-03#image-reference-03)** · [Handbook](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-reference-video` · 10s · 16:9 · **[▶ Run on APIKO](https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-03#image-reference-03)** · [Official source](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 Single continuous shot in a toy room: a micro flyer darts like a dragonfly, hover-burst-stop, down to an underwater space.
 
@@ -2802,9 +2900,9 @@ The whole piece keeps the same continuous shot, with no hard cuts. Keep the char
 </details>
 
 <a id="image-reference-04"></a>
-### 21. Two Cats, Four Absurd Scenes
+### 23. Two Cats, Four Absurd Scenes
 
-`wan3.0-reference-video` · 20s · 16:9 · **[▶ Run on APIKO](https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-04#image-reference-04)** · [Handbook](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-reference-video` · 20s · 16:9 · **[▶ Run on APIKO](https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-04#image-reference-04)** · [Official source](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 Two cat references move through five timed absurd scenes, each built on symmetrical, meticulously staged framing.
 
@@ -2861,9 +2959,9 @@ Detail: the inside of the phone booth is small, and the background is a blurred 
 </details>
 
 <a id="image-reference-05"></a>
-### 22. Duel Among Reeds at Dusk
+### 24. Duel Among Reeds at Dusk
 
-`wan3.0-reference-video` · 16s · 16:9 · **[▶ Run on APIKO](https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-05#image-reference-05)** · [Handbook](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-reference-video` · 16s · 16:9 · **[▶ Run on APIKO](https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-05#image-reference-05)** · [Official source](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 Two character-card references and a lakeside reed field: a bare-hand duel follows a short exchange, with only two slow-motion beats.
 
@@ -2962,9 +3060,9 @@ Spatial choreography: build the movement path with three spatial anchors: the ed
 </details>
 
 <a id="image-reference-06"></a>
-### 23. Paper-to-UI Launch Reveal
+### 25. Paper-to-UI Launch Reveal
 
-`wan3.0-reference-video` · 9s · 16:9 · **[▶ Run on APIKO](https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-06#image-reference-06)** · [Handbook](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-reference-video` · 9s · 16:9 · **[▶ Run on APIKO](https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-06#image-reference-06)** · [Official source](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 Five reference frames chart a 9-second product launch where colored paper wipes reveal UI panels and cards.
 
@@ -3003,9 +3101,9 @@ Storyboard by the five images:
 </details>
 
 <a id="image-reference-07"></a>
-### 24. Lip Gloss Model Try-On
+### 26. Lip Gloss Model Try-On
 
-`wan3.0-reference-video` · 15s · 9:16 · **[▶ Run on APIKO](https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-07#image-reference-07)** · [Handbook](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-reference-video` · 15s · 9:16 · **[▶ Run on APIKO](https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-07#image-reference-07)** · [Official source](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 Using only one lip gloss product image, this 15-second vertical clip shows a model trying the shade.
 
@@ -3030,9 +3128,9 @@ Using only the lip gloss product image @Image1, generate a model try-on video: 1
 </details>
 
 <a id="image-reference-08"></a>
-### 25. Kindness After Closing Time
+### 27. Kindness After Closing Time
 
-`wan3.0-reference-video` · 20s · 4:3 · **[▶ Run on APIKO](https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-08#image-reference-08)** · [Handbook](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-reference-video` · 20s · 4:3 · **[▶ Run on APIKO](https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-08#image-reference-08)** · [Official source](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 One reference image drives a cel-shaded scene: a burly ramen-shop owner kneels to a stray kitten in the rain.
 
@@ -3063,9 +3161,9 @@ Shot 4: close-up on his face. The hard lines of his face loosen, the corners of 
 </details>
 
 <a id="image-reference-09"></a>
-### 26. Clay Fox's Apple Journey
+### 28. Clay Fox's Apple Journey
 
-`wan3.0-reference-video` · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-09#image-reference-09)** · [Handbook](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-reference-video` · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-09#image-reference-09)** · [Official source](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 A clay-textured fox trots through a miniature town, picks up an apple, and munches it at sunset on a wall.
 
@@ -3090,9 +3188,9 @@ Reference the aesthetic style of image 1. A clay-textured little fox stands at t
 </details>
 
 <a id="image-reference-10"></a>
-### 27. Lace Blouse at a Café Door
+### 29. Lace Blouse at a Café Door
 
-`wan3.0-reference-video` · 8s · 16:9 · **[▶ Run on APIKO](https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-10#image-reference-10)** · [Handbook](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-reference-video` · 8s · 16:9 · **[▶ Run on APIKO](https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-10#image-reference-10)** · [Official source](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 Two reference images drive a café-door sequence that shows a lace blouse's details in soft afternoon light.
 
@@ -3117,9 +3215,9 @@ The girl in image 1 puts on the off-white lace blouse from image 2, paired with 
 </details>
 
 <a id="image-reference-11"></a>
-### 28. Door to a Magic Alley
+### 30. Door to a Magic Alley
 
-`wan3.0-reference-video` · 15s · 9:16 · **[▶ Run on APIKO](https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-11#image-reference-11)** · [Handbook](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-reference-video` · 15s · 9:16 · **[▶ Run on APIKO](https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-11#image-reference-11)** · [Official source](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 Three continuous segments: a child opens a door in a modern flat and steps into a damp Gothic alley, with no hard cuts.
 
@@ -3152,9 +3250,9 @@ Segment 3 [10–15 seconds]: seamlessly continuing from the last frame of the pr
 </details>
 
 <a id="image-reference-12"></a>
-### 29. Three-Hero Game Trailer
+### 31. Three-Hero Game Trailer
 
-`wan3.0-reference-video` · 15s · 9:16 · **[▶ Run on APIKO](https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-12#image-reference-12)** · [Handbook](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-reference-video` · 15s · 9:16 · **[▶ Run on APIKO](https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-12#image-reference-12)** · [Official source](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 Three character art references drive a 15-second game ad trailer that shows skills in three segments, ending with merged particles.
 
@@ -3251,9 +3349,9 @@ Segment 3 (10–15 seconds): a group shot of the three standing side by side, sl
 </details>
 
 <a id="image-reference-13"></a>
-### 30. Two-Model Hard-Cut Fashion Film
+### 32. Two-Model Hard-Cut Fashion Film
 
-`wan3.0-reference-video` · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-13#image-reference-13)** · [Handbook](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-reference-video` · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-13#image-reference-13)** · [Official source](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 Two models cross and stand back to back in hard cuts within a white space, with slow motion and a slow zoom-out finale.
 
@@ -3304,9 +3402,9 @@ Color: a high-contrast black, white, and grey base, accented with cold metallic 
 </details>
 
 <a id="image-reference-14"></a>
-### 31. Neon City Orb Chase
+### 33. Neon City Orb Chase
 
-`wan3.0-reference-video` · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-14#image-reference-14)** · [Handbook](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-reference-video` · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-14#image-reference-14)** · [Official source](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 Two martial artists fight over one glowing orb through streets, crowds, and traffic, ending with a bus-blocked escape.
 
@@ -3403,9 +3501,9 @@ No smooth commercial camera moves, no constant side tracking, no slow motion, no
 </details>
 
 <a id="image-reference-15"></a>
-### 32. Black Truffle Nut Crisp Showcase
+### 34. Black Truffle Nut Crisp Showcase
 
-`wan3.0-reference-video` · 15s · 2:3 · **[▶ Run on APIKO](https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-15#image-reference-15)** · [Handbook](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-reference-video` · 15s · 2:3 · **[▶ Run on APIKO](https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-15#image-reference-15)** · [Official source](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 Two reference images drive a product showcase that moves from wide view to close-up, then flips to show the back label.
 
@@ -3429,15 +3527,550 @@ Shot 1: a wide view with the 脆研社 black truffle sea salt mixed nut crisp fr
 
 </details>
 
+<a id="image-reference-16"></a>
+### 35. Chinatown Alley Shape-Shifter Brawl
+
+`wan3.0-reference-video` · 28s · 16:9 · **[▶ Run on APIKO](https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-16#image-reference-16)** · [Official source](https://help.aliyun.com/zh/model-studio/wan3-video-generation-prompt-guide)
+
+8-shot, 25s Hong Kong kung fu fantasy: a woman turns into a tiger fighter to defeat a chameleon thug.
+
+<table>
+<tr><th>Image1</th><th>Image2</th><th>Image3</th><th>Image4</th><th>Image5</th><th>Image6</th><th>Image7</th><th>Output</th></tr>
+<tr><td align="center"><img src="https://media.apiko.app/prompts/wan-3-0/image-reference-16-in-img1.webp" width="150" alt="Image1"></td><td align="center"><img src="https://media.apiko.app/prompts/wan-3-0/image-reference-16-in-img2.webp" width="150" alt="Image2"></td><td align="center"><img src="https://media.apiko.app/prompts/wan-3-0/image-reference-16-in-img3.webp" width="150" alt="Image3"></td><td align="center"><img src="https://media.apiko.app/prompts/wan-3-0/image-reference-16-in-img4.webp" width="150" alt="Image4"></td><td align="center"><img src="https://media.apiko.app/prompts/wan-3-0/image-reference-16-in-img5.webp" width="150" alt="Image5"></td><td align="center"><img src="https://media.apiko.app/prompts/wan-3-0/image-reference-16-in-img6.webp" width="150" alt="Image6"></td><td align="center"><img src="https://media.apiko.app/prompts/wan-3-0/image-reference-16-in-img7.webp" width="150" alt="Image7"></td><td align="center"><a href="https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-16#image-reference-16"><img src="https://media.apiko.app/prompts/wan-3-0/image-reference-16-out.webp" width="360" alt="Chinatown Alley Shape-Shifter Brawl"></a></td></tr>
+</table>
+
+**Prompt:**
+
+```text
+Urban fantasy kung fu action movie scene in a Chinatown alley at dusk. Realistic Hong Kong cinema style, highly saturated warm yellow lantern light accented by red and green neon signs, high contrast, subtle film grain, authentic photographic texture, shifting in mood from lighthearted to tense and back to warm. Total duration 25 seconds, 8 shots, paced as lighthearted setup, sudden conflict, brief burst of action, and warm resolution. All acting and combat must feel grounded with real weight, like a major live-action Hong Kong action film—no video game CG feel, no flashy MV stunts, and no exaggerated slow-motion hero poses.
+Subject lock: little girl Image6, lollipop Image7, street thug Image4, chameleon man Image5, woman in qipao Image2, tiger woman Image3, Chinatown alley Image1.
+Setting is Chinatown alley Image1: a narrow lane lined with vertical Chinese signs and iron window grilles, red lanterns and clotheslines strung overhead, cardboard boxes and plastic crates stacked along the walls, and wet pavement reflecting puddles. The little girl is about six years old in a pink dress with twin pigtails, holding up a colorful lollipop. The thug is a tall, lanky young man with short green hair, a floral shirt, red shorts, and a swaggering walk. The woman in the qipao is in her twenties, wearing a dark blue patterned qipao with upright posture and a calm expression. Deeper in the alley the light grows dim, while warm orange-gold evening sky light filters in from the alley entrance.
+Shot 01, wide establishing tracking shot. 24mm wide-angle low camera close to the ground, slowly dollying behind the little girl. She skips along licking her lollipop, red lanterns swaying gently overhead and clothes fluttering on the line. Underneath is muffled ambient sound from the main street—distant street bustle, sizzling woks, Cantonese chatter, and bicycle bells.
+Shot 02, medium shot emerging from the alley depths. 50mm static camera with a slight Dutch angle to create unease. The thug steps out of the shadows, first as a backlit silhouette, then stepping forward two paces to reveal his face with a wicked grin locked onto the lollipop. Thug: "Hand over the candy." Street noise drops low, leaving only his footsteps and slippers scraping the ground.
+Shot 03, close-up reaction shot. 85mm telephoto shallow depth of field, blurring the background into glowing lantern bokeh. The little girl stops, pulls the lollipop close to her chest, and takes half a step back, looking startled and guarded rather than screaming in terror.
+Shot 04, entrance of the woman in the qipao. Frame-within-a-frame composition shooting into the alley from an arched side doorway. She enters from the side at an unhurried pace, her qipao hem swaying lightly, and stops half a step in front of the girl to shield her behind. Woman in qipao: "Don't bully kids." Her movement feels like an everyday casual intervention, with no slow-motion entrance and no posing.
+Shot 05, kick into the wall. Handheld tracking with a rapid whip pan allowing brief motion blur. She lands a clean front kick squarely on the thug's chest, the qipao side slit flaring in the rush of air. The camera whips along his flight path as he slams hard into the brick wall; plaster flakes off, cardboard boxes collapse with a clatter, and lanterns overhead swing wildly. Startled, the girl steps back and drops her lollipop, which rolls twice on the ground.
+Shot 06, transformation and tongue strike. Tight close-up on the thug's face: a ripple spreads upward from his neck across his skin, shifting from flesh tone to dark green and slate gray; his eyeballs swivel independently to opposite sides and his pupils narrow into vertical slits as he turns into chameleon man Image5. Camera pushes in rapidly. He opens his mouth and shoots an extraordinarily long tongue straight toward the woman. The transformation must show clear, layered skin-color ripples rather than blurring into a blob of light.
+Shot 07, transformation and close-quarters fight. She sidesteps the tongue, its tip grazing the brick wall beside her ear and chipping off brick dust. She lets out a low growl; orange-and-black tiger stripes emerge along her neck and the backs of her hands, fingernails extend into sharp claws, and her irises turn amber as she becomes tiger woman Image3. Camera slowly orbits the pair with handheld breathing shake as they trade fast, compact blows in the narrow alley—claws and whip-like tongue clashing beneath the lantern light with crisp, grounded impact. A clothesline snaps and clothes flutter down; one lantern shatters, scattering sparks across the ground.
+Shot 08, palm strike launch and finale. Extreme low-angle upward shot. The tiger woman drives a palm strike into the chameleon man's chest, sending out a visible shockwave ring and dust cloud that blasts him backward into the deep shadows at the end of the alley out of sight. She lowers her stance; tiger stripes and claws gradually fade back into the woman in the qipao. She turns, crouches to pick up the lollipop, blows dust off it, and hands it back to the girl. The girl smiles, takes the candy, and holds her hand. Camera slowly pulls back and rises slightly as the two walk together down the alley toward the warm light at the entrance, red lanterns swaying quietly overhead once more.
+Physical effects must be clearly visible throughout: dress hem and qipao skirt swaying with movement, glossy reflection on the lollipop wrapper, lanterns swinging and shattering, clothes falling from the snapped line, alley steam and floating dust, flaking wall plaster, collapsing boxes, flyers blown up by shockwaves, skin-color ripples and wet sheen on the chameleon man's tongue, emerging tiger stripes and bristling neck hair, palm-strike airwave kicking up ground dust, and neon reflections on the wet pavement. Practical lighting comes from the overhead red lanterns and flanking signs, with evening skylight from the alley entrance providing rim backlight and red-green neon dots reflecting on wet walls and puddles—mixed hard and warm light, high saturation, high contrast. Lantern shattering during the fight may cause a brief light dip, without strobing.
+No injury, bleeding, or excessive crying from the girl; no graphic or gory combat; no flicker, frame-skipping, or unprompted mid-shot cuts; no facial distortion or identity drift; no muddy light-blob transformations; no broken, sticky, or uncontrollably deforming chameleon tongue; do not turn the tiger woman into a full four-legged beast—keep a human form with tiger features; no extra fingers or misaligned limbs; no text or watermarks.
+
+```
+
+<details>
+<summary>Original prompt (Chinese)</summary>
+
+```text
+都市奇幻功夫动作片场景，傍晚时分的唐人街小巷。港味写实电影风格，高饱和暖黄灯笼光配霓虹招牌的红绿点缀，高对比，轻微胶片颗粒，真实摄影质感，情绪由轻快转为紧张、再落回温暖。全片二十五秒，八个镜头，节奏为轻快铺垫、突发冲突、短促爆发、温暖收尾。整体表演与打斗必须真实有重量感，像真实大制作的港片动作场面，不要游戏 CG 感，不要 MV 式炫技，不要英雄式夸张慢动作亮相。\n主体锁定：小女孩图6、棒棒糖图7、小流氓图4、变色龙人图5、旗袍姑娘图2、老虎人图3、唐人街小巷图1。\n场景位于唐人街小巷图1，巷道狭窄，两侧挂中文竖招牌与铁窗花，头顶横拉红灯笼与晾衣绳，墙根堆纸箱塑料筐，地面湿润有积水反光。小女孩约六岁，粉色连衣裙、两条小辫，手举彩色棒棒糖。小流氓瘦高青年，绿色短发、花衬衫、红色短裤，走路带痞气。旗袍姑娘二十余岁，深蓝色暗纹旗袍，身形挺拔神情沉静。巷子深处光线渐暗，巷口方向透进傍晚橙金色天光。\n镜头 01，全景建立跟拍。24mm 广角低机位贴近地面，摄影机在小女孩身后缓慢推轨。小女孩边走边舔棒棒糖，脚步轻快，头顶红灯笼在风里轻摇，晾衣绳衣物飘动。底层是远处主街市声、炒锅声、粤语人声与自行车铃，被巷子隔得发闷。\n镜头 02，中景巷深现身。50mm 静止机位，构图略带荷兰角制造不安。小流氓从阴影里走出，先是逆光剪影，走近两步露出脸，嘴角坏笑视线锁在棒棒糖上。小流氓：\"糖，给我。\"市声压低，只剩他的脚步和拖鞋擦地声。\n镜头 03，近景反应镜头。85mm 长焦浅景深，背景虚化成灯笼光斑。小女孩停下把棒棒糖往怀里收，往后退半步，表情是错愕与警惕，不要惊恐哭喊。\n镜头 04，旗袍姑娘出场。框中框构图，摄影机从侧面拱形门洞向巷内拍。旗袍姑娘从画面侧方走进，步子不快旗袍下摆轻摆，停在小女孩身前半步把孩子挡在身后。旗袍姑娘：\"不许欺负小孩。\"动作要像随手插进来的日常，不要慢动作亮相、不要摆造型。\n镜头 05，一脚踢墙。手持跟拍快速甩镜允许短暂运动模糊。姑娘一脚正踢小流氓胸口，旗袍开衩处被腿风扬起。摄影机随小流氓被踢飞方向甩镜跟随，他重重撞上砖墙，墙灰剥落，纸箱哗啦塌下，头顶灯笼剧烈摇晃。小女孩惊得后退，棒棒糖脱手落地滚了两圈。\n镜头 06，变身与舌击。近景特写小流氓的脸，皮肤自颈部向上泛起一层波纹，颜色由肤色转为墨绿与青灰，眼球分别向两侧转动，瞳孔竖裂，变成变色龙人图5。摄影机极速推进。他张口一条极长的舌头猛地弹出直射旗袍姑娘。变身过程要是清晰可见的逐层皮肤变色波纹，不要糊成一团光斑。\n镜头 07，变身与缠斗。姑娘侧身避过舌头，舌尖擦过耳侧墙面砖屑飞散。她低吼一声，橙黑虎纹自颈侧与手背浮现，指甲变利爪，眼瞳转为琥珀色，变成老虎人图3。摄影机沿两人缓慢环绕保持手持呼吸抖动，两人在狭窄巷内快速交手，爪影与舌鞭在灯笼光下交错，招式短促实在。晾衣绳被扯断衣物飘落，一只灯笼被打碎火光溅地。\n镜头 08，一掌打飞与收尾。极低角度仰拍。老虎人一掌拍在变色龙人胸口，掌风激起一圈可见气浪与尘土，变色龙人向后倒飞出去撞进巷尾阴影里不见踪影。老虎人收势站定，虎纹与利爪缓缓褪去恢复旗袍姑娘的模样。她转身蹲下拾起地上的棒棒糖，吹了吹递还给小女孩。小女孩笑起来接过糖牵住她的手。摄影机缓慢拉远并轻微升高，两人背影沿小巷走向巷口暖光，红灯笼在头顶重新安静地摇晃。\n全片物理效果需清晰可见：裙摆与旗袍下摆随动作摆动、棒棒糖糖纸反光、红灯笼摇晃与碎裂、晾衣绳衣物飘落、巷内蒸汽与浮尘、墙灰剥落、纸箱塌落、传单纸片被气浪掀飞、变色龙人皮肤变色波纹与舌面湿润反光、老虎人虎纹浮现与颈侧毛发竖起、掌风气浪与地面尘土扬起、湿地面上的霓虹倒影。光线以头顶红灯笼与两侧招牌作实景光源，巷口傍晚天光作逆光轮廓，招牌霓虹的红绿光斑点缀在湿墙与地面积水上，硬光与暖光混合，高饱和高对比。打斗段落可让灯笼碎裂造成短暂光线跳变，但不要频闪。\n不要小女孩受伤、流血或过度惊恐哭喊；不要血腥残暴打斗细节；不要画面闪烁抖动跳帧或中途自行插入剪辑点；不要人脸扭曲变形或身份漂移；不要变身过程糊成一团光斑；不要变色龙人舌头断裂粘连或形变失控；不要老虎人变成全身四足兽形，须保持人形加虎化特征；不要多余手指与肢体错位；不要文字与水印。\n
+```
+
+</details>
+
+<a id="image-reference-17"></a>
+### 36. Three-Operator Game Ad PV
+
+`wan3.0-reference-video` · 15s · 9:16 · **[▶ Run on APIKO](https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-17#image-reference-17)** · [Official source](https://help.aliyun.com/zh/model-studio/wan3-video-generation-prompt-guide)
+
+15s character promo with 3 operators: individual entrances, elemental skill cuts, and lip-synced lines.
+
+<table>
+<tr><th>Image1</th><th>Image2</th><th>Image3</th><th>Output</th></tr>
+<tr><td align="center"><img src="https://media.apiko.app/prompts/wan-3-0/image-reference-17-in-img1.webp" width="220" alt="Image1"></td><td align="center"><img src="https://media.apiko.app/prompts/wan-3-0/image-reference-17-in-img2.webp" width="220" alt="Image2"></td><td align="center"><img src="https://media.apiko.app/prompts/wan-3-0/image-reference-17-in-img3.webp" width="220" alt="Image3"></td><td align="center"><a href="https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-17#image-reference-17"><img src="https://media.apiko.app/prompts/wan-3-0/image-reference-17-out.webp" width="360" alt="Three-Operator Game Ad PV"></a></td></tr>
+</table>
+
+**Prompt:**
+
+```text
+[Video Type] Game user-acquisition character PV showcase
+[Duration] 15 seconds
+[Reference Assets] Three operator character portraits: Red-fox dual-gunner Feishou Image1, human alchemist Ziluo Image2, tiger-striped beastman mage Tingyue Image3
+[Shot Structure]
+Segment 1 (0–3s): Sequential close-up entrances emerging from shadow, surrounded by signature elemental particles (Feishou Image1 foxfire phantom flames, Tingyue Image3 thunder-eagle sorcery, Ziluo Image2 alchemical essence); camera slowly pushes in onto their faces, expressions conveying each character's trait (Feishou Image1 sharp glance back, Tingyue Image3 composed stare, Ziluo Image2 knowing smile).
+Segment 2 (3–10s): Dynamic skill showcase shots with fast cuts:
+- Feishou Image1: crouches sideways and rapid-fires dual flintlock long guns; mint-gold foxfire bursts from the muzzles and condenses into three fox-shadow clones darting forward to strike, paired with gunfire SFX and foxfire particle VFX.
+- Tingyue Image3: raises his magic staff diagonally to summon a golden eagle soaring aloft; dark-green bronze lightning erupts from the staff tip to overwhelm enemies, paired with thunder SFX and lightning particle VFX.
+- Ziluo Image2: lifts a brass balance scale high in one hand as violet essence liquid flows from her fingertips, condensing into fluid clones orbiting around her, paired with surging essence SFX and translucent violet particle VFX.
+Camera pans and follows each elemental trajectory as the characters strike dynamic combat poses with focused battle expressions.
+Segment 3 (10–15s): Group shot of all three standing side by side, slowly pulling from wide to medium as their signature elements merge behind them (blended cloud of foxfire + thunder eagle + alchemical essence), color palette shifting through mint gold + dark-green bronze + violet; each shows their signature expression while their names flash sequentially.
+[Expressions & Dialogue]
+- Feishou Image1: sharp glance back with a keen edge, playful yet resolute gaze; lip-synced line: "Beneath the trigger, none escape."
+- Tingyue Image3: composed gaze with quiet authority, eyes sharp as an eagle; lip-synced line: "Where the sky-eagle flies, thunder follows."
+- Ziluo Image2: knowing smile with subtle mystery, warm yet serene eyes; lip-synced line: "Everything has an equal price, even fate."
+[Visual Style] Dark tone + high contrast; mint gold for Feishou, dark-green bronze for Tingyue, violet for Ziluo; foxfire, thunder-eagle, and essence particles merging together; game logo reveal, flashing character names, skill callout labels; background transitioning from shadow -> combat arena -> high-altitude thunderclouds.
+
+```
+
+<details>
+<summary>Original prompt (Chinese)</summary>
+
+```text
+【视频类型】游戏买量角色 PV 展示视频\n【视频时长】15 秒\n【参考素材】三张干员角色立绘图：赤狐双枪枪手·绯狩图1、人类炼金学者·紫珞图2、虎纹兽人法师·霆岳图3\n【镜头结构】\n第 1 段（0-3 秒）：三人依次登场特写镜头，从暗影中显现，专属元素粒子环绕（绯狩图1狐火幻焰、霆岳图3雷雕术法、紫珞图2炼金精华），镜头缓缓推进聚焦面部，表情展现角色特质（绯狩图1机敏回眸、霆岳图3沉稳凝视、紫珞图2知性微笑）\n第 2 段（3-10 秒）：技能展示动态镜头，快速转场切换\n- 绯狩图1：侧身低伏、双手燧发长枪连射，薄荷金色狐火自枪口迸发凝成三道狐影分身穿梭突袭，枪鸣音效 + 狐火粒子特效\n- 霆岳图3：斜举魔法长杖引金雕振翅腾空，墨绿古铜色雷霆自杖端爆发席卷震慑敌方，雷鸣音效 + 雷光粒子特效\n- 紫珞图2：单手高举黄铜天平、指尖涌出紫罗兰色精华液流，凝成流形复制体环绕，精华涌动音效 + 紫光透明粒子特效\n镜头跟随元素轨迹摇动，角色动作姿势动态展现，表情专注战斗状态\n第 3 段（10-15 秒）：三人并肩站立群像镜头，从全景缓慢拉近至中景，三人专属元素在身后交汇融合（狐火 + 雷雕 + 精华混合粒子云），色调渐变（薄荷金 + 墨绿古铜 + 紫罗兰），三人各自展现角色特质表情，三人名称依次闪现\n【表情与台词】\n- 绯狩图1：机敏回眸，略带锋锐，眼神轻佻而笃定，台词\"扳机之下，无人能逃\"口型同步\n- 霆岳图3：沉稳凝视，略带威严，眼神锐利如鹰，台词\"苍鹰所至，即是雷霆\"口型同步\n- 紫珞图2：知性微笑，略带神秘，眼神亲切沉静，台词\"万物皆可等价，包括命运\"口型同步\n【视觉风格】暗色调 + 高对比，绯狩薄荷金、霆岳墨绿古铜、紫珞紫罗兰；狐火粒子、雷雕粒子、精华粒子交汇融合；游戏 Logo 浮现、角色名称闪现、技能名称标注；暗影背景 → 战斗场景 → 高空雷云背景渐变。\n
+```
+
+</details>
+
+<a id="image-reference-18"></a>
+### 37. Tiny Girl & Tiger Escape Carnivore Vines
+
+`wan3.0-reference-video` · 19s · 16:9 · **[▶ Run on APIKO](https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-18#image-reference-18)** · [Official source](https://help.aliyun.com/zh/model-studio/wan3-video-generation-prompt-guide)
+
+15s Pixar-style 3D macro adventure: a thumb-sized girl and white cub flee erupting carnivorous vines.
+
+<table>
+<tr><th>Image1</th><th>Output</th></tr>
+<tr><td align="center"><img src="https://media.apiko.app/prompts/wan-3-0/image-reference-18-in-img1.webp" width="220" alt="Image1"></td><td align="center"><a href="https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-18#image-reference-18"><img src="https://media.apiko.app/prompts/wan-3-0/image-reference-18-out.webp" width="360" alt="Tiny Girl & Tiger Escape Carnivore Vines"></a></td></tr>
+</table>
+
+**Prompt:**
+
+```text
+0s–2s: Jib overhead shot descending slowly onto a wide view of a giant mushroom forest—red spotted mushroom caps towering like trees, ground blanketed in glowing moss and dewdrops. A thumb-sized human girl (about 8 years old, brown twin ponytails, green hooded cloak) climbs onto a mushroom cap, while her companion—an equally tiny white tiger cub (blue eyes, rounded Pixar styling)—curiously sniffs golden glowing moss at the mushroom's base in a warm, soothing atmosphere.
+2s–4.5s: Medium tracking shot as the girl gazes out from the mushroom cap, spots a shimmering patch of purple fluorescent flowers in the distance, and excitedly waves to the white tiger. The cub leaps onto her shoulder and the two slide down the curved mushroom stem, running toward the flowers with subtle motion blur.
+4.5s–7s: Low-angle upward push-in as they reach the purple flower cluster. The girl reaches out to touch a petal—suddenly the petals snap open to reveal rows of sharp teeth and a magenta maw, mutating into a giant carnivorous plant lunging at her. The girl gasps and leans back to dodge as the white tiger arches its back and roars.
+7s–9.5s: Rapidly rising aerial pull-up as the plant's roots burst through the earth into countless thorny vines glowing with purple thorns, surging rapidly across the ground to chase the girl and tiger cub, withering the moss black in their wake.
+9.5s–12s: Steadicam lateral tracking as the white tiger carries the girl on its back, weaving and leaping among collapsing giant mushrooms. Vines coil around mushroom stalks and yank them down with flying debris; the pair slips through a narrow gap as vines close in from every side.
+12s–14s: Rapid close-up push-in: the girl glances down and spots a dark little cave entrance tucked among mossy rock crevices. She grabs the white tiger and leaps inside just as purple vines seal the opening shut.
+14s–15s: Static long hold inside the pitch-black cave—only the white tiger's two blue eyes emit a soft glow in the darkness as the girl hugs the cub tightly, curled deep inside panting softly while the scraping of vines outside fades away, holding on the final frame.
+No subtitles and no spoken dialogue throughout, only ambient and action sound effects. Score matches the story arc: gentle and warm at the start, abruptly shifting to tense strings during the mutation, frantic percussion during the chase, and fading to quiet breathing and receding vine scrapes at the end. Pixar 3D animated feature quality, with every character and environment rendered in 3D CG—rounded soft 3D volumes, stylized subsurface scattering on skin, large expressive Pixar eyes, 3D-modeled hair, thick cloth with natural drape. Rich moss, dewdrops, and spore particles fill the miniature mushroom forest with strong macro depth-of-field bokeh and volumetric sunbeams piercing the mushroom caps. 8K ultra-HD, 16:9 widescreen, combining jib, aerial, Steadicam, and snap push-in camera moves. No live-action humans, no realistic skin pores, no 2D flat cel shading, no Japanese anime style, and no readable text, subtitles, or watermarks.
+
+```
+
+<details>
+<summary>Original prompt (Chinese)</summary>
+
+```text
+0s-2s：摇臂俯拍缓缓下降，巨大蘑菇森林全景——红色波点蘑菇伞高耸如大树、地面铺满发光苔藓与露珠，一个缩小到拇指大小的人类小女孩（约8岁，棕色双马尾、穿绿色连帽斗篷）正攀上一朵蘑菇伞顶，她的伙伴——一只同样迷你的白色幼虎（蓝色眼睛、圆润皮克斯造型）在蘑菇根部好奇嗅闻金色发光苔藓，氛围温暖治愈。\n2s-4.5s：中景跟拍，女孩站在蘑菇伞顶远眺，发现远处一片闪烁紫色荧光的花丛格外美丽，兴奋地朝白虎招手，白虎跳上她肩头，两人沿着弯曲的蘑菇茎滑下，奔向花丛，镜头带轻微动态模糊。\n4.5s-7s：低角度仰拍推进，两人走到紫色花丛正前方，女孩伸手想摸花瓣——花瓣猛然张开露出满嘴尖齿与紫红色内壁，变异成巨大食人花朝她扑咬，女孩惊叫后仰闪避，白虎弓背怒吼。\n7s-9.5s：航拍急速拉升，食人花根茎在地面炸裂、化为无数带紫色荧光尖刺的荆棘藤蔓，沿地面高速蔓延追赶女孩和白虎，藤蔓所过之处苔藓枯萎变黑。\n9.5s-12s：斯坦尼康侧向跟拍，白虎驮着女孩在倒塌的巨型蘑菇间穿梭跳跃，藤蔓缠上蘑菇杆猛拉、蘑菇轰然倒塌碎片飞溅，两人闪身穿过狭窄缝隙，藤蔓从四面八方包围收紧。\n12s-14s：特写急推，女孩低头发现脚下苔藓岩石缝隙间有一个暗色小山洞入口，她拽住白虎纵身跳入，洞口瞬间被紫色藤蔓封堵。\n14s-15s：洞内静止长镜，漆黑一片，只有白虎一双蓝色眼睛在黑暗中发出柔和微光，女孩抱紧白虎蜷缩在洞穴深处安静喘息，外面藤蔓摩擦声渐远，画面定格。\n全程无字幕、无人物对白，仅搭配环境音效、动作音效。配乐节奏贴合剧情，开篇轻松温暖舒缓，异变阶段骤然转为紧张不安的弦乐，逃亡阶段紧张急促打击乐，结尾回归安静仅剩呼吸声与远处藤蔓消退的摩擦声。皮克斯3D动画电影质感，全部角色与场景为三维CG渲染——角色有圆润柔和的三维体积、风格化次表面散射皮肤、大而灵动的皮克斯式眼睛、头发为三维模型、服装布料有厚度与自然垂坠；微缩蘑菇森林场景中苔藓露珠孢子粒子丰富、景深虚化强烈突出微距感，体积光穿透蘑菇伞洒下光斑。8K超高清画质，16:9横屏，摇臂+航拍+斯坦尼康+特写急推复合运镜。禁止真人实拍、禁止写实皮肤纹理、禁止2D手绘平涂、禁止日式动漫风、禁止任何可读文字字幕水印。\n
+```
+
+</details>
+
+<a id="image-reference-19"></a>
+### 38. Hippo Lumei's Kitchen Dance
+
+`wan3.0-reference-video` · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-19#image-reference-19)** · [Official source](https://help.aliyun.com/zh/model-studio/wan3-video-generation-prompt-guide)
+
+Storyboard-guided 3D cartoon hippo singing into a dish brush and dancing in a cozy kitchen.
+
+<table>
+<tr><th>Image1</th><th>Image2</th><th>Output</th></tr>
+<tr><td align="center"><img src="https://media.apiko.app/prompts/wan-3-0/image-reference-19-in-img1.webp" width="220" alt="Image1"></td><td align="center"><img src="https://media.apiko.app/prompts/wan-3-0/image-reference-19-in-img2.webp" width="220" alt="Image2"></td><td align="center"><a href="https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-19#image-reference-19"><img src="https://media.apiko.app/prompts/wan-3-0/image-reference-19-out.webp" width="360" alt="Hippo Lumei's Kitchen Dance"></a></td></tr>
+</table>
+
+**Prompt:**
+
+```text
+Use Image1 as the commercial storyboard to direct the shoot—do not render Image1 storyboard itself as a single static frame—and use Image2 as the character. Film the entire sequence of "Lumei," a yellow cartoon baby hippo wearing a lace bonnet, overalls, and a little apron, washing dishes and dancing in a kitchen (her performance is super cheerful, soft, and adorable: swaying her hips and spinning while washing dishes, lifting the dish brush like a microphone to sing, with expressive, bouncy Disney-style character animation); movements and camera motion should be natural and fluid.
+[Visual Texture] Cinematic lens, 3D rendered look, C4D render quality, Octane Render aesthetic, Pixar/Ghibli-inspired soft cute cartoon style, soft cinematic lighting, cinematic color grade, film grain, depth of field.
+[Music & SFX] [Playful child-like humming] Generate light, cheerful background music and sound effects synced with the shots and character performance: a bright celesta and marimba lead melody, splashing dishwater sounds, soft pops of soap bubbles, twinkling musical notes on spins, and a cute soft "phew~" at the end.
+```
+
+<details>
+<summary>Original prompt (Chinese)</summary>
+
+```text
+使用图1作为广告故事板进行指导拍摄，禁止将图1故事板作为单张图像生成视频，将图2作为角色，拍摄一只戴蕾丝软帽、穿背带裤系小围裙的黄色卡通小河马“噜妹”在厨房里一边洗碗一边跳舞的全过程（她的表演非常欢快软萌，一边洗碗一边扭胯旋转跳舞，把洗碗刷举起来当话筒唱歌，四肢动作夸张灵动，参考迪斯尼角色动画表演方式）；动作、运镜自然流畅
+【画面质感】电影感镜头，3D 渲染质感画面，C4D 渲染质感，Octane 渲染器渲染质感，皮克斯／吉卜力式软萌卡通，soft cinematic lighting，cinematic color grade，film grain，depth of field；
+【音乐音效】【俏皮童声哼唱】同时生成轻松欢快的背景音乐以及音效，配合镜头以及角色表演：轻快的钢片琴与马林巴主旋律、洗碗的哗哗流水声、泡泡破裂的轻响、旋转带起的音符叮咚、收尾一声软萌的“呼～”。
+```
+
+</details>
+
+<a id="image-reference-20"></a>
+### 39. FPV Flight Through Trojan Horse
+
+`wan3.0-reference-video` · 20s · 16:9 · **[▶ Run on APIKO](https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-20#image-reference-20)** · [Official source](https://help.aliyun.com/zh/model-studio/wan3-video-generation-prompt-guide)
+
+Continuous oil-painting FPV flight following path 1-5 under the Trojan horse's belly and around its head.
+
+<table>
+<tr><th>Image1</th><th>Output</th></tr>
+<tr><td align="center"><img src="https://media.apiko.app/prompts/wan-3-0/image-reference-20-in-img1.webp" width="220" alt="Image1"></td><td align="center"><a href="https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-20#image-reference-20"><img src="https://media.apiko.app/prompts/wan-3-0/image-reference-20-out.webp" width="360" alt="FPV Flight Through Trojan Horse"></a></td></tr>
+</table>
+
+**Prompt:**
+
+```text
+[Mandatory Base Visual Requirements]
+Remove every red line, numbered marker, arrow, and guide annotation completely from the final video, leaving zero text and zero watermarks. Hyper-surreal 8K classical oil-painting texture with clearly visible impasto brushstrokes and paint relief, UE5 cinematic lighting render, warm afternoon Trojan sidelight/backlight, golden-brown dust churning through light shafts. Keep the giant white wooden horse, wooden cart and wheels, taut thick hemp ropes, left Trojan stone ramparts and round arrow tower, and distant citadel architecture unchanged in design, scale, and placement. Keep human proportions natural without distortion, retaining only the existing rope-pullers and wall defenders with no extra people added; robes match the original ochre red, indigo blue, earth yellow, and off-white.
+[Core Camera Motion Rules]
+First-person FPV drone perspective, single unbroken continuous one-take flight strictly following Image1's red path 1 -> 2 -> 3 -> 4 -> 5 without skipping segments, simplifying the path, or altering the order. Launch is not a flat straight flight, but a sweeping wave arc surging up-left over the tow-rope zone before diving downward; Point 2 must physically pass through the space beneath the horse's belly—never detouring around or skimming past the side. Overall speed pacing is Fast -> Slow -> Fast.
+[Point-by-Point Breakdown]
+Segment 1 (Point 1 -> Point 2): High-speed dive-in, rising wave then steep plunge.
+Camera launches low from the right edge beside the spear tips of cheering soldiers, surges rapidly upward and left over rows of taut hemp tow ropes, skims above the distant citadel rooftops, then banks sharply downward just to the right of the horse's chest, diving past raised spears and heads as arms and banners streak past on both sides and dust tears into streaks, nose aimed straight into the shadow beneath the horse's belly.
+Segment 2 (Point 2, underbelly pass): Slipping beneath the horse's belly, abruptly decelerating.
+Camera drops ultra-low and threads between the wooden horse's four pillar-like legs through the shadow directly under its belly—overhead are carved plank seams and chisel marks, on either side are thick ropes, cart timbers, and iron-rimmed wheels, below is dust trampled by countless feet; light dims sharply except for golden rays leaking through gaps, maximizing the oppressive sense of scale.
+Segment 3 (Point 2 -> Point 3): Slow-motion overcranked upward sweep.
+Emerging from the far side of the belly near the left city wall, the camera carves a large slow-motion U-shaped upward arc behind the horse, grazing the carved grain of its tail and hind legs as the frame tilts gently upward and the massive stone ramparts and round arrow tower swell to fill the background.
+Segment 4 (Point 3 -> Point 4): Sustained slow-motion climb along the spine.
+Camera hugs the horse's spine climbing forward from back to front, gliding over wooden back seams, sculpted curling mane, and neck musculature while circling birds scatter ahead and wall defenders and distant citadel drift slowly past below.
+Segment 5 (Point 4 -> Point 5): Sudden acceleration, looping orbit around the head to finish.
+Clearing the top of the mane, the camera surges forward and whips right into a full closed orbit around the horse's head—shooting out into open sky ahead and right of the head, snapping back around in reverse, and plunging straight toward the front of the wooden horse's face before braking abruptly at the final instant.
+[Final Freeze Frame]
+Camera locks onto a tight frontal close-up directly facing the horse's head: eyes, nostrils, and chiseled mane fill the frame, golden rim backlight outlining the head against softly blurred blue sky, drifting clouds, and distant citadel.
+[Lighting & Quality Notes]
+Zero edits, zero shot splits, zero transition breaks, maintaining the subtle wide-angle distortion of a single continuous FPV lens. Warm afternoon sun shines consistently from upper right, naturally shifting exposure from bright to dim and back to bright during the underbelly pass; dust density intensifies with flight speed, while oil-paint brushwork and pigment texture remain consistent throughout without turning into plastic photorealism.
+
+```
+
+<details>
+<summary>Original prompt (Chinese)</summary>
+
+```text
+【基础画面硬性要求】\n成片完整清除所有红线、数字标号、箭头、辅助标记，画面无文字、无水印；超现实写实 8K 古典油画质感，厚涂笔触与颜料肌理清晰可辨，UE5 电影级光影渲染，古希腊午后的暖调侧逆光，金褐色尘土在光柱中翻腾弥漫；巨型白色木马、木质拖车与滚轮、绷紧的粗麻绳索、左侧特洛伊石砌城墙与圆形箭塔、远景山城建筑群全部保持原图形制、比例与位置不变；人体比例自然无畸变，只保留原生拉绳的众人与城墙上的守军，不新增多余人物，衣袍为原图的赭红、靛蓝、土黄与米白。\n【核心运镜规则】\n第一人称 FPV 穿越机视角，一镜到底，全程不间断单次连续运动，贴合图1红线 1→2→3→4→5 的完整路径飞行，不跳段、不简化轨迹、不改变先后顺序；起手段不是直线平飞，而是先向左上方扬起越过牵引绳区、再俯冲下压的一道大波浪弧线；点位 2 必须真实从木马腹部下方的空间穿过，不可绕开马身、不可从马侧掠过；整段速度分层节奏为 快 → 慢 → 快。\n【按点位分段】\n第 1 段（点位 1 → 点位 2）：高速切入突进，先扬后压的俯冲。\n镜头自画面右侧边缘、举矛欢呼者的矛尖旁低空起飞，以极高速度向左上方猛然扬起，越过一排排绷紧的牵引麻绳，拉高到远景山城建筑群的上方掠过，随后在木马前胸右侧的位置急转向下压机头，贴着人群头顶与高举的矛尖一路俯冲下坠，人群的手臂与旗帜在两侧飞速刷过，扬起的尘土被气流撕成长条，机头直取木马腹下的阴影。\n第 2 段（点位 2，穿腹而过）：钻入马腹下方，速度骤然收慢。\n镜头压到极低，从木马四条巨柱般的腿之间钻入，穿过马腹正下方的阴影空间——头顶是木马腹部的木纹拼板与凿痕，两侧是粗大的绳索、拖车的木板与铁箍滚轮，下方是被无数只脚踩踏的尘土地面，光线骤暗只剩缝隙间漏下的金色光条，尺度压迫感拉到最大。\n第 3 段（点位 2 → 点位 3）：升格慢动作，仰头急转。\n镜头从马腹另一侧钻出，在木马后方、临近左侧城墙的位置以升格慢速拉出一道大 U 形上扬弧线，掠过马尾与后腿的雕刻纹理，机身缓缓仰起，背景中石砌城墙与圆形箭塔的巨大体量随镜头抬升逐渐充满画面。\n第 4 段（点位 3 → 点位 4）：维持升格慢速，沿背脊爬升环绕。\n镜头贴着木马的背脊线由后向前缓慢爬升，逐一掠过马背的木缝、卷曲的鬃毛雕刻与颈部肌肉的起伏，天空中盘旋的飞鸟在镜头前散开，城墙上密布的守军与远景山城在下方缓慢平移退去。\n第 5 段（点位 4 → 点位 5）：骤然加速，绕头回旋收尾。\n镜头越过马鬃顶端后猛然提速，向右甩出一个绕过马头的完整闭合回旋——先冲到马头右前方的开阔天空，再急转回身反向压回，最后正对着木马的头部急速逼近，速度在最后一瞬骤停。\n【最终定格画面】\n镜头最终定格在木马头部正前方的近距离特写机位，马的眼睛、鼻孔与凿刻的鬃毛占据画面主体，逆光勾出头部轮廓的金边，背景是被虚化的蓝天、流云与远处山城。\n【光影画质补充】\n全程无剪辑、无镜头拆分、无转场断点，保持单条连续镜头的原生 FPV 广角轻微畸变质感；午后金光始终来自画面右侧偏上方，穿腹而过时经历一次由明到暗再回明的自然曝光过渡；尘土颗粒与空气中的微尘密度随速度变化而增强，油画笔触与颜料肌理在全片保持一致，不出现照片写实化的塑料质感。\n
+```
+
+</details>
+
+<a id="image-reference-21"></a>
+### 40. FPV Flight Through Xianxia Pavilions
+
+`wan3.0-reference-video` · 20s · 16:9 · **[▶ Run on APIKO](https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-21#image-reference-21)** · [Official source](https://help.aliyun.com/zh/model-studio/wan3-video-generation-prompt-guide)
+
+Continuous UE5-style xianxia FPV flight following path 1-6 through a palace hall, over a lagoon, and up a waterfall.
+
+<table>
+<tr><th>Image1</th><th>Output</th></tr>
+<tr><td align="center"><img src="https://media.apiko.app/prompts/wan-3-0/image-reference-21-in-img1.webp" width="220" alt="Image1"></td><td align="center"><a href="https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-21#image-reference-21"><img src="https://media.apiko.app/prompts/wan-3-0/image-reference-21-out.webp" width="360" alt="FPV Flight Through Xianxia Pavilions"></a></td></tr>
+</table>
+
+**Prompt:**
+
+```text
+[Mandatory Base Visual Requirements]
+Completely remove every red line, numbered marker, arrow, and guide annotation from Image1 in the final video, leaving zero text and zero watermarks. Hyper-surreal 8K Eastern xianxia mountain-and-water texture, UE5 cinematic lighting render, warm diffused golden morning sidelight/backlight, rolling seas of clouds, Tyndall light beams piercing rainforest and waterfall mist, golden dust motes and water vapor suspended in the air. Keep the blue-tiled flying eaves, crimson lacquered pillars, white stone balustrades, floating islands, and circular altar array motifs unchanged in structure and placement; keep human proportions natural without distortion, retaining only the original walking cultivators with no extra figures added.
+[Core Camera Motion Rules]
+First-person FPV drone perspective, single unbroken continuous one-take flight strictly following red path 1 -> 2 -> 3 -> 4 -> 5 -> 6 without skipping segments, simplifying the path, or changing the order; Point 2 must physically pass inside through the palace hall and exit out the other side—never detouring or skimming outside eaves. Overall speed pacing is Fast -> Slow -> Fast.
+[Point-by-Point Breakdown]
+Segment 1 (Point 1 -> Point 2): High-speed dive-in.
+Camera launches from the cliff peak at upper left, diving steeply down along the outer eaves of the tiered blue-tiled pavilions on the left, threading through gaps between flying eaves and ancient pine boughs with quick lateral banks to dodge rafters and branches, parting mist in the slipstream, aiming straight for the doorway beneath the eaves of the second-tier hall below.
+Segment 2 (Point 2, through the hall): Low entry through the interior, beginning to slow.
+Camera shoots straight through the open front doorway of the second-tier hall into the interior—crimson pillars, dim coffered ceiling, hanging drapes, and reflective bluestone floor tiles rush past both sides as interior light dims dramatically with only golden shafts slicing from side windows—then exits through the lattice doorway on the far side back into bright daylight.
+Segment 3 (Point 2 -> Point 3): Slow-motion transition.
+Upon exiting, speed slows further as the camera drops beneath the underside edge of the covered corridor bridge, gliding slowly rightward along its underside beams; overhead, cultivators with fluttering robes cross the bridge while timber joinery slides past, until the camera clears the foreground cliff edge at bottom center.
+Segment 4 (Point 3 -> Point 4): Low wide sweeping arc in sustained slow motion.
+Camera carves a sweeping rightward arc along the cliffside, skimming low over foliage and gliding across the turquoise deep pool at lower right—airwash ripples the surface and distorts cliff reflections as spray kisses the lens—then grazes the eaves and balustrade of the waterside pavilion.
+Segment 5 (Point 4 -> Point 5): Slow accelerating to fast, lateral cliff-hugging surge.
+Dropping low along the pool, the camera accelerates rightward, snapping through an S-curve whip toward the pavilion at the foot of the massive waterfall cliff on the right, bursting through dense waterfall spray and rainbow halos, and tearing past the pavilion's eaves and sheer cliff rock at escalating speed.
+Segment 6 (Point 5 -> Point 6): Sudden acceleration, vertical climb into the mountain gate.
+At the base pavilion, the camera pitches sharply upward and climbs vertically straight up the waterfall cliff and stacked sky-hanging pavilions—rock faces and gazebos plummet downward—breaking clear of the spray to rocket up-right at full throttle straight toward the backlit golden mountain gate archway, where golden light shafts gush out head-on into the lens, driving contrast sky-high.
+[Final Freeze Frame]
+Camera locks onto an upward low-angle view directly before the mountain gate archway, frame flooded by radiant golden light spilling from the portal, capturing the bracketed eaves and flanking mountain silhouettes in full with a boundless sea of clouds stretching below.
+[Lighting & Quality Notes]
+Zero edits, zero shot splits, zero transition breaks, preserving the native wide-angle distortion of one continuous FPV shot. Golden dawn light emanates consistently from the upper-right mountain gate, shifting gradually from backlight to direct head-on glare as exposure transitions naturally bright -> dim -> bright through the hall; mist, cloud vapor, and golden dust density scale up dynamically with flight speed.
+
+```
+
+<details>
+<summary>Original prompt (Chinese)</summary>
+
+```text
+【基础画面硬性要求】\n图1成片完整清除所有红线、数字标号、箭头、辅助标记，画面无文字、无水印；超现实写实 8K 东方仙侠山水质感，UE5 电影级光影渲染，金色晨曦漫射的暖调侧逆光，云海翻涌、丁达尔光柱穿透雨林与飞瀑水雾，空气中悬浮金色微尘与水汽粒子；青瓦飞檐、朱漆廊柱、白石栏板、悬空浮岛、圆形祭坛法阵纹样全部保持原图形制与位置不变；人物比例自然无畸变，只保留原生行走的修士身影，不新增多余人物。\n【核心运镜规则】\n第一人称 FPV 穿越机视角，一镜到底，全程不间断单次连续运动，贴合红线 1→2→3→4→5→6 的完整路径飞行，不跳段、不简化轨迹、不改变先后顺序；点位 2 必须真实穿过殿宇内部再穿出，不可绕行、不可只掠过外檐；整段速度分层节奏为 快 → 慢 → 快。\n【按点位分段】\n第 1 段（点位 1 → 点位 2）：高速切入突进。\n镜头自画面左上方的悬崖峰顶起飞，贴着左侧层叠的青瓦阁楼群外檐急速俯冲下压，从飞檐与古松枝叶的缝隙间穿过，机身左右快速摆动躲避檩枋与松枝，云雾被高速气流撕开，直取下方第二重殿宇的檐下门洞。\n第 2 段（点位 2，穿殿而过）：贴地钻入，速度开始收慢。\n镜头从第二重殿宇正面的敞开门洞直接钻入殿内，穿过殿宇内部空间——朱漆廊柱、幽暗藻井、悬垂帷幔与地面反光的青砖依次贴着镜头两侧飞掠，殿内光线骤暗、只有侧窗漏进的金色光条切过画面，随后从殿宇另一侧的窗棂门洞穿出，重新回到明亮的天光之中。\n第 3 段（点位 2 → 点位 3）：升格慢动作转场。\n出殿后速度进一步放缓，镜头向下沉降切到长廊桥的下沿，以慢速平移贴着廊桥底部横梁向右滑行，画面上方可见廊桥上行走的修士与飘动的衣袂，桥体木构纹理逐一掠过，随后掠出画面底部中央的前景崖体边缘。\n第 4 段（点位 3 → 点位 4）：低位大弧线掠行，维持升格慢速。\n镜头沿崖体拉出一道向右的大弧线，紧贴草木低飞，掠过右下方那片绿松石色的深潭水面，水面被气流压出涟漪并映出崖壁倒影，水雾扑上镜头，随后擦着潭边那座临水殿宇的檐角与栏板通过。\n第 5 段（点位 4 → 点位 5）：由慢转快，横向贴壁突进。\n镜头压低沿潭面向右加速，做一个 S 形回转甩身，冲向右侧巨大瀑布崖壁底部的那座殿宇，穿过飞瀑砸落激起的浓密水雾与彩虹光晕，贴着殿宇的飞檐与崖壁岩体高速通过，速度层层加码。\n第 6 段（点位 5 → 点位 6）：骤然加速，垂直爬升冲门收尾。\n镜头在崖壁底部殿宇处猛然仰头拉起，沿右侧瀑布的崖壁与层层悬空楼阁笔直向上攀升，两侧岩体与亭台向下急速退去，脱出水雾后继续向右上方全速冲向那座逆光的金色山门牌楼，金色光柱从门洞中喷涌而出正面直贯镜头，光比迅速拉爆。\n【最终定格画面】\n镜头最终定格在山门牌楼正前方仰视机位，画面被门洞中溢出的金色强光充满，牌楼的斗拱飞檐与两侧山体剪影完整收入画框，云海在下方铺展至无尽远处。\n【光影画质补充】\n全程无剪辑、无镜头拆分、无转场断点，保持单条连续镜头的原生 FPV 广角轻微畸变质感；晨曦金光始终来自画面右上方山门方向，飞行过程中光线由背光逐渐转为迎光直射，穿殿而过时经历一次由明到暗再回明的自然曝光过渡；水雾、云气、金尘的粒子密度随速度变化而增强。\n
+```
+
+</details>
+
+<a id="image-reference-22"></a>
+### 41. Factory Pipe Grappling Loop Fight
+
+`wan3.0-reference-video` · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-22#image-reference-22)** · [Official source](https://help.aliyun.com/zh/model-studio/wan3-video-generation-prompt-guide)
+
+8-shot continuous realistic grappling duel in a sunlit ruined factory, ending cleanly back on Shot 1's pose.
+
+<table>
+<tr><th>Image1</th><th>Image2</th><th>Image3</th><th>Output</th></tr>
+<tr><td align="center"><img src="https://media.apiko.app/prompts/wan-3-0/image-reference-22-in-img1.webp" width="220" alt="Image1"></td><td align="center"><img src="https://media.apiko.app/prompts/wan-3-0/image-reference-22-in-img2.webp" width="220" alt="Image2"></td><td align="center"><img src="https://media.apiko.app/prompts/wan-3-0/image-reference-22-in-img3.webp" width="220" alt="Image3"></td><td align="center"><a href="https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-22#image-reference-22"><img src="https://media.apiko.app/prompts/wan-3-0/image-reference-22-out.webp" width="360" alt="Factory Pipe Grappling Loop Fight"></a></td></tr>
+</table>
+
+**Prompt:**
+
+```text
+Lead: Image1
+Villain: Image2
+Setting: Image3 — interior of an abandoned factory in the afternoon, side-backlit rays streaming from high windows, floating dust motes, puddles and broken glass on the floor, two rusted iron pillars in mid-ground, wooden crates and empty glass bottles stacked at rear right, a rusted steel drum lying on its side to the left, and iron chains hanging from ceiling beams.
+Style: Realistic combat.
+Character dynamics: Lead is Shen Yan, a 28-year-old Chinese woman, lean and wiry with a low ponytail, wearing a slate-blue quick-dry long sleeve, dark gray cargo pants, and white hand wraps; skilled in close-range grappling, clinch throws, and joint locks, using angles, leverage, and weight transfer to overcome a strength disadvantage. Villain is Lu Feng, a 40-year-old Chinese man, tall and heavy-set in a black tank top, sand-brown cargo pants, and high-top leather boots, gripping a 60cm rusted steel pipe in his right hand; possessing overwhelming strength and mass, pressing with pipe reach and brute force. The size gap must be unmistakable throughout, and the lead must never win by trading raw power head-on.
+Choreography rule: An unbroken continuous combat chain where each shot's ending pose is the exact starting pose of the next shot; blocking positions, center-of-gravity orientation, and force vectors must carry over—no teleporting, no unmotivated position swaps, and no motions violating balance or joint range. All throws and locks must follow real jiu-jitsu and wrestling mechanics: break the opponent's base first, then apply leverage along their momentum—never superhumanly lifting or tossing a heavy opponent one-handed.
+Shot 1
+Duration: 1.4s
+Shot size: Medium close-up
+Camera angle: Eye-level
+Camera move: Slow lateral track + breathing micro-shake
+Depth of field: Medium
+Lighting: Side-backlight, high contrast, warm orange + cool cyan
+Visual description: Two meters apart, they face off across an angled shaft of sunlight. Shen Yan lowers her center of gravity in an angled fighting stance, left foot forward, wrapped hands guarding cheeks and jaw; Lu Feng stands square, right hand hanging with the rusted pipe angled toward the floor, shoulders rising and falling with each breath. Impact point: none. Shockwave: none. Medium layer: dust churning slowly in the light beam, faint breath mist visible in backlight. Destruction layer: faint ripples on a floor puddle from a slight pivot of a foot. Lens feedback: ultra-slow lateral track with subtle breathing float, sharp focus throughout.
+Music: Low sustained strings layered with a slow heartbeat sub-pulse.
+Vocals/SFX: Interlocking breathing (center), distant water drips (surround), brief scrape of the pipe tip against concrete (right channel).
+AI visual prompt: Realistic cinema, medium close-up, abandoned factory interior, Asian female fighter facing off against a tall muscular Asian man holding a steel pipe across a side-backlit sunbeam, floating dust, high-contrast warm orange and cool cyan, 8K realistic photography, cinematic lighting.
+Camera instruction: Ultra-slow lateral track left-to-right with gentle breathing float, ending centered evenly on both fighters.
+Shot 2
+Duration: 1.6s
+Shot size: Medium shot
+Camera angle: Eye-level slightly right, mild Dutch tilt
+Camera move: Rapid push-in + slight whip follow along attack arc
+Depth of field: Shallow
+Lighting: Side-backlight, hard light
+Visual description: Lu Feng steps in and swings the steel pipe violently from upper right to lower left. Shen Yan does not block head-on—she slips diagonally forward-left, tilting her head so the pipe grazes past her right ear and smashes into the rusted drum beside her; in the same instant her right hand traps Lu Feng's pipe-holding right wrist from underneath. Impact point: steel pipe and drum wall. Shockwave: the drum dents inward and radiates a visible air ripple. Medium layer: air distortion ripple and a plume of settled dust blasting out of the drum opening. Destruction layer: the steel drum jolts sideways half a meter with a fresh dent while floor glass shards bounce. Lens feedback: single sharp horizontal jolt on the impact frame, 0.08s defocus, faint purple chromatic aberration at frame edges.
+Music: Heavy percussion hits abruptly; sustained strings switch to urgent staccato.
+Vocals/SFX: Metallic clang and ringing resonance of pipe hitting drum (center), muffled puff of erupting dust (left), Shen Yan's sharp intake of breath (near).
+AI visual prompt: Realistic combat, medium shot, tall man swinging rusted steel pipe downward, Asian woman sidestepping and trapping his wrist, pipe smashing rusted drum releasing dust and dent, camera shake and brief defocus, cinematic lighting, 8K.
+Camera instruction: Rapid push-in, subtle whip tracking the downward swing arc, violent horizontal jolt on impact then quick stabilization.
+Shot 3
+Duration: 1.7s
+Shot size: Close-up
+Camera angle: Slight low-angle upward
+Camera move: Static tripod + crisp upward nudge
+Depth of field: Shallow
+Lighting: Side-backlight, dusty dirty lens
+Visual description: Following the wrist trap, Shen Yan drives the heel of her left palm upward into the inside of Lu Feng's right elbow joint while twisting his wrist outward with her right hand—a textbook disarm sequence: collapse the elbow support first, then pry open the thumb grip. Lu Feng's fingers force open and the pipe spins up toward the upper left, rotating one and a half turns through the sunbeam. Impact point: palm heel to inner elbow and twisted wrist. Shockwave: small air burst around the struck elbow. Medium layer: swirling dust stirred by their arms and sweat droplets flung off Lu Feng's forearm. Destruction layer: Lu Feng's right arm is jacked upward, tilting his shoulder line and pulling his balance half a step forward. Lens feedback: crisp upward bump following the elbow strike, fine dust speckles settling onto the lens without losing focus.
+Music: Rapid drum hits and ascending double-bass run.
+Vocals/SFX: Dull meaty thud of palm heel hitting inner elbow (center), subtle creak of twisted wrist joint (near left), whistling spin of flying steel pipe (center to upper left).
+AI visual prompt: Realistic cinema, close-up, slight low angle, Asian woman driving palm heel under opponent's elbow and twisting wrist to disarm rusted pipe spinning midair, flying sweat droplets, dusty lens, cinematic lighting, 8K.
+Camera instruction: Static angle with crisp upward nudge synced to the disarm, keeping dusty lens, ending with pipe still airborne.
+Shot 4
+Duration: 1.8s
+Shot size: Medium shot
+Camera angle: Eye-level
+Camera move: Close-quarters 90-degree orbit track
+Depth of field: Medium
+Lighting: Side-backlight beam slicing between them
+Visual description: Giving him no time to recover, Shen Yan keeps cranking Lu Feng's twisted right arm outward past his body while hooking her left foot behind his right ankle to reap his base leg and driving her right knee into his outer thigh—his foundation is swept out from under him, pitching Lu Feng forward-downward until one palm slams onto the wet floor to catch himself. Camera orbits nearly 90 degrees close around their bodies to keep the spatial mechanics clear. Impact point: knee against outer thigh and ankle-to-ankle trip. Shockwave: cloth tension ripples and displaced air without an explosion burst. Medium layer: ring of floor dust kicked up by their pivot, momentarily slicing the light shaft. Destruction layer: puddles smeared into curved skid marks by sliding boots, scattered glass clicking aside, Lu Feng's hand leaving a wet palm print. Lens feedback: smooth orbit with a single micro-hitch on the trip impact frame.
+Music: Rising string tension with syncopated percussion.
+Vocals/SFX: Tight fabric strain and rubbing clothes (near), sharp squeak of wet soles skidding (low), Lu Feng's angry roar (center).
+AI visual prompt: Realistic combat, medium shot, orbiting track, Asian woman applying arm lock and ankle-reap trip to break tall opponent's balance, heavy man pitching forward onto one hand in puddle, curved water skid trails, swirling dust, cinematic lighting, 8K.
+Camera instruction: Close 90-degree orbit with one brief impact hitch on the trip frame, ending with Lu Feng propped on one hand and Shen Yan positioned above his flank.
+Shot 5
+Duration: 1.9s
+Shot size: Medium close-up
+Camera angle: Eye-level shifting slightly high
+Camera move: Handheld follow + violent shake + quick pull-back
+Depth of field: Shallow
+Lighting: Side-backlight
+Visual description: Momentum reverses. Ignoring the joint pain, Lu Feng uses raw weight and brute strength to heave himself upright, grabs Shen Yan's left forearm with his free hand, and flings her violently backward-sideways; her feet drag off the ground half a step before her back slams hard into the mid-ground rusted iron pillar. Using the rebound off the steel post, she plants both feet on the pillar and whips her hips around in a half-rotation pivoting off the trapped arm—leveraging recoil rather than an impossible leap. Impact point: back and shoe soles against the rusted pillar. Shockwave: structural tremor radiating up and down the pillar with a halo of dust. Medium layer: curtain of rust dust shaken loose down the pillar, backlit floating flakes. Destruction layer: the iron pillar visibly shudders shedding rust flakes, water at its base ripples, gray scuffs smear across Shen Yan's back. Lens feedback: double violent shudder and 0.12s defocus on pillar impact, followed by a quick pull-back framing her spin, heavier dust on lens.
+Music: Drops out for 0.2s leaving one metallic overtone, then slams back with full ensemble.
+Vocals/SFX: Heavy hollow thud and resonant hum of the iron pillar (center), Lu Feng's grunt of effort (right), Shen Yan's winded exhale (near), fine rust pattering down (low).
+AI visual prompt: Realistic cinema, medium close-up, heavy man seizing woman's forearm and hurling her back into a rusted iron pillar, she plants feet on pillar to rebound-spin half a turn around her trapped arm, shower of backlit rust dust, violent camera shudder and defocus, dirty lens, cinematic lighting, 8K.
+Camera instruction: Shaky handheld track, double shudder and defocus on pillar impact, then quick pull-back tracking her spin with dirty lens retained.
+Shot 6
+Duration: 2.1s
+Shot size: Medium shot
+Camera angle: Eye-level lowering to slight low angle
+Camera move: Synchronized drop with falling bodies + slight orbit
+Depth of field: Medium
+Lighting: Side-backlight reflecting off puddles
+Visual description: The moment her spin finishes, Shen Yan wraps her right arm around Lu Feng's neck from behind and locks both legs in a body triangle around his waist, hanging her entire bodyweight backward-downward—not a static choke hold, but a dynamic drag pulling his center of gravity backward. Lu Feng staggers two steps clawing backward at the air before crashing flat onto his back in the puddles and broken glass, sending spray and shards erupting outward. Camera drops down alongside their fall to near floor level. Impact point: Lu Feng's back and head hitting wet concrete. Shockwave: circular crown splash and fan-shaped burst of flying glass shards. Medium layer: backlit droplets gleaming golden, subtle compression ripple in the air. Destruction layer: a 1.5-meter water crown erupts from the puddle, glass shards skitter leaving wet streaks, settled floor dust flattens and curls outward. Lens feedback: violent jolt and 0.15s defocus on slam, water droplets splashing onto the lens glass.
+Music: Brass sustains one crushing low note over two timpani strikes.
+Vocals/SFX: Heavy body slam on wet concrete (center), wide splash roar (full surround), crisp clinking of scattering glass (left/right), Lu Feng's choked rasping struggle (near).
+AI visual prompt: Realistic combat, medium shot, woman locking rear-naked grip and waist hooks from behind to drag tall opponent backward onto his back into puddles and broken glass, radial golden backlit splash and flying shards, camera dropping with fall, wet droplet dirty lens, cinematic lighting, 8K.
+Camera instruction: Drop in sync with the fall to ground-level low angle with slight orbit keeping the back-take readable, violent jolt and defocus on impact, wet droplets remaining on lens.
+Shot 7
+Duration: 2.3s
+Shot size: Close-up -> Medium shot
+Camera angle: Ground-level low angle
+Camera move: Static ground camera + rapid short push-in after hit
+Depth of field: Shallow
+Lighting: Side-backlight, puddle bounce lighting under chins
+Visual description: Ground scramble. Lu Feng muscled his neck free, rolls over into top mount pinning Shen Yan with his weight, and raises his right fist; as the punch drops, Shen Yan's left hand finds a glass shard in the puddle—not to stab, but to angle window sunlight straight into his eyes in a razor-sharp white flash. He flinches his eyes shut and turns his head, driving his fist off-target into the puddle beside her ear. Seizing that half-second, Shen Yan shoots her legs up to clamp his arm and neck, bridging her hips into a tight armbar that hyperextends Lu Feng's elbow to the limit and forces him onto his side. Impact point: fist into puddle, legs clamping elbow joint. Shockwave: vertical column of splash erupting from the punch. Medium layer: spray and reflected glare creating a glowing haze illuminating dust motes. Destruction layer: puddle blasts outward in radial ripples, glass shards skitter from fist wind, skin stretches taut across Lu Feng's locked elbow. Lens feedback: horizontal anamorphic-style lens flare as the light beam sweeps past, single shake and 0.1s defocus as the fist hits water, then rapid short push-in onto the locked elbow.
+Music: All instruments tighten into a high-pitched tense string sustain with one heavy drum hit on the punch.
+Vocals/SFX: Blunt heavy splash of fist in puddle (center), sharp high metallic shimmer on the light flash (right), Lu Feng's strained gasp and groan as elbow locks (near), Shen Yan's tight sharp exhale (near).
+AI visual prompt: Realistic cinema, low ground angle, ground scramble, heavy man pinning woman and punching, she flashes sunlight off a glass shard to blind him so his fist slams puddle beside her head, instantly clamping an armbar with her legs to lock his elbow, vertical splash, lens flare, shallow DOF, cinematic lighting, 8K.
+Camera instruction: Fixed low ground position, horizontal flare on glare sweep, shake and defocus on fist splash, then rapid push-in onto the elbow lock.
+Shot 8
+Duration: 2.2s
+Shot size: Wide shot
+Camera angle: Low-angle upward -> eye-level
+Camera move: Rapid pull-back + slow orbit back to start
+Depth of field: Deep
+Lighting: Side-backlight, specular floor puddle highlights
+Visual description: Resolution and loop closure. Through searing pain, Lu Feng plants his free hand to push up, inadvertently lifting Shen Yan with him as both rise; riding that upward force she releases the leg lock, plants her feet, and snaps a precise side kick into the midpoint of the steel pipe lying on the floor—the pipe spins cleanly along the concrete and smashes sideways straight into his shin, breaking his stance so he stumbles sideways into the stack of empty glass bottles at rear right, shattering them in a wide fan-shaped spray of shards before sliding a meter across the floor to a halt. Shen Yan shakes out her numb left hand and walks calmly back to her Shot 1 mark, dropping her center of gravity and raising both wrapped hands in guard; on the final frame her posture, mark, and stance height match Shot 1's opening frame seamlessly as the last dust and shards settle, ready to loop. Impact point: boot to pipe, pipe to shin, body to bottle stack. Shockwave: low air wake behind the spinning pipe and radial burst of shattering bottles. Medium layer: air blast spreading sparkling backlit glass dust across the frame. Destruction layer: bottles smash off the wooden crates, body leaves a wet skid track, pipe bounces twice on the floor, distant hanging chains sway faintly in the draft. Lens feedback: violent shake and 0.18s defocus on bottle crash, followed by rapid pull-back and slow rotation back to Shot 1's camera position and framing while lens smudges fade out on the final breath.
+Music: Full orchestra final unison sting fading quickly into a long double-bass tail until only room tone remains.
+Vocals/SFX: High metallic whine of spinning pipe (center to right), cascading shatter of glass bottles (full surround), heavy thud and wet floor slide (right), Shen Yan's heavy breathing settling steady (near), distant water drips returning (surround).
+AI visual prompt: Realistic cinema, wide low angle, Asian woman side-kicks steel pipe off floor into opponent's shin, heavy man stumbles into stack of glass bottles shattering them in a spray, then woman walks back to starting mark raising guard in exact Shot 1 framing as dust settles, cinematic lighting, 8K.
+Camera instruction: Violent shake and defocus on bottle smash, then rapid pull-back and slow rotation returning cleanly to Shot 1's framing as dirty lens fades out.
+
+```
+
+<details>
+<summary>Original prompt (Chinese)</summary>
+
+```text
+主角 图1\n反派 图2\n场景 图3：废弃工厂内部，午后，高窗射入的侧逆光，空气中飘浮尘埃，地面有水渍和碎玻璃，中景有两根生锈铁柱，右后方堆放木箱与空玻璃瓶，左侧有横躺的锈蚀铁桶，房梁垂下几条铁链\n风格：写实格斗\n角色关系：主角为中国女性沈砚，二十八岁，精瘦有力，束低马尾，灰蓝速干长袖加深灰工装裤，双手缠白色拳绷带，擅长贴身缠斗、擒抱摔投与关节技，靠角度、杠杆与体重转移弥补力量劣势；反派为中国男性陆丰，四十岁，高大厚重，黑背心加沙褐工装裤加高帮皮靴，右手持一截六十厘米生锈钢管，力量与体重占绝对优势，靠钢管长兵与蛮力压制。全片体格差必须一眼可辨，主角绝不以硬碰硬取胜。\n动作设计总则：全片是一条不中断的连贯格斗链，每一镜的结束姿势就是下一镜的起始姿势，人物站位、重心朝向、受力方向必须延续，不得瞬移、不得凭空换位、不得出现违反重心与关节活动范围的动作。所有摔投与关节技必须符合真实柔术与摔跤的发力顺序：先破坏对手重心，再借其惯性方向施加杠杆，绝不出现单手把大体重对手凭空举起或抛飞的超能力表现。\n镜头 1\n时长：1.4秒\n景别：中近景\n摄像机角度：平视\n运镜方式：横向慢移 + 呼吸感微晃\n焦距与景深：中等景深\n光线：侧逆光，高对比，暖橙+冷青\n画面描述：双方相距两米，隔着一道斜射的光柱对峙。沈砚重心压低、左脚在前呈斜身格斗站架，双手护在面颊与下颌之间，指节绷带绷紧；陆丰双脚开立、右手垂握钢管使管身斜指地面，肩背随呼吸起伏。碰撞点：无；冲击波形态：无；介质层：光柱中尘埃缓慢翻滚，两人呼出的白气在逆光中可见；破坏层：地面水渍表面因脚掌轻微碾动泛起细纹；镜头反馈层：极缓横移带轻微呼吸浮动，全程实焦。\n背景音乐：低沉弦乐持续音，加一层缓慢的心跳低频\n人声/音效：两人交错的呼吸声（中心），远处滴水声（环绕），钢管管口摩擦地面的短促刮擦（右声道）\n中文AI提示词：写实电影，中近景，废弃工厂内一名亚洲女性格斗者与一名高大亚洲男性持钢管对峙，隔着侧逆光光柱，尘埃浮动，高对比暖橙冷青，高清写实摄影，8K，电影级光影\n镜头运动指令：由左向右极缓横移，伴随呼吸轻微上下浮动，尾帧停在两人正对的构图\n镜头 2\n时长：1.6秒\n景别：中景\n摄像机角度：平视偏右，略带荷兰角\n运镜方式：急速推近 + 随攻击弧线小幅甩摇\n焦距与景深：浅景深\n光线：侧逆光，硬光\n画面描述：陆丰迈步压上，钢管由右上向左下猛劈。沈砚不作硬挡——她向左前方斜步切入，头部随之侧偏，钢管沿着她右耳侧擦过并砸在身侧的锈蚀铁桶上；同一瞬间她右手已经反手扣住陆丰持管的右手腕。碰撞点：钢管与铁桶桶壁；冲击波形态：桶壁受击处向内凹陷并向外扩散一圈可见的空气涟漪；介质层：空气波纹扭曲，桶内积存的灰尘从桶口喷出成一柱；破坏层：铁桶被震得横向弹跳半米，桶身留下新的凹坑，地面碎玻璃被震得跳起；镜头反馈层：撞击帧画面剧烈横向抖动一次，失焦0.08秒，画面边缘出现轻微紫边色散。\n背景音乐：打击乐重音突入，弦乐由持续音转为急促断奏\n人声/音效：钢管砸中铁桶的金属巨响与嗡鸣余振（中心），灰尘喷出的闷噗声（左声道），沈砚短促的吸气（近场）\n写实格斗，中景，高大男子挥生锈钢管由上向下劈砍，亚洲女性侧步闪避同时反手扣住其手腕，钢管砸中锈铁桶迸发灰尘与凹坑，镜头抖动失焦，电影级光影，8K\n镜头运动指令：急速推近，随钢管下劈弧线小幅甩摇，撞击瞬间剧烈横抖后迅速稳定\n镜头 3\n时长：1.7秒\n景别：近景\n摄像机角度：略低角度仰拍\n运镜方式：固定机位 + 顺势短促上抬\n焦距与景深：浅景深\n光线：侧逆光，脏镜微尘\n画面描述：承接扣腕，沈砚左手掌根由下往上猛挫陆丰持管手的肘关节内侧，同时右手向外拧转他的手腕——这是一个标准的破械发力顺序：先撬肘让手臂失去支撑，再拧腕让虎口打开。陆丰手指被迫松开，钢管脱手向画面左上方翻转飞出，管身在光柱中翻滚了一圈半。碰撞点：掌根与肘窝、手腕关节；冲击波形态：肘部受挫处一圈小幅气浪；介质层：空气中的尘埃被两人手臂搅出乱流，陆丰前臂汗珠被震出成点状；破坏层：陆丰整条右臂被顶得抬起，肩线歪斜，重心被迫前倾半步；镜头反馈层：随挫肘动作短促上抬一次，镜头玻璃沾上细尘形成脏镜，无失焦。\n背景音乐：鼓点密集连击，加入低音提琴急速上行\n人声/音效：掌根击中肘窝的沉闷肉响（中心），手腕关节被拧的细微咯声（近场左），钢管脱手翻滚的金属呼啸（由中心甩向左上）\n写实电影，近景，略低角度，亚洲女性以掌根上挫对手肘窝并拧腕夺械，生锈钢管脱手翻飞，汗珠飞散，脏镜效果，电影级光影，8K\n固定机位，随挫肘发力短促上抬，保持脏镜，尾帧钢管仍在半空\n镜头 4\n时长：1.8秒\n景别：中景\n摄像机角度：平视\n运镜方式：贴身环绕跟拍（约九十度）\n焦距与景深：中等景深\n光线：侧逆光，光柱穿过两人之间\n画面描述：不给对手回手时间。沈砚顺着已经拧转的方向把陆丰的右臂向他身体外侧继续压转，同时左脚插到他右脚外侧绊住其支撑腿，右膝顶在他大腿外侧发力——重心被从下方抽走，陆丰上身被迫向前下方倾倒，一只手撑向地面的水渍。镜头贴着两人身体绕行近九十度，把动作的空间关系交代清楚。碰撞点：膝盖与大腿外侧、脚踝与脚踝；冲击波形态：无爆点，只有身体挤压产生的衣物褶皱与气流；介质层：两人快速转身带起地面浮尘成环形，光柱被身体切断闪动一次；破坏层：地面水渍被鞋底碾开成弧形水痕，碎玻璃被踢开划出细响，陆丰撑地手掌压出一个掌印；镜头反馈层：环绕过程中画面保持稳定，仅在绊腿受力帧有一次极短的顿感。\n背景音乐：弦乐持续拉升，打击乐改为切分节奏\n人声/音效：两人衣物摩擦与布料被扯紧的声音（近场），鞋底在湿地上急促打滑的吱声（下方），陆丰的怒吼（中心）\n：写实格斗，中景，环绕跟拍，亚洲女性反关节压住对手手臂并以插腿绊腿破坏其重心，高大男子上身前倾单手撑地，地面水渍被碾出弧形水痕，浮尘环绕，电影级光影，8K\n贴身环绕跟拍约九十度，绊腿受力帧一次极短顿感，尾帧停在陆丰撑地、沈砚在其身侧上方的姿势\n镜头 5\n时长：1.9秒\n景别：中近景\n摄像机角度：平视转略高\n运镜方式：手持跟拍 + 剧烈晃动 + 短促后拉\n焦距与景深：浅景深\n光线：侧逆光\n画面描述：形势反转。陆丰不再顾及手臂，靠体重与蛮力硬生生撑起身体，反手抓住沈砚的左前臂，把她整个人向侧后方猛甩，她的双脚被拖离地面半步，后背重重撞上中景那根生锈铁柱。她借着撞击的反弹力，双腿顺势蹬柱、腰腹发力，整个人绕着仍被抓着的那条手臂旋转半圈——这是借力而非跳跃，用被抓的手臂作轴。碰撞点：背部与铁柱、双脚脚掌与柱面；冲击波形态：撞柱处向上下扩散的柱身震颤与灰尘环；介质层：柱身积灰被震落成一片下落的尘幕，空气中细屑被逆光照亮；破坏层：铁柱明显震颤并簌簌落锈屑，柱脚积水被震出涟漪，沈砚背部衣物被磨出灰痕；镜头反馈层：撞击帧画面剧烈震颤两次，失焦0.12秒，随即短促后拉以容纳她的旋转轨迹，脏镜加重。\n背景音乐：音乐骤然抽空0.2秒，只留一记金属泛音，随后重音全乐器爆入\n人声/音效：背部撞击铁柱的沉重闷响与柱身嗡鸣（中心），陆丰发力的低吼（右），沈砚被撞出的一声闷哼（近场），锈屑落地的细密沙沙（下方）\n写实电影，中近景，高大男子抓住亚洲女性前臂将其甩撞到生锈铁柱上，她双脚蹬柱借反弹力绕手臂旋转半圈，柱身震落大量锈屑与灰尘，逆光尘幕，镜头剧烈震颤失焦，脏镜，电影级光影，8K\n手持跟拍剧烈晃动，撞柱帧震颤两次并失焦，随后短促后拉跟住旋转，脏镜保持\n镜头 6\n时长：2.1秒\n景别：中景\n摄像机角度：由平视缓降至略低角度\n运镜方式：随人体下坠同步下沉 + 小幅环绕\n焦距与景深：中等景深\n光线：侧逆光，地面水渍反光\n画面描述：旋转到位的瞬间，沈砚的右臂已经从背后绕过陆丰的颈侧扣住，双腿从他腰后交叠锁紧，全身重量挂在他背上向后下方坠——不是勒喉的静态定格，而是用自身体重把对手的重心持续向后拽。陆丰踉跄两步、双手向后抓挠，最终仰面倒地，重重砸在积水与碎玻璃的地面上，水花与玻璃碴同时向外炸开。镜头随人体下坠一起下沉，机位落到接近地面的高度。碰撞点：陆丰背部与地面、后脑与积水；冲击波形态：以落点为中心的圆形水花冠状扩散，外加一圈扇形碎玻璃弹射；介质层：水花在逆光中呈金色颗粒，空气被压出一圈可见涟漪；破坏层：积水被砸开一个直径一米五的水冠，碎玻璃向外弹射并划出细小水线，地面浮尘被压平后再向外翻卷；镜头反馈层：落地帧剧烈震动，失焦0.15秒，镜头玻璃溅上水滴形成明显脏镜。\n背景音乐：铜管一记压顶长音落下，定音鼓连续两击\n人声/音效：身体砸地的沉重闷响（中心），水花炸开的哗然（全环绕），碎玻璃被弹开的清脆细响（左右），陆丰被压住气道的粗重挣扎喘息（近场）\n写实格斗，中景，亚洲女性从背后以手臂锁住高大男子颈侧并双腿夹腰，用自身体重把对手向后拽倒，男子仰面砸进积水，水花与碎玻璃呈放射状炸开，逆光金色水珠，机位随之下沉，镜头溅水脏镜，电影级光影，8K\n随人体下坠同步下沉至近地机位，小幅环绕保持锁颈关系可读，落地帧剧烈震动并失焦，之后带水滴脏镜\n镜头 7\n时长：2.3秒\n景别：近景 → 中景\n摄像机角度：近地低角度\n运镜方式：固定近地机位 + 击中后急速小幅推近\n焦距与景深：浅景深\n光线：侧逆光，地面反光打亮下颌\n画面描述：地面缠斗。陆丰用蛮力把手臂从颈侧的锁扣里硬拽出来，翻身反压，用体重压在沈砚身上并抬起右拳；就在拳头下落的瞬间，沈砚的左手在地面水渍里摸到一块碎玻璃，她并不刺出——而是用玻璃反射窗光，一道锐利的白色光斑直射陆丰眼睛。他本能闭眼偏头、这一拳砸偏，砸进她耳侧的积水里。趁着这半秒，沈砚双腿上抬夹住他的一条手臂与颈部，胯部向上一顶完成十字固的收紧动作，陆丰的肘关节被拉直到极限，整个人被迫翻侧。碰撞点：拳头与地面积水、腿部与肘关节；冲击波形态：拳头砸水的柱状水花向上迸起；介质层：水花与光斑同时在空气中形成散射光晕，尘埃被光斑照亮；破坏层：地面积水被砸出凹坑与放射水纹，碎玻璃被拳风推开，陆丰肘部皮肤被拉出紧绷褶皱；镜头反馈层：光斑扫过镜头时出现一道横向镜头光晕与轻微炫光，拳头砸水帧画面震动一次并失焦0.1秒，随后急速小幅推近到肘关节被锁的细节。\n背景音乐：全部乐器收束为一支持续的高频弦乐紧绷音，鼓点在拳落时一记重击\n人声/音效：拳头砸进积水的钝重水响（中心），玻璃反光时的一记高频金属泛音（象声化处理，右），陆丰肘关节被拉紧的沉重咽气与闷吼（近场），沈砚绷紧发力的短促呼气（近场）\n写实电影，近地低角度，地面缠斗，高大男子反压并挥拳，亚洲女性用碎玻璃反射窗光晃他眼睛使其挥空砸入积水，随即双腿夹臂完成十字固锁死其肘关节，水花迸起，镜头光晕，浅景深，电影级光影，8K\n固定近地机位，光斑扫过时带横向镜头光晕，拳落帧震动失焦，随后急速小幅推近到锁肘细节\n镜头 8\n时长：2.2秒\n景别：全景\n摄像机角度：低角度仰拍 → 平视\n运镜方式：急速后拉 + 缓慢旋转回位\n焦距与景深：深景深\n光线：侧逆光，地面水渍反射高光\n画面描述：收束与闭环。陆丰在剧痛中用另一只手把身体撑起、把沈砚整个人带起，两人一同起身；她借这股向上的力松开腿锁、双脚踩回地面，同时右脚精准侧踹在地上那截钢管的中段——钢管被踹得在地面高速旋转弹出，正好横撞进他的小腿胫骨，他重心一失、侧向撞进右后方那堆空玻璃瓶，玻璃瓶成片碎裂，碎片呈扇形高速飞溅，他倒地后又滑行了一米才停住。沈砚甩了甩发麻的左手，缓缓走回镜头1的原始站位，重新压低重心、双手抬起护在面前；尾帧她的姿势、站位、重心高度与镜头1的首帧完全一致，尘土与最后几片玻璃随之沉降，完成循环预备。碰撞点：脚掌与钢管、钢管与胫骨、身体与玻璃瓶堆；冲击波形态：钢管弹射带出一道低位气流线，瓶堆碎裂呈扇形炸开；介质层：空气带动碎玻璃与尘埃向外扩散，逆光中形成一整片闪光的颗粒幕；破坏层：玻璃瓶全部碎裂并从木箱上倾泻，地面被身体滑行划出一道湿痕，钢管弹开后在地面又弹跳两下，远处垂落的铁链被气流带得轻轻摇晃；镜头反馈层：碎裂帧画面剧烈震动，失焦0.18秒，随后急速后拉并缓慢旋转回到镜头1的机位与构图，脏镜随最后一次呼吸淡出消失。\n背景音乐：全乐队一记齐奏落幕重音，随后迅速衰减为低音提琴的长尾余响，最后只剩下环境底噪\n人声/音效：钢管弹射的高频金属嗡鸣（由中心甩向右），玻璃瓶成片碎裂（全环绕），身体倒地与滑行的闷响与摩擦（右），沈砚沉重而逐渐平稳的呼吸（近场），远处滴水声重新浮现（环绕）\n写实电影，全景，低角度仰拍，亚洲女性侧踹地面钢管使其弹射横撞对手小腿，高大男子失衡撞碎成堆空玻璃瓶，碎片扇形飞溅，随后女子走回原始站位重新架起双手，尾帧与首帧构图重合，尘埃与玻璃沉降，电影级光影，8K\n镜头运动指令：碎裂帧剧烈震动并失焦，随后急速后拉并缓慢旋转回到镜头1的机位与构图，稳定收尾，脏镜淡出消失\n
+```
+
+</details>
+
+<a id="image-reference-23"></a>
+### 42. Cultivation Cave Summons Dialogue
+
+`wan3.0-reference-video` · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-23#image-reference-23)** · [Official source](https://help.aliyun.com/zh/model-studio/wan3-video-generation-prompt-guide)
+
+15s CG short drama: a young cultivator hides his breakthrough at dawn as a senior sister's envoy arrives.
+
+<table>
+<tr><th>Image1</th><th>Image2</th><th>Image3</th><th>Image4</th><th>Output</th></tr>
+<tr><td align="center"><img src="https://media.apiko.app/prompts/wan-3-0/image-reference-23-in-img1.webp" width="150" alt="Image1"></td><td align="center"><img src="https://media.apiko.app/prompts/wan-3-0/image-reference-23-in-img2.webp" width="150" alt="Image2"></td><td align="center"><img src="https://media.apiko.app/prompts/wan-3-0/image-reference-23-in-img3.webp" width="150" alt="Image3"></td><td align="center"><img src="https://media.apiko.app/prompts/wan-3-0/image-reference-23-in-img4.webp" width="150" alt="Image4"></td><td align="center"><a href="https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-23#image-reference-23"><img src="https://media.apiko.app/prompts/wan-3-0/image-reference-23-out.webp" width="360" alt="Cultivation Cave Summons Dialogue"></a></td></tr>
+</table>
+
+**Prompt:**
+
+```text
+Total duration: 15 seconds
+Aspect ratio: 16:9
+Visual style: CG cinema style
+Core plot:
+Picking up from the final frame of the previous scene, Ye Xingchen returns to his cave dwelling and meditates with closed eyes as night passes. At dawn the next day, distant sect bells toll softly through lingering mountain mist. Inside his cave, Ye Xingchen opens his eyes, having suppressed his Foundation Establishment aura back inside so he still appears to be a late Qi Condensation disciple. A knock sounds outside the cave; a female inner-sect disciple comes to deliver a message that Senior Sister Su wants him to gather at the mountain gate at chen-hour tomorrow because the triennial Myriad Treasures Fair at the Holy Land center is about to open. Ye Xingchen stays calm on the surface, stirred slightly within.
+Dialogue:
+Female inner-sect disciple: "Junior Brother Ye, Senior Sister Su asked you to gather at the mountain gate at chen-hour tomorrow."
+Ye Xingchen: "What is it about?"
+Female inner-sect disciple: "The triennial Myriad Treasures Fair at the Holy Land center is about to open."
+Female inner-sect disciple: "The sect is taking a few disciples along to broaden their horizons, and Senior Sister Su named you."
+Image references:
+Image1 is Ye Xingchen.
+Image2 is the female inner-sect disciple.
+Image3 is the exterior cave-dwelling scene.
+Image4 is the interior cave-dwelling scene.
+Fixed spatial layout:
+Opens inside the cave interior Image4, with Ye Xingchen sitting cross-legged in the stone chamber center or before the stone bed. Mid-section transitions to the cave doorway, with Ye Xingchen standing inside on the left and the female inner-sect disciple standing outside on the right or down the steps, with cave exterior Image3 beyond the door. The two speak face-to-face—Ye Xingchen on the left, female disciple on the right—with distinctly different clothing, hairstyles, facial structures, and aura. Final frame holds on Ye Xingchen at the cave doorway, a faint flicker passing through his eyes after hearing the news.
+0–2s:
+Continuing from the previous clip's last frame, Ye Xingchen sits cross-legged inside the simply furnished cave dwelling, stone bed, stone table, clear water basin, or cultivation spot quietly visible. Pale dawn light filters through door cracks or a stone window onto his sleeves and cheek. Distant sect bells toll softly while mountain mist lingers.
+2–4s:
+Ye Xingchen slowly opens his eyes. Camera gives a facial close-up showing realistic skin texture, eyelashes, and specular highlights in his eyes. His breathing is steady and shoulders relaxed, his Foundation Establishment spiritual ripples completely concealed so he looks like a late Qi Condensation disciple.
+4–6s:
+A gentle knock sounds outside the cave. Ye Xingchen looks up toward the stone door, rises, and straightens his sleeves and collar. Camera cuts to close-ups of his hands, cuffs, and waist storage pouch, conveying him quietly tucking away any unusual aura with calm restraint.
+6–8s:
+Cut to the cave doorway. Ye Xingchen opens the stone door as morning mountain mist drifts slowly past outside. The female inner-sect disciple stands respectfully outside on the right. She cups her hands and says: "Junior Brother Ye, Senior Sister Su asked you to gather at the mountain gate at chen-hour tomorrow." Her soft, delicate face is completely distinct from Ye Xingchen's cool, lean features.
+8–10s:
+Cut to a medium close-up of Ye Xingchen. Standing inside on the left, his expression stays calm without revealing emotion, asking simply: "What is it about?" Morning breeze gently stirs his sleeves while the stone doorway and mountain mist remain clear behind him.
+10–12s:
+Cut back to a medium shot of the female inner-sect disciple. She nods slightly and continues: "The triennial Myriad Treasures Fair at the Holy Land center is about to open." Her lip movement is natural at an even cadence; the small cloth pouch at her waist sways lightly as the breeze stirs her robes and hair strands.
+12–14s:
+Camera remains on the female disciple's medium shot and the cave doorway setting. Standing outside on the right with morning breeze brushing her clothes, she adds: "The sect is taking a few disciples along to broaden their horizons, and Senior Sister Su named you." Keep the background fixed on the cave doorway and mountain mist—do not cut to the sect mountain gate, Holy Land center, or trading fair.
+14–15s:
+Cut back to the cave doorway. Ye Xingchen nods slightly after listening, face still composed while a brief flicker stirs deep in his eyes. Final frame locks on Ye Xingchen inside on the left and the female disciple outside on the right, morning mist drifting, Ye Xingchen calm-faced with a subtle shift in his gaze.
+Key requirements:
+Ye Xingchen and the female inner-sect disciple must be two distinct individuals—Image1 for Ye Xingchen, Image2 for the female disciple; they must never share the same face or look like twins. Do not show the sect mountain gate, Holy Land center, or trading fair scenes. No subtitles, on-screen text, or background music.
+
+```
+
+<details>
+<summary>Original prompt (Chinese)</summary>
+
+```text
+视频总时长：15秒\n画幅比例：16:9\n画风：CG电影风格\n核心剧情：\n承接上一段最后一帧，叶星辰回到自己的洞府后闭目调息，一夜过去。第二日清晨，宗门钟声悠远，山间雾气未散。叶星辰在洞府内睁开双眼，筑基气息已经被压回体内，外表仍像炼气后期弟子。洞府外传来敲门声，一名女内门弟子前来传话，说苏师姐让他明日辰时去山门前集合，圣地中心三年一度的万宝交易会要开了。叶星辰表面平静，心中微微一动。\n对白：\n女内门弟子：\"叶师弟，苏师姐让你明日辰时去山门前集合。\"\n叶星辰：\"何事？\"\n女内门弟子：\"圣地中心三年一度的万宝交易会要开了。\"\n女内门弟子：\"宗门这次带几名弟子过去见见世面，苏师姐点了你的名。\"\n图片引用：\n图1是叶星辰。\n图2是女内门弟子。\n图3是洞府外场景。\n图4是洞府内场景。\n固定空间关系：\n开头在洞府内景图4，叶星辰盘膝坐在石室中央或石床前。中段转到洞府门口，叶星辰站在门内偏左，女内门弟子站在门外偏右或台阶下，门外为洞府外场景图3。两人面对面说话，叶星辰在左侧，女内门弟子在右侧，服装、发型、脸型和气质必须明显不同。最后一帧停在叶星辰站在洞府门口，听完消息后眼神微动。\n0-2秒：\n承接上一段最后一帧。叶星辰盘膝坐在洞府内景中，洞府陈设简单，石床、石桌、清水池或修炼区域安静可见。清晨微光从门缝或石窗透入，落在他的衣袖和侧脸上。远处宗门钟声悠远响起，山间雾气未散。\n2-4秒：\n叶星辰缓缓睁开双眼。镜头给脸部近景，真实皮肤纹理、睫毛、眼神反光清晰。他呼吸平稳，肩颈放松，筑基后的灵力波动已经完全收敛，外表仍像炼气后期弟子。\n4-6秒：\n洞府外传来轻轻敲门声。叶星辰抬眼看向石门，起身整理衣袖和衣领。镜头给手部、袖口、腰间储物袋特写，表现他把异常气息都藏好，动作克制安静。\n6-8秒：\n镜头切到洞府门口。叶星辰打开石门，清晨山雾从门外缓缓流过。女内门弟子站在门外偏右，姿态恭敬。她拱手说道：\"叶师弟，苏师姐让你明日辰时去山门前集合。\"她的脸型柔和清秀，与叶星辰冷峻清瘦的脸完全不同。\n8-10秒：\n镜头切到叶星辰半身近景。他站在门内偏左，神色平静，没有露出太多情绪，只问：\"何事？\"晨风轻轻带动他的衣袖，洞府石门和山间薄雾在背景中保持清晰。\n10-12秒：\n镜头回到女内门弟子半身。她微微点头，继续说道：\"圣地中心三年一度的万宝交易会要开了。\"说话时嘴型自然，语速平稳，腰间小布袋轻轻晃动，衣袍和发丝被晨风微微吹动。\n12-14秒：\n镜头仍停留在女内门弟子半身和洞府门口环境。她站在门外偏右，晨风吹动衣服，继续补充：\"宗门这次带几名弟子过去见见世面，苏师姐点了你的名。\"背景保持洞府门口和山间薄雾，不要切到宗门山门，不要出现圣地中心画面，不要出现交易会场景。\n14-15秒：\n镜头回到洞府门口。叶星辰听完后微微点头，脸上仍平静，眼神深处有一瞬间变化。最后一帧固定为：叶星辰站在洞府门内偏左，女内门弟子站在门外偏右，清晨山雾流动，叶星辰神色平静但眼神微动。\n重要要求：\n叶星辰和女内门弟子必须是两个不同人物。叶星辰用图1；女内门弟子用图2。两人不能共用同一张脸，不能长得像双胞胎。不要出现宗门山门、圣地中心、交易会场景。不要字幕、屏幕文字、背景音乐。\n
+```
+
+</details>
+
+<a id="image-reference-24"></a>
+### 43. Subject to Product Ad Video
+
+`wan3.0-reference-video` · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-24#image-reference-24)** · [Official source](https://help.aliyun.com/zh/model-studio/wan3-video-generation-prompt-guide)
+
+Uses Image1 as the lead character to generate a promotional video guided by Image2's content.
+
+<table>
+<tr><th>Image1</th><th>Image2</th><th>Output</th></tr>
+<tr><td align="center"><img src="https://media.apiko.app/prompts/wan-3-0/image-reference-24-in-img1.webp" width="220" alt="Image1"></td><td align="center"><img src="https://media.apiko.app/prompts/wan-3-0/image-reference-24-in-img2.webp" width="220" alt="Image2"></td><td align="center"><a href="https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-24#image-reference-24"><img src="https://media.apiko.app/prompts/wan-3-0/image-reference-24-out.webp" width="360" alt="Subject to Product Ad Video"></a></td></tr>
+</table>
+
+**Prompt:**
+
+```text
+Use Image1 as the lead subject character and generate a video based on the content of Image2.
+```
+
+<details>
+<summary>Original prompt (Chinese)</summary>
+
+```text
+图1为主体角色，根据图2内容生成视频
+```
+
+</details>
+
+<a id="image-reference-25"></a>
+### 44. 30s Vertical Treehouse Upgrade One-Take
+
+`wan3.0-reference-video` · 30s · 9:16 · **[▶ Run on APIKO](https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-25#image-reference-25)** · [Official source](https://help.aliyun.com/zh/model-studio/wan3-video-generation-prompt-guide)
+
+30s vertical 9:16 Pixar-style rising one-take with narration: crash survivor builds a cabin into an energy megatower.
+
+<table>
+<tr><th>Image1</th><th>Output</th></tr>
+<tr><td align="center"><img src="https://media.apiko.app/prompts/wan-3-0/image-reference-25-in-img1.webp" width="220" alt="Image1"></td><td align="center"><a href="https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-25#image-reference-25"><img src="https://media.apiko.app/prompts/wan-3-0/image-reference-25-out.webp" width="360" alt="30s Vertical Treehouse Upgrade One-Take"></a></td></tr>
+</table>
+
+**Prompt:**
+
+```text
+Bright, crisp Pixar-style 3D animated feature aesthetic, sleek rounded forms, saturated translucent colors, high-key lighting, blue sky and white clouds, sunlight filtering through jungle canopy into dappled spots, lush emerald leaves, warm yellow window light, cheerful and luminous like a fairytale picture book. No darkness, no gloom, no grime, no horror, no photorealism. Vertical 9:16 frame.
+Lead is a spirited cartoon girl: high dark-brown ponytail, red checkered bandana tied around her forehead, big bright eyes, slate-blue multi-pocket utility vest over a white tee, khaki cuffed cargo shorts, knee pads, fingerless gloves, and a tool belt at her waist. Toxic fog is a softly glowing mint-green heavy gas rolling slowly across the forest floor; zombies are chubby, round-faced, mint-green-skinned, buck-toothed goofy cartoon figures reaching out with short arms—not scary at all.
+This is a single continuous 30-second one-take shot from start to finish—absolutely no hard cuts, no jump cuts, no edits, no scene switches, no transition effects. The camera does only one thing throughout: smoothly lifting upward while simultaneously pulling backward from the ground all the way to 400 meters in the sky, never stopping and never changing camera position. All construction and transformations must animate physically on screen piece by piece—growing, hoisting, laying out, sliding, unfolding, assembling—never popping straight to a finished state.
+[Audio Requirements] Accompany the entire film with a young female first-person voiceover narration in clear standard Chinese, bright and clean with a slightly husky determination, sounding like she is recounting her own survival story. The first two lines are fast-paced with breathlessness and tension, the middle lines turn warm and grounded, and the last two lines rise confidently with growing pride. Voiceover always sits above ambient SFX. Also include an escalating adventurous brass-and-drum score that lands a heavy accent on each treehouse upgrade and peaks during the final four seconds without dropping back down. No text, subtitles, numbers, UI elements, or watermarks in the frame.
+0–3s: Looking up at blue sky through gaps in dense jungle leaves, a damaged white airliner trails thick white smoke as it glides diagonally across the frame rolling slightly; debris showers through the canopy, rustling foreground leaves as it passes. SFX: shrill engine whine, tearing metal, rustling leaves. Starting at 0.3s, voiceover says: "A plane crash dumped me into this toxic-fog jungle."
+3–6s: Camera tilts down as the girl sprints full speed along a sun-dappled forest trail glancing back in alarm, ponytail and bandana tails whipping behind her; behind her, goofy mint-green zombies stumble in pursuit with short arms outstretched, one tripping flat on its face, with smoking plane wreckage in the distance. SFX: rapid footsteps, panting, low zombie groans, snapping twigs. Starting at 3.2s, voiceover says: "One breath of that fog turns you into a zombie—my only way is up."
+6–8.5s: The girl grabs hanging vines and scrambles up bark ridges onto a massive moss-and-vine-draped tree; vines sway under tension and moss flakes drift down while the zombies below reach helplessly upward from the mint-green fog, shrinking into the mist as the camera rises and pulls back. SFX: climbing scrapes, straining creaking vines, fading zombie hisses below. Starting at 6.2s, voiceover says: "This giant tree became my only home."
+8.5–13s, First Build: She sits in an empty tree fork catching her breath, then a white airliner fuselage section is hoisted from below by creaking rope pulleys, swaying until it wedges snugly into the fork with a dull thud that shakes loose a leaf; wooden planks feed up one by one and lay themselves out from center to sides in front of the fuselage to form a deck; a hammock stretches between two branches, a campfire puffs alight inside an iron basin, the first lantern hangs on the deck edge glowing warm yellow, and a wooden ladder unfurls down the trunk; a fluffy puppy pokes its head out of a fuselage opening and trots onto the deck wagging its tail. SFX: creaking winch, thudding planks, hammer taps, campfire whoosh, puppy bark. Starting at 8.8s, voiceover says: "Hauled up a piece of wreckage—and that was my first home."
+13–17.5s, First Upgrade — Wraparound Growth: She pulls a winch hauling up a bundle of logs; logs stack themselves horizontally one by one, wrapping around the trunk and old deck into sturdy log walls, shaking sawdust loose with every placement; the plane fuselage does not vanish—it gets enclosed into the cabin as one entire left wall with its round cabin windows still visible; wood roof shingles flip open outward from the ridge like unfolding wings, a stone chimney grows from the roof and immediately puffs white smoke, window frames snap in, warm yellow light glows inside, balcony railings enclose the deck, potted plants line up one by one, a clothesline stretches out with colorful laundry, and a wooden staircase spirals downward around the trunk, filling the air with dancing sawdust and backlit dust. SFX: rhythmic log thuds, clattering roof shingles, stone masonry, creaking window shutters. Starting at 13.2s, voiceover says: "Fought zombies, scavenged supplies, and built my first real house."
+17.5–22s, Second Upgrade — Concrete Pour: Wooden formwork panels stand up one by one and clasp shut around the log cabin to form a tall cylindrical mold; gray concrete pours in from the top, its slurry level visibly rising to fill the mold while the formwork extends two more stories upward; then the panels burst outward with a bang and clatter away, revealing a sleek light-gray cylindrical concrete tower amid rising dust; metal pipes burst out through the wall coiling around the tower, a round airtight hatch spins itself into the wall with its wheel lock tightening shut, a searchlight extends from the roof sweeping a beam across the mist below, concrete stairs unfold step by step down the side, green vines race up from the base, and the puppy trots out the hatch to lie on the steps. SFX: snapping formwork, sloshing concrete pour, bursting demold, scraping pipes, clicking wheel lock, humming searchlight. Starting at 17.7s, voiceover says: "A concrete-cast tower—no toxic fog can ever seep in again."
+22–26s, Third Upgrade — Steel Armor & Elevation: Steel girders extend upward section by section from the concrete tower top like self-building scaffolding, bolts spinning themselves into every joint with bright sparks; multi-tier steel decks unfold outward from the central shaft with railings locking around them while armor steel plates slide in from outside to clad the tower as welding arcs zip along the seams; solar arrays deploy turning toward the sun, rooftop wind-turbine blades attach and spin up from slow to fast, and a cargo lift cage rides up and down steel cables; around the tower base, electric-fence pylons rise and crisp blue-white arcs snap on one by one into a crackling glowing ring, blasting a clear dent into the mint-green fog below and harmlessly flipping a few goofy zombies backward; warm yellow window lights switch on floor by floor from bottom to top as the girl rides the lift to the top tier and waves back. SFX: clanging steel beams, pneumatic wrenching bolts, sizzling welds, accelerating turbine whoosh, humming power grid, snapping electric arcs. Starting at 22.2s, voiceover says: "Powered up, armed up—now I rule this jungle."
+26–30s, Final Upgrade — Energy Reconstruction: A blue holographic laser grid sweeps upward from base to crown over the steel fortress, turning structures into glowing blue wireframes as it passes; the wireframe breaks apart into hundreds of floating steel cubes spinning in midair, briefly revealing the giant tree trunk still standing at the core; the cubes snap into place to re-form sleek white-and-blue disc platforms rotating and unfurling outward from the central axis in five tapering tiers—each tier emitting a ring of blue light as it locks; a bright blue energy beam ignites from the tree roots straight up through the spire, a transparent dome closes from rim to apex sealing a rooftop garden, and waterfall curtains cascade off platform edges; finally a swarm of small drones rises orbiting the tower while greenery and warm light shine inside the dome and two or three matching glowing megastructures appear along the hazy golden horizon, as the camera pulls massively back into a sweeping aerial panorama of the glorious megastructure. SFX: electronic scan tone, structural disassembly hum, mechanical disc unfurling, deep energy-surge rumble, buzzing drone swarm, with the music soaring to its climax. Starting at 26.2s, voiceover says: "From a single piece of wreckage to a city—how high can you build?"
+Throughout the entire film, the giant tree's trunk and vines remain visible at the core—every stage is clearly a living treehouse wrapped around the tree rather than a standalone tower.
+
+```
+
+<details>
+<summary>Original prompt (Chinese)</summary>
+
+```text
+明亮清新的皮克斯风格3D动画电影质感，光洁圆润的造型，饱和通透的色彩，高调打光，蓝天白云，阳光穿透丛林树冠洒下光斑，繁茂翠绿的树叶，暖黄色窗光，愉快明亮如童话绘本。不要阴暗、不要灰暗、不要脏旧、不要恐怖、不要写实风格。竖版9:16画面。\n主角是一个精神的卡通女孩：深棕色高马尾，红色格纹方巾绑在额头，大而明亮的眼睛，石板蓝色多口袋工装马甲配白色短T恤，卡其色卷边工装短裤，护膝，露指手套，腰间挂着工具腰带。毒雾是柔和发光的薄荷绿色重气体，沉在林地表面缓慢翻卷流动，丧尸是圆脸胖乎乎、薄荷绿皮肤、龅牙、伸着短手的呆萌卡通形象，一点也不恐怖。\n这是一个从头到尾一个连续镜头拍完的30秒长镜头，绝对不许硬切、不许跳切、不许剪辑、不许换场景、不许加转场特效。摄影机全程只做一件事：一路平滑地向上抬升并同时向后拉远，从地面一直升到四百米高空，运动永不停止、永不换机位。所有的建造和变形都必须在画面上真实演出可见的动画过程，结构要一件件地物理生长、吊起、铺开、滑出、展开、拼装，不许直接跳到完成后的样子。\n【声音总要求】全片配一段年轻女声的中文第一人称旁白解说，普通话标准清晰，声音明亮干净、略带一点沙哑的坚定感，像在讲自己的亲身经历。开头两句语速偏快、带喘息和紧张感，中间几句转为温暖踏实，最后两句自信上扬、越说越有底气。旁白音量始终压过环境音。同时配一段渐进推进的冒险感管乐加鼓点配乐，每一次树屋升级的瞬间落一个重音，最后四秒推到最高点不再回落。画面里不要出现任何文字、字幕、数字、界面元素、水印。\n第0到3秒：从密林树叶的缝隙向上仰望蓝天，一架受损的白色客机拖着滚滚白烟斜穿画面并轻微翻滚，碎片穿过树冠洒落，经过时前景叶片颤动。音效是引擎的尖锐哀鸣、金属撕裂声和树叶哗啦响。第0.3秒起旁白说：\"一场空难，把我丢进了这片毒雾森林。\"\n第3到6秒：镜头下移，女孩在阳光斑驳的林间小道上全力狂奔并惊慌回头，马尾和方巾尾端甩动，身后一群呆萌薄荷绿丧尸伸着短手踉跄追赶，其中一只绊倒扑地，远处是冒烟的飞机残骸。音效是急促的脚步、喘息、丧尸低吼和树枝断裂声。第3.2秒起旁白说：\"吸一口毒雾就会变丧尸，我只能往上跑。\"\n第6到8.5秒：女孩抓住垂落的藤蔓、蹬着树皮凸起，攀爬一棵布满苔藓藤蔓的巨树，藤蔓被拉动摆荡，苔藓碎屑飘落，脚下的丧尸群在薄荷绿毒雾里徒劳向上伸手，随着镜头上升后拉逐渐变小沉入雾中。音效是攀爬摩擦声、藤蔓吃力的吱呀声，下方丧尸的嘶声渐远。第6.2秒起旁白说：\"这棵大树，成了我唯一的家。\"\n第8.5到13秒，第一次建造：她坐上空荡的树叉喘气，随后一段白色飞机机身残骸被吱呀作响的绳索滑轮从下方吊起来、晃晃悠悠卡进树叉，落定的闷响震落一片树叶；木板一块块递上来在机身前方从中心向两侧自动铺开成平台；接着吊床在两枝间张开，篝火在铁盆里噗地点燃，第一盏灯笼挂上平台边缘亮起暖黄光，木梯沿树干向下展开；一只毛绒小狗从机身洞口探出头跑上平台摇尾巴。音效是绞盘吱呀、木板落位的咚咚声、钉锤敲击、篝火噗地点燃和小狗叫声。第8.8秒起旁白说：\"捡来一块机身残骸，这就是我的第一个家。\"\n第13到17.5秒，第一次升级，包裹式生长：她拉动绞盘吊上一捆原木，原木一根根横向自己码叠、绕着树干和旧平台垒成结实的原木墙，每根落位都震下木屑；飞机机身不消失，被新墙包进去成为小屋的一整面左墙，舷窗依然清晰可见；屋顶木瓦从屋脊向两侧一片片翻开铺展，石砌烟囱从屋顶长出并立刻冒出白烟；窗框卡入、暖黄灯光在屋内亮起、阳台栏杆围出来、盆栽一个个摆上、晒衣绳拉开挂上彩色衣物、木楼梯绕着树干螺旋向下延伸；空气里满是飞舞的木屑和逆光尘埃。音效是原木落位的连续闷响、木瓦翻铺的哗啦声、砌石声和窗扇吱呀。第13.2秒起旁白说：\"打丧尸、搜物资，换来第一间真正的房子。\"\n第17.5到22秒，第二次升级，浇筑成型：木板模板一块块自己竖起来合拢围住原木小屋形成高高的圆柱形模具，灰色混凝土从顶部灌入、浆液液面可见地一路往上爬满模具，模板同时又向上接高两层使塔身长高；随后模板砰地整体向外爆开哗啦散落，露出光洁的浅灰色混凝土圆塔，灰尘腾起；金属管道破墙而出盘绕塔身，圆形气密舱门自己旋进墙里，轮盘锁转紧，探照灯从塔顶伸出并点亮光柱扫过下方雾面，混凝土楼梯沿侧面一级级展开，绿色藤蔓从塔基迅速攀上塔身，小狗从舱门跑出趴在台阶上。音效是模板落位、混凝土灌注的哗哗声、脱模的爆响、管道钻出的金属摩擦、轮盘锁咔嗒锁死和探照灯启动的嗡鸣。第17.7秒起旁白说：\"混凝土浇出来的塔，毒雾再也钻不进来。\"\n第22到26秒，第三次升级，钢铁搭升穿甲：钢梁从混凝土塔顶一节节向上接高，像自动搭建的脚手架，螺栓在每个接头自旋而入并闪光；多层钢制甲板从中轴一层层向外展开、栏杆随之围起，钢板从外侧滑入贴附塔身如同穿甲，焊接弧光沿缝隙飞窜；太阳能板阵列展开转向太阳，屋顶风车叶片装上后由慢到快旋转，货运吊笼挂上钢索开始沿塔升降；塔基一圈电网桩升起，明亮的蓝白电弧一个接一个啪地点亮串成噼啪作响的光环，在下方薄荷绿毒雾上炸出一圈清晰的凹陷，几只呆萌丧尸无害地向后翻倒；全塔窗户的暖黄灯光由下至上逐层点亮，女孩乘吊笼升上顶层回头挥手。音效是钢梁接合的当当声、螺栓气动旋紧、焊接的嘶啦声、风车加速的呼呼声、电网通电的轰鸣和电弧噼啪炸响。第22.2秒起旁白说：\"通上电，架起炮，这片森林我说了算。\"\n第26到30秒，最终升级，能量重构：一道蓝色全息光栅从塔基向上扫过整座钢铁要塞，扫过之处结构化为发光的蓝色线框；线框解体，钢构件碎成数百个方块向上悬浮并在空中旋转，短暂露出仍矗立在核心的巨树树干；方块落定重组为流畅的白蓝色碟形平台，从中轴一层层旋转展开撑开，共五层、越往上越小，每层展开时边缘迸出一圈蓝光；一道明亮的蓝色能量光柱从树根点亮直贯塔尖，透明的穹顶从边缘向中心合拢封住屋顶花园，瀑布状水幕从平台边缘垂落；最后一群小型无人机升空环绕塔身，穹顶内绿意和暖光透出，朦胧金色的地平线上另有两三座同样的巨构亮着灯；镜头极大幅后拉成为整座辉煌巨构的高空全景。音效是扫描的电子音、结构解体的嗡鸣、碟层展开的机械音、能量灌注的低频轰鸣和无人机群的嗡嗡声，音乐推到最高点。第26.2秒起旁白说：\"从一块残骸，到一座城，你能盖到多高？\"\n全片始终能看见那棵巨树的树干和藤蔓，建筑只是缠绕生长在它身上，任何阶段都要读得出这是一座树屋而不是一座塔。\n
+```
+
+</details>
+
+<a id="image-reference-26"></a>
+### 45. Emerald Data Particles Logo Reveal
+
+`wan3.0-reference-video` · 5s · 16:9 · **[▶ Run on APIKO](https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-26#image-reference-26)** · [Official source](https://help.aliyun.com/zh/model-studio/wan3-video-generation-prompt-guide)
+
+5s 16:9 centered push-in: emerald low-poly particles spiral into a glowing QwenWork logo with boot SFX.
+
+<table>
+<tr><th>Image1</th><th>Output</th></tr>
+<tr><td align="center"><img src="https://media.apiko.app/prompts/wan-3-0/image-reference-26-in-img1.webp" width="220" alt="Image1"></td><td align="center"><a href="https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-26#image-reference-26"><img src="https://media.apiko.app/prompts/wan-3-0/image-reference-26-out.webp" width="360" alt="Emerald Data Particles Logo Reveal"></a></td></tr>
+</table>
+
+**Prompt:**
+
+```text
+Image1 serves as the core visual anchor and material reference. Against a deep pure black background, emerald-green digital light particles (matching the logo's hue) converge rapidly from all edges toward the center. The points appear pixelated or low-poly, trailing ultra-thin fluorescent green tails that trace tech-inspired paths through the dark space.
+As the particles grow denser, they weave at frame center into a flowing energy vortex faintly refracting cool glass- or metal-like luster, while suspended green micro-particles drift slowly to evoke flowing data.
+Stage 1 (0–3s): Slightly left of center, scattered cyan-green light specks spiral inward from all directions, accelerating from slow to fast with angular zigzag trails echoing the logo's geometry, each light streak lingering for roughly 0.3 seconds before fading.
+Stage 2 (3–5s): Particle convergence accelerates into a dense bright light mass spanning about a third of the frame width; the silhouette outline of the QwenWork logo gradually emerges at its heart with a holographic scan sheen inside and an intense green outer glow, as though a system is booting up.
+Camera motion: Slow forward push-in gliding steadily from medium shot toward the central light cluster, keeping symmetrical centering to emphasize focus.
+Sound design: Crisp electronic startup chime + subtle current hum of flowing data, ending with a deep, punchy bass Boom.
+Duration: 5 seconds, aspect ratio: 16:9.
+
+```
+
+<details>
+<summary>Original prompt (Chinese)</summary>
+
+```text
+图1作为核心视觉锚点与材质参考。深邃纯黑背景中，翠绿色（类似Logo色值）的数字化光粒从画面四周向中心区域极速汇聚。光点呈现像素化或低多边形风格，拖着极细的绿色荧光拖尾，在黑色空间中划出充满科技感的轨迹。\n光点逐渐密集，在画面中心交织成一股流动的能量旋涡，隐约折射出类似玻璃或金属的冷冽光泽。悬浮的绿色微粒在空间中缓慢浮动，模拟数据流动的视觉效果。\n阶段1（0-3秒）：画面中心偏左位置，零散的青绿色光点从四面八方呈螺旋状汇入，速度由慢转快，拖尾随光点移动方向呈现折线状弯曲（呼应Logo的几何感），光痕留存约0.3秒后消散。\n阶段2（3-5秒）：光点汇聚加速，密集形成直径约占画面三分之一的高亮光团，光团中心逐渐显现出QwenWork Logo的轮廓剪影，内部开始出现全息投影般的扫描光泽，边缘有强烈的绿色外发光，仿佛系统正在启动。\n运镜：缓慢前推，机位从中景向中心光团匀速推进，画面构图保持中心对称，强调聚焦感。\n音效：《清脆的电子启动音+数据流动的细微电流声，结尾伴随一声低沉有力的重音（Boom）》\n时长：5秒，比例：16:9\n
+```
+
+</details>
+
 <a id="video-reference"></a>
 ## 🎥 Video reference
 
-> Borrow the camera work or motion of a reference clip and change the scene. · 3 cases
+> Borrow the camera work or motion of a reference clip and change the scene. · 10 cases
 
 <a id="video-reference-01"></a>
-### 33. Skateboard Motion, New Rider
+### 46. Skateboard Motion, New Rider
 
-`wan3.0-reference-video` · 5s · 16:9 · **[▶ Run on APIKO](https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-reference-01#video-reference-01)** · [Handbook](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-reference-video` · 5s · 16:9 · **[▶ Run on APIKO](https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-reference-01#video-reference-01)** · [Official source](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 Keeps the reference clip's skateboard moves and trajectory, swapping only the rider for the woman in image 1.
 
@@ -3462,9 +4095,9 @@ Reference video. Replace the skateboarder in @Video1 with the woman and her clot
 </details>
 
 <a id="video-reference-02"></a>
-### 34. Coffee on Rooftop, Reference Camera
+### 47. Coffee on Rooftop, Reference Camera
 
-`wan3.0-reference-video` · 5s · 16:9 · **[▶ Run on APIKO](https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-reference-02#video-reference-02)** · [Handbook](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-reference-video` · 5s · 16:9 · **[▶ Run on APIKO](https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-reference-02#video-reference-02)** · [Official source](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 Borrows the reference clip's camera movement to film a single coffee cup on a rooftop café table.
 
@@ -3489,9 +4122,9 @@ Reference the camera movement of the reference video, and change the scene to a 
 </details>
 
 <a id="video-reference-03"></a>
-### 35. Energy Effect Transfer to Person
+### 48. Energy Effect Transfer to Person
 
-`wan3.0-reference-video` · 5s · 9:16 · **[▶ Run on APIKO](https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-reference-03#video-reference-03)** · [Handbook](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-reference-video` · 5s · 9:16 · **[▶ Run on APIKO](https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-reference-03#video-reference-03)** · [Official source](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 Transfers the energy effect and motion from the reference video onto the person in image 1.
 
@@ -3515,15 +4148,226 @@ The person in image 1 references the energy effect of video 1; generate the same
 
 </details>
 
+<a id="video-reference-04"></a>
+### 49. Clay Render to Photoreal Live-Action
+
+`wan3.0-reference-video` · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-reference-04#video-reference-04)** · [Official source](https://help.aliyun.com/zh/model-studio/wan3-video-generation-prompt-guide)
+
+Converts a clay-render animation into 8K photoreal cinema while locking every frame, move, and silhouette.
+
+<table>
+<tr><th>Video1</th><th>Output</th></tr>
+<tr><td align="center"><a href="https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-reference-04#video-reference-04"><img src="https://media.apiko.app/prompts/wan-3-0/video-reference-04-in-vid1.webp" width="220" alt="Video1"></a></td><td align="center"><a href="https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-reference-04#video-reference-04"><img src="https://media.apiko.app/prompts/wan-3-0/video-reference-04-out.webp" width="360" alt="Clay Render to Photoreal Live-Action"></a></td></tr>
+</table>
+
+**Prompt:**
+
+```text
+Using Video1 (the pure white clay-render animation I uploaded) as the sole blueprint, perform a photorealistic re-render: replace every object and character that is still a pure white matte clay model with real-world materials and colors, rendering a realistic live-action film look without changing anything other than materials and colors.
+[Absolute Invariants — Highest Priority] Camera motion path, speed and direction of every push, pull, pan, tilt, truck, and orbit, shot-scale switch timings, edit points, aspect ratio, total duration, composition, and perspective must match the reference video frame-for-frame—not one frame added or removed, not one second out of sync. Every object's position, orientation, relative scale, count, and mutual occlusion must be copied exactly—no additions, deletions, or shifting. Character bone structure, silhouette, hairstyle volume, body proportions, garment cut, and every motion, walking cadence, crouching reach, and door-push timing must match the clay video completely—no altered actions, no swapped characters. Sunlight direction, shadow angle and length, and frame-by-frame luminance distribution must follow the original clip. Only materials, colors, textures, and the resulting real optical behavior may change.
+[Photorealistic Conversion] Preserve the rounded clay silhouette and proportions while replacing all surfaces with real physical matter: plastered walls become genuine troweled cement with rain streaks, white efflorescence, and moss at the base; tiled roofs become fired clay terracotta tiles with color variation, chipped corners, dust, and dry grass and moss in the seams; doors and windows become aged solid wood with clear grain, worn paint, and cracks, and glass shows real refraction, fingerprints, and faint smudges reflecting sky and trees; stone steps become worn rounded granite polished at the edges by footsteps; wooden barrels and crates become weathered pine with splinters and nail holes, with genuine reddish-brown rust and rust drips on iron hoops and nail heads; the tricycle becomes chipped old blue sheet metal showing primer, oxidized white-rusted galvanized parts, and worn rubber tires caked with mud; the stone well becomes unevenly mortared bluestone with frayed hemp rope and dark damp water stains on the well curb; tree bark shows real fissures and lichen patches, leaves layer authentically with insect holes and backlit veins; paving stones have real cracks, stains, and soil-filled joints; grass tufts have real blades with dry yellow tips; brick walls show real kiln color variation and hollow mortar joints.
+[Character Photorealism] The little girl becomes a real child: an authentic East Asian child's face and skin with real pores, fine peach fuzz, and subsurface scattering, natural flush on cheeks and ears, deep brown irises with real texture and moist specular highlights, individual dark brown eyelashes and eyebrows, real hair strands in bundled locks with flyaways and light brown rim glow in sunlight; clothes are real cotton with weave texture, washed wear, and gravity-driven folds; shoes are real soft leather with scuffing and dried mud on the soles. Facial features must be wholesome East Asian features—almond-shaped eyes, gentle brow ridge, defined cheekbones, straight nose bridge—never Western Caucasian, mixed-race, or heavily made-up faces. The kitten becomes a real shorthair house cat, cream white with ginger-orange tabby markings, distinct fluffy rim-lit fur, pink nose tip, and pupils dilating/contracting with light.
+[Lighting] Strictly retain the clay video's light direction and shadows: warm sunlight slants from upper back-left at roughly 45 degrees with softly edged, uniformly angled shadows, visible dust motes, and subtle aerial perspective in the light shafts; after coloring, maintain a clear warm golden color temperature while shadows fall into cool, crisp sky-blue ambient fill for natural warm-cool contrast; keep all AO dark corners of the clay render as translucent shadow areas carrying bounced environment color with readable detail—never crushed pure black, and highlights never clipped to featureless white.
+[Image Quality] Ultra-HD 8K realistic live-action cinema look, full-frame shallow-to-medium depth of field, natural bokeh and subtle chromatic aberration, path-traced global illumination and true contact shadows, high-resolution non-tiling textures, natural motion blur, filmic color gradation and soft highlight roll-off.
+Style: live-action realistic film texture, natural-light slice-of-life drama, authentic materials and weathering. Quality: 8K UHD, full-frame shallow DOF, path-traced GI, filmic color depth. Lighting: warm sun key from upper back-left with crisp skylight fill, unified long shadows, translucent color-rich darks.
+Do not alter any camera movement, edit point, aspect ratio, duration, composition, or object placement from the original video; do not add or remove any object or character; do not change character bone structure, hairstyle, clothing cut, body proportions, or action timing; do not leave uncolored clay patches, partially white objects, missing-material gray blocks, or misaligned textures; do not produce cartoon, anime, illustration, plastic toy, or fake CG looks; do not produce Caucasian, mixed-race, or heavily made-up faces, face swaps, or age shifts; do not show wireframe grids, axis gizmos, software UI, or interface elements; do not add text, Chinese characters, English letters, numbers, labels, subtitles, watermarks, logos, or platform corner badges; do not allow flickering, texture swimming, clipping, limb distortion, extra fingers, noise, or blown-out highlights.
+
+```
+
+<details>
+<summary>Original prompt (Chinese)</summary>
+
+```text
+以视频1（我上传的纯白 clay render 白模动画）作为唯一蓝本，做一次写实化重渲染：把画面里所有还是纯白哑光素模的物体与角色，全部替换成真实世界的材质与颜色，渲染成写实电影实拍质感的画面，除了材质与颜色之外什么都不许改。\n【绝对保持不变·最高优先级】镜头运动轨迹、每一次推拉摇移与环绕的速度和方向、景别切换的时刻、剪辑点、画面比例、总时长、构图与透视，全部与参考视频逐帧一致，一帧不增删、一秒不错位。场景里每一件物体的位置、朝向、大小比例、数量与相互遮挡关系完全照搬，不许新增、不许删减、不许移动。角色的骨相轮廓、发型体块、身材比例、服装剪裁与全部动作、走路节奏、蹲下伸手与推门的时机，必须与白模视频完全一致，不许改动作、不许换人。阳光方向、投影角度与长度、每一帧的明暗分布照搬原片。唯一允许改变的只有材质、颜色、纹理，以及由此产生的真实光学表现。\n【写实化转换】原白模的卡通圆润造型在写实化后保留其体块轮廓与比例，但表面全部换成真实物质：抹灰墙是真实水泥拉毛墙面，带雨痕、返碱白霜与墙根苔迹；瓦顶是烧结陶土瓦，瓦面有色差、缺角与积灰，瓦缝里有干草与青苔；门窗是老实木，木纹清晰、漆面有磨损与裂纹，玻璃有真实折射、指纹与轻微污渍，反出天空与树影；台阶是磨圆的花岗岩，边角有踩踏磨光；木桶与木箱是有毛刺与钉孔的老松木，铁箍与钉头有真实红褐锈层与流锈痕；三轮车是掉漆见底漆的旧蓝铁皮、镀锌件泛白锈、橡胶轮胎有磨平的花纹与积泥；水井是砌缝不均的青石，麻绳有起毛与断股，井台被水浸出深色湿痕；树皮有真实开裂沟壑与地衣斑块，树叶是真实叶片层叠、有虫洞与透光的叶脉；地面石板有真实的碎裂、色斑与缝隙积土，草丛是真实草叶带枯黄尖端；砖墙有真实烧结色差与灰缝空鼓。\n【人物写实化】小女孩转为真实儿童：真实的东亚儿童面孔与皮肤，皮肤有真实毛孔、绒毛与次表面散射，脸颊与耳廓有自然血色，眼睛是深棕虹膜带真实纹理与湿润反光，睫毛与眉毛是根根可辨的自然深棕，头发是真实发丝，成束有毛躁与飞发，发梢在阳光下透出浅棕边缘光；衣物是真实棉布，有织纹、洗旧感与真实重力垂坠的褶皱，鞋子是真实软皮带磨损与鞋底粘土。五官必须是端正的东亚长相，眼型偏细长、眉骨平缓、颧骨清晰、鼻梁挺直，不允许画成欧美白人、混血或浓妆脸。小猫转为真实短毛家猫，奶油白配橘黄斑纹，毛发根根分明有蓬松边缘光，鼻尖粉、瞳孔随光收缩。\n【光影】完全沿用白模视频的灯光方向与投影：温暖阳光从左后上方约四十五度斜射，投影边缘略柔、方向统一，光柱里有真实浮尘与轻微空气透视；上色后带明确的暖金色温，阴影落在清透的天光冷蓝里，形成自然的暖冷对比；原白模的所有 AO 暗角保留为带环境色溢色的通透暗部，暗部有颜色与细节，不许压成死黑，高光不许过曝成白斑。\n【画质】超高清 8K 写实电影摄影质感，全画幅浅到中等景深、自然的镜头虚化与轻微色散，路径追踪级全局光照与真实接触阴影，纹理分辨率高、无拉伸无重复感，运动模糊自然，胶片级色彩层次与柔和高光滚降。\n风格：写实电影实拍质感、自然光生活片、真实材质与旧化细节。画质：8K 超高清、全画幅浅景深、路径追踪全局光照、胶片色彩层次。光影：左后上方暖阳主光配清透天光辅光，长投影方向统一，暗部通透带环境色。\n禁止改变原视频的任何镜头运动、剪辑点、画面比例、时长、构图与物体摆放；禁止新增或删减任何物体与角色；禁止改变角色骨相、发型、服装剪裁、身材比例与全部动作时机；禁止出现残留的白模区域、局部未上色的纯白物体、材质丢失的灰模块与贴图错位；禁止出现卡通、动漫、插画、塑料玩具与 CG 假质感；禁止出现欧美白人脸、混血脸、浓妆脸、换脸与年龄突变；禁止出现线框网格线、坐标轴、操作界面与任何 UI 元素；禁止出现文字、汉字、英文字母、数字、标注、字幕、水印、Logo 与平台角标；禁止画面闪烁、材质抖动、贴图流动、穿模、肢体畸变、多余手指、噪点与过曝丢结构。\n
+```
+
+</details>
+
+<a id="video-reference-05"></a>
+### 50. Window Rain Phone Call Lip-Sync
+
+`wan3.0-reference-video` · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-reference-05#video-reference-05)** · [Official source](https://help.aliyun.com/zh/model-studio/wan3-video-generation-prompt-guide)
+
+15s slow push-in swapping in Image1's male character, driven by Audio1's timbre with rain and warm-neon lighting.
+
+<table>
+<tr><th>Image1</th><th>Video1</th><th>Audio1</th><th>Output</th></tr>
+<tr><td align="center"><img src="https://media.apiko.app/prompts/wan-3-0/video-reference-05-in-img1.webp" width="220" alt="Image1"></td><td align="center"><a href="https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-reference-05#video-reference-05"><img src="https://media.apiko.app/prompts/wan-3-0/video-reference-05-in-vid1.webp" width="220" alt="Video1"></a></td><td align="center"><a href="https://media.apiko.app/prompts/wan-3-0/video-reference-05-in-aud1.m4a">🎵 Audio1</a></td><td align="center"><a href="https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-reference-05#video-reference-05"><img src="https://media.apiko.app/prompts/wan-3-0/video-reference-05-out.webp" width="360" alt="Window Rain Phone Call Lip-Sync"></a></td></tr>
+</table>
+
+**Prompt:**
+
+```text
+Seamlessly replace the woman in Video1 with the male character from Image1. The character sits by a window holding a phone to his ear and speaking.
+[Voice Timbre & Dialogue] Extract the voice timbre features from Audio1 and have the character say the following lines: "Really? That sounds amazing! When are you coming back? I miss you so much."
+[Lip-Sync & Expressions] The generated speech must accurately drive natural mouth opening and closing. Speaking is accompanied by natural blinking, slight head nods, and breathing, with subtle facial micro-expressions matching the care and nostalgia in the lines.
+[Lighting & Scene] The character's face naturally receives mixed warm indoor light and cool neon light from outside the window. Raindrops slide steadily and slowly down the windowpane in the background, faint steam rises from the coffee on the table, and the character blends naturally into the scene edges with zero cutout artifacts.
+[Camera & Quality] 15-second long take, camera pushes forward very slowly, rock-steady framing, cinematic lighting, 8K resolution, photorealistic.
+```
+
+<details>
+<summary>Original prompt (Chinese)</summary>
+
+```text
+将图1的男性角色无缝替换至视频1的女生。角色坐在窗边，手持手机贴耳说话。
+【音色与台词】提取音频1中的音色特征，并让角色说出以下台词：\"真的吗？听起来很棒！你什么时候回来啊。我好想你啊。\"
+【口型与神态】生成的语音需精准驱动角色的口型自然开合。说话时伴随自然的眨眼、轻微的头部点动和呼吸感，面部微表情需与台词中的关怀、回忆情绪完美契合。
+【光影与场景】人物面部需自然接收室内暖光与窗外霓虹冷光的混合照明。背景窗外雨滴持续缓慢滑落，桌上咖啡有轻微热气升腾，人物与场景边缘融合自然，无抠图痕迹。
+【镜头与画质】15 秒长镜头，镜头极缓慢向前推进，画面极度稳定，电影级光影，8K 分辨率，照片级真实感。
+```
+
+</details>
+
+<a id="video-reference-06"></a>
+### 51. Cyberpunk Chinatown Motion-Matched Fight
+
+`wan3.0-reference-video` · 14s · 16:9 · **[▶ Run on APIKO](https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-reference-06#video-reference-06)** · [Official source](https://help.aliyun.com/zh/model-studio/wan3-video-generation-prompt-guide)
+
+14s fight copying Video1's choreography onto Image1 & Image2 fighters inside Image3's cyberpunk Chinatown.
+
+<table>
+<tr><th>Image1</th><th>Image2</th><th>Image3</th><th>Video1</th><th>Output</th></tr>
+<tr><td align="center"><img src="https://media.apiko.app/prompts/wan-3-0/video-reference-06-in-img1.webp" width="150" alt="Image1"></td><td align="center"><img src="https://media.apiko.app/prompts/wan-3-0/video-reference-06-in-img2.webp" width="150" alt="Image2"></td><td align="center"><img src="https://media.apiko.app/prompts/wan-3-0/video-reference-06-in-img3.webp" width="150" alt="Image3"></td><td align="center"><a href="https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-reference-06#video-reference-06"><img src="https://media.apiko.app/prompts/wan-3-0/video-reference-06-in-vid1.webp" width="150" alt="Video1"></a></td><td align="center"><a href="https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-reference-06#video-reference-06"><img src="https://media.apiko.app/prompts/wan-3-0/video-reference-06-out.webp" width="360" alt="Cyberpunk Chinatown Motion-Matched Fight"></a></td></tr>
+</table>
+
+**Prompt:**
+
+```text
+Referencing the character appearances in Image1 and Image2 and referencing only the motion from Video1, generate a 14-second fighting video. Keep the characters' facial features, hairstyles, body builds, and outfits true to the provided reference images and consistent throughout. Have the characters replicate all actions, poses, cadence, and pauses from the reference video—preserving exact action order, range, speed, and timing, keeping the original video's music unchanged, with expressions shifting naturally to match the action rhythm. Use the reference video strictly for motion control without inheriting its character appearances. The final output must be in normal full color with stable characters, fluid motion, and no subtitles or watermarks. Keep faces steady and body anatomy accurate, with natural fingers and limbs, no limb clipping, no pose tangling, and no malformed hand gestures; if the original video shows obvious hand or limb distortion—especially during spins—slightly adjust the hand motion to keep it natural.
+Use Image3's environment as the setting: a cyberpunk futuristic Chinatown street with a Chinese archway, neon signs, red lanterns, holographic billboards, stone lions, wet reflective asphalt, towering futuristic city skyscrapers, and flying vehicles in the distance. The two fight head-on in this street; keep the building structures, sign layout, lighting atmosphere, and color tone strictly true to Image3 without swapping to another location. Image1's character (black-haired girl in a dark gold-embroidered qipao vest, white shirt, and long braid) and Image2's character (white-haired girl in a red combat outfit with silver armor) are the two fighters—lock each fighter's look to her own reference image without mixing or swapping outfits or hair colors.
+```
+
+<details>
+<summary>Original prompt (Chinese)</summary>
+
+```text
+参考图1、图2的人物角色，仅参考视频1的视频动作，生成14s的打斗视频。人物的长相、发型、体型和服装参考提供的图片，全程保持一致。人物复刻参考视频中的全部动作、姿态、节奏和停顿，动作顺序、幅度、速度和发生时机保持一致，保留原视频的音乐不变；表情跟随动作节奏自然变化。参考视频只用于动作控制，不继承其人物外观。最终画面正常彩色，人物稳定，动作流畅，无字幕、无水印。人物面部稳定，身体结构正确，手指和四肢自然，无肢体穿插，无姿态错乱，无畸形手势，如果原视频手部肢体结构有明显畸形，尤其是转身的过程中，手部如果有畸形、不协调的问题，可以轻微调整动作。
+场景使用图3的环境：赛博朋克风格的未来唐人街街道，中式牌楼与霓虹招牌、红灯笼、全息广告牌、石狮子、湿润反光的柏油路面，远处高耸的未来都市建筑群与空中飞行器。两人在这条街道上正面交手，环境的建筑结构、招牌布局、光照气氛和色调全程保持图3的样子，不要替换成其它场景。图1角色（深色金花刺绣旗袍马甲、白衬衫、长麻花辫的黑发少女）与图2角色（白色长发、红色劲装配银色护甲的少女）为打斗双方，两人各自的外观锁定各自的参考图，不要混淆、不要互换服装发色。
+```
+
+</details>
+
+<a id="video-reference-07"></a>
+### 52. Hair Dryer Exploded Diagram Motion
+
+`wan3.0-reference-video` · 4s · 16:9 · **[▶ Run on APIKO](https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-reference-07#video-reference-07)** · [Official source](https://help.aliyun.com/zh/model-studio/wan3-video-generation-prompt-guide)
+
+Converts Video1 into a 4K illustrated exploded view showing internal hair dryer parts, ring chip, and motor.
+
+<table>
+<tr><th>Image1</th><th>Image2</th><th>Video1</th><th>Output</th></tr>
+<tr><td align="center"><img src="https://media.apiko.app/prompts/wan-3-0/video-reference-07-in-img1.webp" width="220" alt="Image1"></td><td align="center"><img src="https://media.apiko.app/prompts/wan-3-0/video-reference-07-in-img2.webp" width="220" alt="Image2"></td><td align="center"><a href="https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-reference-07#video-reference-07"><img src="https://media.apiko.app/prompts/wan-3-0/video-reference-07-in-vid1.webp" width="220" alt="Video1"></a></td><td align="center"><a href="https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-reference-07#video-reference-07"><img src="https://media.apiko.app/prompts/wan-3-0/video-reference-07-out.webp" width="360" alt="Hair Dryer Exploded Diagram Motion"></a></td></tr>
+</table>
+
+**Prompt:**
+
+```text
+Transform Video1 into an illustrated graphic style: an exploded hair dryer diagram showing detailed internal components, a ring-shaped chip, an internal annular motor module, motion graphics, 4K ultra-HD.
+```
+
+<details>
+<summary>Original prompt (Chinese)</summary>
+
+```text
+把视频1改为图片风格，吹风机拆解图，细致的内部零件，环形芯片，内部环形电机模块，动态图形，4K高清
+```
+
+</details>
+
+<a id="video-reference-08"></a>
+### 53. MG Logo Reveal Matching Reference
+
+`wan3.0-reference-video` · 3s · 16:9 · **[▶ Run on APIKO](https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-reference-08#video-reference-08)** · [Official source](https://help.aliyun.com/zh/model-studio/wan3-video-generation-prompt-guide)
+
+Replicates Video1's logo and text reveal effects between Image1 first frame and Image2 last frame in sleek MG style.
+
+<table>
+<tr><th>Image1</th><th>Image2</th><th>Video1</th><th>Output</th></tr>
+<tr><td align="center"><img src="https://media.apiko.app/prompts/wan-3-0/video-reference-08-in-img1.webp" width="220" alt="Image1"></td><td align="center"><img src="https://media.apiko.app/prompts/wan-3-0/video-reference-08-in-img2.webp" width="220" alt="Image2"></td><td align="center"><a href="https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-reference-08#video-reference-08"><img src="https://media.apiko.app/prompts/wan-3-0/video-reference-08-in-vid1.webp" width="220" alt="Video1"></a></td><td align="center"><a href="https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-reference-08#video-reference-08"><img src="https://media.apiko.app/prompts/wan-3-0/video-reference-08-out.webp" width="360" alt="MG Logo Reveal Matching Reference"></a></td></tr>
+</table>
+
+**Prompt:**
+
+```text
+First frame: use Image1 as the opening first frame of the video.
+Last frame: use Image2 as the closing last frame of the video.
+Replicate the logo reveal VFX and dynamic text entrance effects from Video1, generating a professional MG (Motion Graphics) animation style with an overall clean, crisp, beat-synced, high-tech tone.
+```
+
+<details>
+<summary>Original prompt (Chinese)</summary>
+
+```text
+首帧：使用图1作为视频开头第一帧。
+尾帧：使用图2作为视频结尾最后一帧。
+需复刻视频1中 logo出现的动画特效 和 文字出现的动态效果，并生成专业的 MG动画风格（Motion Graphics，动态图形设计），整体视觉呈现\"科技感、卡点节奏、干净利落\"的调性。
+```
+
+</details>
+
+<a id="video-reference-09"></a>
+### 54. Hollywood Musical Group Dance Swap
+
+`wan3.0-reference-video` · 13s · 16:9 · **[▶ Run on APIKO](https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-reference-09#video-reference-09)** · [Official source](https://help.aliyun.com/zh/model-studio/wan3-video-generation-prompt-guide)
+
+Replaces Video1's male lead with Image1's female center and backup dancers with Image2 in synced musical motion.
+
+<table>
+<tr><th>Image1</th><th>Image2</th><th>Video1</th><th>Output</th></tr>
+<tr><td align="center"><img src="https://media.apiko.app/prompts/wan-3-0/video-reference-09-in-img1.webp" width="220" alt="Image1"></td><td align="center"><img src="https://media.apiko.app/prompts/wan-3-0/video-reference-09-in-img2.webp" width="220" alt="Image2"></td><td align="center"><a href="https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-reference-09#video-reference-09"><img src="https://media.apiko.app/prompts/wan-3-0/video-reference-09-in-vid1.webp" width="220" alt="Video1"></a></td><td align="center"><a href="https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-reference-09#video-reference-09"><img src="https://media.apiko.app/prompts/wan-3-0/video-reference-09-out.webp" width="360" alt="Hollywood Musical Group Dance Swap"></a></td></tr>
+</table>
+
+**Prompt:**
+
+```text
+Referencing the camera motion, shot sizes, editing cadence, and dance choreography of Video1, use Image1 as the center female lead replacing the male lead in the original video—closely following the original video as the character enters from the right side of the frame. Maintain high consistency in facial appearance, hairstyle, body proportions, and presence, accurately reproducing all of the male lead's dance moves and rhythm from the original video; use Image2 for the surrounding backup dancers, matching the original dancers' positions, formation changes, and synchronized choreography. Overall visual quality is hyper-realistic cinema blending the camera language of Hollywood musical action blockbusters, with silky-smooth movement, steady fluid camera work, and pinpoint beat-synced pacing.
+```
+
+<details>
+<summary>Original prompt (Chinese)</summary>
+
+```text
+参考视频1的运镜、景别、镜头节奏和舞蹈编排，使用图1作为C位女主，替换原视频中的男主，完全参考原视频，人物从画面右侧进入。保持人物外貌、发型、身材和气质高度一致，高度还原原视频中男主的全部舞蹈动作与节奏；使用图2作为周边伴舞，匹配原视频伴舞的站位、队形变化和同步动作。整体为超写实影视质感，融合好莱坞歌舞动作大片的镜头语言，动作丝滑流畅，运镜稳定顺滑，节奏精准卡点。
+```
+
+</details>
+
+<a id="video-reference-10"></a>
+### 55. White Cyclorama Phone-Shot Dance Copy
+
+`wan3.0-reference-video` · 7s · 9:16 · **[▶ Run on APIKO](https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-reference-10#video-reference-10)** · [Official source](https://help.aliyun.com/zh/model-studio/wan3-video-generation-prompt-guide)
+
+Single-take phone-style dance video in a bright white cyclorama studio, copying Video1's choreography onto Image1.
+
+<table>
+<tr><th>Image1</th><th>Video1</th><th>Output</th></tr>
+<tr><td align="center"><img src="https://media.apiko.app/prompts/wan-3-0/video-reference-10-in-img1.webp" width="220" alt="Image1"></td><td align="center"><a href="https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-reference-10#video-reference-10"><img src="https://media.apiko.app/prompts/wan-3-0/video-reference-10-in-vid1.webp" width="220" alt="Video1"></a></td><td align="center"><a href="https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-reference-10#video-reference-10"><img src="https://media.apiko.app/prompts/wan-3-0/video-reference-10-out.webp" width="360" alt="White Cyclorama Phone-Shot Dance Copy"></a></td></tr>
+</table>
+
+**Prompt:**
+
+```text
+Referencing the character from Image1 and referencing only the motion from Video1, generate a single continuous one-take dance video with authentic smartphone-shot texture in a pure white cyclorama studio—bright even soft lighting, clean background, camera largely static, zero transitions, and zero cuts. Keep the person's facial appearance, hairstyle, body build, and outfit true to the provided image throughout. Have the dancer replicate all moves, postures, cadence, and pauses from the reference video—preserving exact action order, range, speed, and timing, keeping the original music unchanged, with facial expressions shifting naturally with the beat. Use the reference video strictly for motion control without inheriting its character appearance. Final video must be normal full color with a stable subject, fluid motion, and no subtitles or watermarks. Keep face stable and body anatomy accurate with natural fingers and limbs, no limb clipping, no pose errors, and no malformed hands; if the original video has noticeable hand distortion—especially during turns—slightly adjust the hand motion to keep it natural.
+```
+
+<details>
+<summary>Original prompt (Chinese)</summary>
+
+```text
+参考图1的人物角色，仅参考视频1的视频动作，生成一段一镜到底、真实手机拍摄质感的纯白无影棚舞蹈视频，明亮均匀柔光，背景干净，镜头基本固定，无转场、无切镜。人物的长相、发型、体型和服装参考提供的图片，全程保持一致。人物复刻参考视频中的全部动作、姿态、节奏和停顿，动作顺序、幅度、速度和发生时机保持一致，保留原视频的音乐不变；表情跟随动作节奏自然变化。参考视频只用于动作控制，不继承其人物外观。最终画面正常彩色，人物稳定，动作流畅，无字幕、无水印。人物面部稳定，身体结构正确，手指和四肢自然，无肢体穿插，无姿态错乱，无畸形手势，如果原视频手部肢体结构有明显畸形，尤其是转身的过程中，手部如果有畸形、不协调的问题，可以轻微调整动作。
+```
+
+</details>
+
 <a id="audio-reference"></a>
 ## 🎵 Audio reference
 
 > Set a voice, a beat or a mood from audio you upload. · 3 cases
 
 <a id="audio-reference-01"></a>
-### 36. Gym Buddies Plan Their Workout
+### 56. Gym Buddies Plan Their Workout
 
-`wan3.0-reference-video` · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=audio-reference-01#audio-reference-01)** · [Handbook](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-reference-video` · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=audio-reference-01#audio-reference-01)** · [Official source](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 Two women stand side by side by treadmills trading lines in reference voices, in a bright, realistic gym.
 
@@ -3548,9 +4392,9 @@ Define the woman in image 1 as Subject 1, and the woman in image 2 as Subject 2.
 </details>
 
 <a id="audio-reference-02"></a>
-### 37. Idol Dance to Audio Beat
+### 57. Idol Dance to Audio Beat
 
-`wan3.0-reference-video` · 15s · 9:16 · **[▶ Run on APIKO](https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=audio-reference-02#audio-reference-02)** · [Handbook](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-reference-video` · 15s · 9:16 · **[▶ Run on APIKO](https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=audio-reference-02#audio-reference-02)** · [Official source](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 A vertical fixed shot of a young woman dancing an idol routine in a kitchen, choreographed to the reference audio's beats.
 
@@ -3579,9 +4423,9 @@ Smooth motion, natural limb proportions.
 </details>
 
 <a id="audio-reference-03"></a>
-### 38. Man on Phone by the Window
+### 58. Man on Phone by the Window
 
-`wan3.0-reference-video` · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=audio-reference-03#audio-reference-03)** · [Handbook](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-reference-video` · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=audio-reference-03#audio-reference-03)** · [Official source](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 Swaps the man from image 1 into the woman's place, voiced with the reference timbre, for a 15-second window-side call.
 
@@ -3620,12 +4464,12 @@ Seamlessly replace the male character in image @Image1 into the woman in video @
 <a id="video-edit"></a>
 ## ✂️ Video editing
 
-> Change one thing in an existing clip and leave the rest as it was. · 15 cases
+> Change one thing in an existing clip and leave the rest as it was. · 18 cases
 
 <a id="video-edit-01"></a>
-### 39. Pool Clutter Removal
+### 59. Pool Clutter Removal
 
-`wan3.0-reference-video` · 5s · 16:9 · **[▶ Run on APIKO](https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-edit-01#video-edit-01)** · [Handbook](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-reference-video` · 5s · 16:9 · **[▶ Run on APIKO](https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-edit-01#video-edit-01)** · [Official source](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 Removes floats and poolside clutter by filling with surrounding water and paving, keeping the floating woman untouched.
 
@@ -3650,9 +4494,9 @@ Remove all the blue and yellow swim rings from the pool surface in video 1, and 
 </details>
 
 <a id="video-edit-02"></a>
-### 40. Add Vase to Wooden Table
+### 60. Add Vase to Wooden Table
 
-`wan3.0-reference-video` · 5s · 16:9 · **[▶ Run on APIKO](https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-edit-02#video-edit-02)** · [Handbook](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-reference-video` · 5s · 16:9 · **[▶ Run on APIKO](https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-edit-02#video-edit-02)** · [Official source](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 Inserts the vase from image 1 onto an empty spot on the table, matching window light, with the woman's motion unchanged.
 
@@ -3677,9 +4521,9 @@ Edit video 1: on the empty spot on the wooden table to the right of the woman, a
 </details>
 
 <a id="video-edit-03"></a>
-### 41. Remove Man on the Left
+### 61. Remove Man on the Left
 
-`wan3.0-reference-video` · 5s · 16:9 · **[▶ Run on APIKO](https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-edit-03#video-edit-03)** · [Handbook](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-reference-video` · 5s · 16:9 · **[▶ Run on APIKO](https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-edit-03#video-edit-03)** · [Official source](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 Erases the man on the left and fills the gap with background, leaving the other people and motion intact.
 
@@ -3704,9 +4548,9 @@ Remove the man on the left in video 1, and naturally fill that position with the
 </details>
 
 <a id="video-edit-04"></a>
-### 42. Girl Re-cast as Young Woman
+### 62. Girl Re-cast as Young Woman
 
-`wan3.0-reference-video` · 5s · 16:9 · **[▶ Run on APIKO](https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-edit-04#video-edit-04)** · [Handbook](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-reference-video` · 5s · 16:9 · **[▶ Run on APIKO](https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-edit-04#video-edit-04)** · [Official source](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 Keeps the upward gaze and street scene while the child becomes a twenty-something woman in a slim long dress.
 
@@ -3731,9 +4575,9 @@ In video 1, the little girl becomes a young woman of about twenty with a mature 
 </details>
 
 <a id="video-edit-05"></a>
-### 43. Enlarged Sailboat on Water
+### 63. Enlarged Sailboat on Water
 
-`wan3.0-reference-video` · 5s · 16:9 · **[▶ Run on APIKO](https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-edit-05#video-edit-05)** · [Handbook](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-reference-video` · 5s · 16:9 · **[▶ Run on APIKO](https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-edit-05#video-edit-05)** · [Official source](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 Scales up the sailboat on the left proportionally, with sharper mast and sail details and matching reflections.
 
@@ -3758,9 +4602,9 @@ In video 1, scale the sailboat on the left up proportionally to make it more vis
 </details>
 
 <a id="video-edit-06"></a>
-### 44. Remove Hat, Show Natural Hair
+### 64. Remove Hat, Show Natural Hair
 
-`wan3.0-reference-video` · 5s · 16:9 · **[▶ Run on APIKO](https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-edit-06#video-edit-06)** · [Handbook](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-reference-video` · 5s · 16:9 · **[▶ Run on APIKO](https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-edit-06#video-edit-06)** · [Official source](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 Removes the hat from the woman's head to reveal natural hair, with her motion and the rest of the frame unchanged.
 
@@ -3785,9 +4629,9 @@ Remove the hat from the woman's head in video 1, revealing a natural hairstyle. 
 </details>
 
 <a id="video-edit-07"></a>
-### 45. Half-Buried Rock on Beach
+### 65. Half-Buried Rock on Beach
 
-`wan3.0-reference-video` · 10s · 16:9 · **[▶ Run on APIKO](https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-edit-07#video-edit-07)** · [Handbook](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-reference-video` · 10s · 16:9 · **[▶ Run on APIKO](https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-edit-07#video-edit-07)** · [Official source](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 Adds a rock half-buried in wet sand, with receding waves gently lapping at its base.
 
@@ -3812,9 +4656,9 @@ Edit the content of video 1. Add a rock on the beach, half-buried in the wet san
 </details>
 
 <a id="video-edit-08"></a>
-### 46. Skater Swapped to Short-Haired Woman
+### 66. Skater Swapped to Short-Haired Woman
 
-`wan3.0-reference-video` · 5s · 16:9 · **[▶ Run on APIKO](https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-edit-08#video-edit-08)** · [Handbook](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-reference-video` · 5s · 16:9 · **[▶ Run on APIKO](https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-edit-08#video-edit-08)** · [Official source](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 Keeps the skating moves and skate park, swapping the rider for a short-haired woman in a sports tank and cargo pants.
 
@@ -3839,9 +4683,9 @@ Edit the video: replace the skateboarder in video 1 with a short-haired woman we
 </details>
 
 <a id="video-edit-09"></a>
-### 47. Remove Sunglasses, Show Eye Makeup
+### 67. Remove Sunglasses, Show Eye Makeup
 
-`wan3.0-reference-video` · 5s · 16:9 · **[▶ Run on APIKO](https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-edit-09#video-edit-09)** · [Handbook](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-reference-video` · 5s · 16:9 · **[▶ Run on APIKO](https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-edit-09#video-edit-09)** · [Official source](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 Removes the woman's sunglasses to reveal natural eye makeup and gaze, with everything else unchanged.
 
@@ -3866,9 +4710,9 @@ Edit the video: remove the woman's sunglasses in video 1, revealing her natural 
 </details>
 
 <a id="video-edit-10"></a>
-### 48. Brighten With TV-Style Three-Point Light
+### 68. Brighten With TV-Style Three-Point Light
 
-`wan3.0-reference-video` · 5s · 16:9 · **[▶ Run on APIKO](https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-edit-10#video-edit-10)** · [Handbook](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-reference-video` · 5s · 16:9 · **[▶ Run on APIKO](https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-edit-10#video-edit-10)** · [Official source](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 Brightens the whole frame with soft TV-style three-point lighting, removing the hard shadow on the man's right cheek.
 
@@ -3893,9 +4737,9 @@ Edit the video: brighten the overall lighting of video 1, adopting soft TV-drama
 </details>
 
 <a id="video-edit-11"></a>
-### 49. Swap Positions: Suited Man and Ostrich
+### 69. Swap Positions: Suited Man and Ostrich
 
-`wan3.0-reference-video` · 5s · 16:9 · **[▶ Run on APIKO](https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-edit-11#video-edit-11)** · [Handbook](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-reference-video` · 5s · 16:9 · **[▶ Run on APIKO](https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-edit-11#video-edit-11)** · [Official source](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 The suited man and the ostrich swap places, with matching walking rhythm and the street background unchanged.
 
@@ -3920,9 +4764,9 @@ Edit the video: swap the positions of the suited man and the ostrich in video 1.
 </details>
 
 <a id="video-edit-12"></a>
-### 50. Whole Clip to Claymation
+### 70. Whole Clip to Claymation
 
-`wan3.0-reference-video` · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-edit-12#video-edit-12)** · [Handbook](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-reference-video` · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-edit-12#video-edit-12)** · [Official source](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 Restyles the entire clip as claymation while keeping the original content.
 
@@ -3947,9 +4791,9 @@ Edit the video: change the style of the video to claymation style.
 </details>
 
 <a id="video-edit-13"></a>
-### 51. Swap Line to English Dialogue
+### 71. Swap Line to English Dialogue
 
-`wan3.0-reference-video` · 5s · 16:9 · **[▶ Run on APIKO](https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-edit-13#video-edit-13)** · [Handbook](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-reference-video` · 5s · 16:9 · **[▶ Run on APIKO](https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-edit-13#video-edit-13)** · [Official source](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 Keeps the picture and motion, rewriting the young man's line into a short English sentence about a deal and vanishing.
 
@@ -3974,9 +4818,9 @@ Edit the video: change the young man's line to: “The deal is done.Now... we di
 </details>
 
 <a id="video-edit-14"></a>
-### 52. Reference Hats and Denim Shirt
+### 72. Reference Hats and Denim Shirt
 
-`wan3.0-reference-video` · 5s · 16:9 · **[▶ Run on APIKO](https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-edit-14#video-edit-14)** · [Handbook](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-reference-video` · 5s · 16:9 · **[▶ Run on APIKO](https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-edit-14#video-edit-14)** · [Official source](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 Puts the reference hats on both people and swaps the man's shirt for a washed-blue denim shirt, with motion unchanged.
 
@@ -4001,9 +4845,9 @@ Edit the video: the woman in video 1 wears the hat from image 1, fitting natural
 </details>
 
 <a id="video-edit-15"></a>
-### 53. Man Picks Up Guitar and Plays
+### 73. Man Picks Up Guitar and Plays
 
-`wan3.0-reference-video` · 15s · 9:16 · **[▶ Run on APIKO](https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-edit-15#video-edit-15)** · [Handbook](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-reference-video` · 15s · 9:16 · **[▶ Run on APIKO](https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-edit-15#video-edit-15)** · [Official source](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 Rewrites the plot so the man picks up a guitar and starts playing a tune right away.
 
@@ -4027,15 +4871,96 @@ Reshape the plot of @Video1: the man directly picks up a guitar and begins playi
 
 </details>
 
+<a id="video-edit-16"></a>
+### 74. Skateboard Motion, New Rider Swap
+
+`wan3.0-reference-video` · 5s · 16:9 · **[▶ Run on APIKO](https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-edit-16#video-edit-16)** · [Official source](https://help.aliyun.com/zh/model-studio/wan3-video-generation-prompt-guide)
+
+Replaces the skateboarder in Video1 with the woman and outfit from Image1 while preserving motion and park.
+
+<table>
+<tr><th>Image1</th><th>Source video</th><th>Output</th></tr>
+<tr><td align="center"><img src="https://media.apiko.app/prompts/wan-3-0/video-edit-16-in-img1.webp" width="220" alt="Image1"></td><td align="center"><a href="https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-edit-16#video-edit-16"><img src="https://media.apiko.app/prompts/wan-3-0/video-edit-16-in-vid1.webp" width="220" alt="Source video"></a></td><td align="center"><a href="https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-edit-16#video-edit-16"><img src="https://media.apiko.app/prompts/wan-3-0/video-edit-16-out.webp" width="360" alt="Skateboard Motion, New Rider Swap"></a></td></tr>
+</table>
+
+**Prompt:**
+
+```text
+Reference video: replace the skateboarding man in Video1 with the woman and her clothing from Image1. Note: replace only the person—keep the original video's skateboarding moves, motion trajectory, and skatepark background completely unchanged.
+```
+
+<details>
+<summary>Original prompt (Chinese)</summary>
+
+```text
+参考视频，视频1中的滑板男人替换为图片1中的女人和衣服，注意：只替换人物，保留原视频中滑板动作、运动轨迹和滑板场背景完全保持不变。
+```
+
+</details>
+
+<a id="video-edit-17"></a>
+### 75. Claymation Style Video Restyle
+
+`wan3.0-reference-video` · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-edit-17#video-edit-17)** · [Official source](https://help.aliyun.com/zh/model-studio/wan3-video-generation-prompt-guide)
+
+Edits Video1 to transform its entire visual style into handcrafted claymation.
+
+<table>
+<tr><th>Source video</th><th>Output</th></tr>
+<tr><td align="center"><a href="https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-edit-17#video-edit-17"><img src="https://media.apiko.app/prompts/wan-3-0/video-edit-17-in-vid1.webp" width="220" alt="Source video"></a></td><td align="center"><a href="https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-edit-17#video-edit-17"><img src="https://media.apiko.app/prompts/wan-3-0/video-edit-17-out.webp" width="360" alt="Claymation Style Video Restyle"></a></td></tr>
+</table>
+
+**Prompt:**
+
+```text
+Edit Video1 to transform the entire video style into a claymation animation style.
+```
+
+<details>
+<summary>Original prompt (Chinese)</summary>
+
+```text
+编辑视频，将视频风格变为粘土动画风格。
+```
+
+</details>
+
+<a id="video-edit-18"></a>
+### 76. Rewrite Story: Man Plays Guitar
+
+`wan3.0-reference-video` · 15s · 9:16 · **[▶ Run on APIKO](https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-edit-18#video-edit-18)** · [Official source](https://help.aliyun.com/zh/model-studio/wan3-video-generation-prompt-guide)
+
+Rewrites Video1's storyline so the man picks up a guitar and performs a piece of music.
+
+<table>
+<tr><th>Source video</th><th>Output</th></tr>
+<tr><td align="center"><a href="https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-edit-18#video-edit-18"><img src="https://media.apiko.app/prompts/wan-3-0/video-edit-18-in-vid1.webp" width="220" alt="Source video"></a></td><td align="center"><a href="https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-edit-18#video-edit-18"><img src="https://media.apiko.app/prompts/wan-3-0/video-edit-18-out.webp" width="360" alt="Rewrite Story: Man Plays Guitar"></a></td></tr>
+</table>
+
+**Prompt:**
+
+```text
+Reshape the storyline of Video1 so the man immediately picks up a guitar and starts playing a piece of music.
+```
+
+<details>
+<summary>Original prompt (Chinese)</summary>
+
+```text
+重塑视频1的剧情，让男人直接拿起吉他开始演奏一段音乐。
+```
+
+</details>
+
 <a id="video-extend"></a>
 ## ⏩ Video extension
 
 > Continue a clip with new action, dialogue and sound. · 3 cases
 
 <a id="video-extend-01"></a>
-### 54. Teahouse Shipment Negotiation
+### 77. Teahouse Shipment Negotiation
 
-`wan3.0-reference-video` · 20s · 16:9 · **[▶ Run on APIKO](https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-extend-01#video-extend-01)** · [Handbook](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-reference-video` · 20s · 16:9 · **[▶ Run on APIKO](https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-extend-01#video-extend-01)** · [Official source](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 Extends the clip 15 seconds: two gowned men settle a shipment deadline in a teahouse with a tabletop tap and a raised lid bowl.
 
@@ -4060,9 +4985,9 @@ Extend video 1 by 15 seconds. Character A is a man with a slicked-back hairstyle
 </details>
 
 <a id="video-extend-02"></a>
-### 55. Waltz Invitation in Ballroom
+### 78. Waltz Invitation in Ballroom
 
-`wan3.0-reference-video` · 20s · 16:9 · **[▶ Run on APIKO](https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-extend-02#video-extend-02)** · [Handbook](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-reference-video` · 20s · 16:9 · **[▶ Run on APIKO](https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-extend-02#video-extend-02)** · [Official source](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 Extends the clip 15 seconds: in a ballroom, the gentleman offers his hand and the pair step onto the floor to waltz.
 
@@ -4087,9 +5012,9 @@ Extend video 1 forward by 15 seconds. Character A is a man with short brown hair
 </details>
 
 <a id="video-extend-03"></a>
-### 56. Snowy Path Smile, Both Ways
+### 79. Snowy Path Smile, Both Ways
 
-`wan3.0-reference-video` · 10s · 16:9 · **[▶ Run on APIKO](https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-extend-03#video-extend-03)** · [Handbook](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-reference-video` · 10s · 16:9 · **[▶ Run on APIKO](https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-extend-03#video-extend-03)** · [Official source](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 Adds two seconds before and three after: the girl walks toward the lens, breathes in the cold, then catches a snowflake and smiles.
 
@@ -4116,12 +5041,12 @@ Extend two seconds forward, using the video as the middle section: the camera sm
 <a id="first-last-frame"></a>
 ## 🎞️ First and last frame
 
-> Pin the opening frame, or both ends, and describe what happens between them. · 3 cases
+> Pin the opening frame, or both ends, and describe what happens between them. · 6 cases
 
 <a id="first-last-frame-01"></a>
-### 57. Ink Swordsman in Bamboo Grove
+### 80. Ink Swordsman in Bamboo Grove
 
-`wan3.0-image-to-video` · 20s · 9:16 · **[▶ Run on APIKO](https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=first-last-frame-01#first-last-frame-01)** · [Handbook](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-image-to-video` · 20s · 9:16 · **[▶ Run on APIKO](https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=first-last-frame-01#first-last-frame-01)** · [Official source](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 An ink-painted swordsman in a bamboo grove faces two assassins across five timed beats, ending on a frozen strike.
 
@@ -4211,9 +5136,9 @@ Third strike: the swordsman's blade tip points directly at the other assassin's 
 </details>
 
 <a id="first-last-frame-02"></a>
-### 58. Woman in Straw Hat Remembers
+### 81. Woman in Straw Hat Remembers
 
-`wan3.0-image-to-video` · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=first-last-frame-02#first-last-frame-02)** · [Handbook](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-image-to-video` · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=first-last-frame-02#first-last-frame-02)** · [Official source](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 Bridges two first-and-last frames across four 35mm film shots, from a rose garden to a rain-streaked car window, fading to black.
 
@@ -4258,9 +5183,9 @@ An extreme close-up of the face. The woman slowly closes her eyes beside the car
 </details>
 
 <a id="first-last-frame-03"></a>
-### 59. West Lake Water Goddess
+### 82. West Lake Water Goddess
 
-`wan3.0-image-to-video` · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=first-last-frame-03#first-last-frame-03)** · [Handbook](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-image-to-video` · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=first-last-frame-03#first-last-frame-03)** · [Official source](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 Between two anchor frames, a drop of West Lake water becomes a water goddess in one unbroken take, blue-teal against gold.
 
@@ -4304,6 +5229,128 @@ She stops, turns back to look into the lens, and the camera slowly pushes in to 
 
 </details>
 
+<a id="first-last-frame-04"></a>
+### 83. Ink-Wash Bamboo Duel
+
+`wan3.0-image-to-video` · 20s · 9:16 · **[▶ Run on APIKO](https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=first-last-frame-04#first-last-frame-04)** · [Official source](https://help.aliyun.com/zh/model-studio/wan3-video-generation-prompt-guide)
+
+20s first-frame ink-wash martial arts duel: a lone swordsman defeats two assassins amid flying bamboo leaves.
+
+<table>
+<tr><th>First frame</th><th>Output</th></tr>
+<tr><td align="center"><img src="https://media.apiko.app/prompts/wan-3-0/first-last-frame-04-in-img1.webp" width="220" alt="First frame"></td><td align="center"><a href="https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=first-last-frame-04#first-last-frame-04"><img src="https://media.apiko.app/prompts/wan-3-0/first-last-frame-04-out.webp" width="360" alt="Ink-Wash Bamboo Duel"></a></td></tr>
+</table>
+
+**Prompt:**
+
+```text
+(0:00–0:03) Camera: Medium shot.
+Visual: Continuing the ink-wash bamboo forest scene from Image1. A swordsman wearing a bamboo hat and dark ink robe stands in silhouette at the center of dense swirling mist and swaying bamboo shadows.
+Action: His left hand rests lightly on the hilt while bamboo leaves drift down in the breeze.
+Atmosphere: Silent, oppressive, with clearly visible ink-wash bleeding grain.
+(0:03–0:08) Plot introduction, Camera: Close-up.
+Plot: The swordsman senses killing intent.
+Visual: Camera pushes rapidly into a close-up beneath the rim of his bamboo hat.
+Details: Under the hat's brim, a pair of sharp, resolute eyes appear like drawn blades; ink-wash beads of sweat slide down his forehead.
+Action: His right hand slowly tightens around the hilt, knuckles whitening as bamboo leaves fall faster.
+(0:08–0:13) Camera: Rapid orbit.
+Visual: Camera orbits swiftly around the swordsman.
+Plot: Two assassins, also rendered as ink-wash silhouettes wielding twin hooks and short daggers, lunge out from deep within the bamboo forest.
+Details: Even the assassins' movements are formed of flowing calligraphic brushstrokes; the camera sweeps rapidly past their forms to emphasize speed.
+(0:13–0:18) Camera: Handheld feel, high-speed capture.
+Combat: The swordsman draws his blade in a flash—its arc a stark white ink-wash slash—as the assassins strike with twin hooks.
+Details: Strike 1: he spins and slashes, blade clashing against twin hooks and bursting into countless black-and-white calligraphic sparks and ink splatters; Strike 2: he feints, springs off a bamboo stalk to cleave downward from above while an assassin rolls clear and the bamboo pole snaps into scattering ink streaks; Strike 3: he thrusts his blade tip straight at the second assassin's throat, who parries with a short dagger as the camera catches fine ink-splatter fractures where steel grinds steel.
+(0:18–0:20) Camera: Slow motion to freeze.
+Visual: The swordsman's blade halts against the assassin's neck, freezing the assassin in place.
+Details: The swordsman's bamboo hat tilts slightly from the fight; the bamboo grove settles back into stillness as more leaves flutter down.
+Atmosphere: Camera slowly pulls back to a medium shot, freezing as he sheathes his blade and the assassins collapse.
+Text (optional): Ink-wash calligraphy appears at the bottom reading "The martial world, settled in a single stroke."
+Style note: Maintain Image1's high-contrast monochrome ink-wash painting aesthetic throughout; every motion must carry painterly brush texture, crisp speed, and rich detail (ink drops, sparks, and fractured ink strokes).
+
+```
+
+<details>
+<summary>Original prompt (Chinese)</summary>
+
+```text
+（0:00-0:03）运镜：中景。\n画面：沿用图1的水墨竹林场景。头戴斗笠、身着墨色长袍的刀客，其剪影伫立在浓雾环绕、竹影婆娑的中心。\n动作：刀客左手轻按刀柄，竹叶随风飘落。\n氛围：寂静，压抑，水墨晕染的颗粒感清晰可见。\n（0:03-0:08）剧情引入，运镜：特写。\n剧情：刀客察觉杀气。\n画面：镜头快速推进到刀客斗笠下的特写。\n细节：斗笠边缘露出一双凌厉、决绝的眼睛，眼神如刀。水墨晕染的汗珠从额头滑落。\n动作：刀客右手缓缓握紧刀柄，指关节泛白。竹叶飘落的速度加快。\n（0:08-0:13）运镜：快速环绕。\n画面：镜头以刀客为中心快速环绕。\n剧情：两名同样是水墨剪影的刺客从竹林深处杀出，手持双钩和短刃。\n细节：刺客的动作也是水墨笔触构成的，如墨迹流动。镜头快速掠过刺客的身影，强调速度感。\n（0:13-0:18）运镜：手持感，高速捕捉。\n打斗：刀客猛然拔刀，刀光是一道纯白色的水墨裂痕。刺客双钩攻来。\n细节：一击，刀客回身一斩，刀刃与刺客双钩碰撞，迸发出无数黑白相间、带有书法感的火花和墨点；二击，刀客虚晃一枪，利用竹竿弹射，从高处劈下，刺客翻滚躲避，竹竿被打断，化作飞散的墨痕；三击，刀客刀尖直指另一刺客咽喉，刺客以短刃格挡，镜头捕捉刀刃与短刃摩擦时细微的墨迹崩裂细节。\n（0:18-0:20）运镜：慢镜头至定格。\n画面：刀客的刀停在刺客颈侧，刺客凝固。\n细节：刀客的斗笠在打斗中略微倾斜。竹林归于平静，更多竹叶飞舞。\n氛围：镜头慢慢拉远，回到中景，定格在刀客收刀、刺客倒地的画面。\n文字（可选）：画面下方显现水墨风文字「江湖，不过一笔勾销。」\n风格说明：整个过程保持图1的高度黑白、水墨画风格，动作必须有毛笔触感，速度要快，细节要足（墨滴、火花、墨痕裂口）。\n
+```
+
+</details>
+
+<a id="first-last-frame-05"></a>
+### 84. 35mm Rose Garden to Rainy Car
+
+`wan3.0-image-to-video` · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=first-last-frame-05#first-last-frame-05)** · [Official source](https://help.aliyun.com/zh/model-studio/wan3-video-generation-prompt-guide)
+
+30s first-last-frame transition: 4 Wong Kar-wai-inspired shots moving from sunlit garden to rainy car window.
+
+<table>
+<tr><th>First frame</th><th>Last frame</th><th>Output</th></tr>
+<tr><td align="center"><img src="https://media.apiko.app/prompts/wan-3-0/first-last-frame-05-in-img1.webp" width="220" alt="First frame"></td><td align="center"><img src="https://media.apiko.app/prompts/wan-3-0/first-last-frame-05-in-img2.webp" width="220" alt="Last frame"></td><td align="center"><a href="https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=first-last-frame-05#first-last-frame-05"><img src="https://media.apiko.app/prompts/wan-3-0/first-last-frame-05-out.webp" width="360" alt="35mm Rose Garden to Rainy Car"></a></td></tr>
+</table>
+
+**Prompt:**
+
+```text
+Shot 1 (00:00–00:08) Fond Past:
+35mm cinema film in a vintage sunlit garden: an elegant woman wearing a straw hat, black necklace, and white dress stands before a blooming rose wall. Breeze stirs her hair as she lightly touches her hat brim, her gaze gentle with a trace of contemplation. Camera slowly pushes in; natural dappled bokeh, soft warm tones, shallow depth of field, exquisitely delicate motion, 4K high quality.
+Shot 2 (00:08–00:15) Emotional Turning Point:
+Cinematic close-up: the woman slowly takes off her straw hat and bows her head, her expression tinged with quiet wistfulness and lingering attachment. A gentle breeze sweeps past and light shifts subtly across the frame, evoking storytelling and narrative mood—35mm film texture, deep elegance, cinematic lighting.
+Shot 3 (00:15–00:23) Return to Reality · Inside the Car:
+Rear-seat POV inside a moving car: the same woman in profile, arm resting on the car door, gazing out the rain-streaked window. Blurred greenery and lights rush backward outside; inside the car the light is moody yet warm, outlining her delicate profile with rich cinematic emotion, authentic film grain, slow-shutter cadence, graceful melancholy.
+Shot 4 (00:23–00:30) Final Gaze:
+Extreme facial close-up beside the car window as the woman slowly closes her eyes, showing calm acceptance and release. Raindrops slide slowly down the window glass while focus shifts gradually onto the droplets on the pane, softly blurring her in the background as the image fades gently to black—Wong Kar-wai cinematic mood, tender and fluid.
+
+```
+
+<details>
+<summary>Original prompt (Chinese)</summary>
+
+```text
+镜头1（00:00-00:08）美好的过往：\n35mm 电影胶片，复古阳光花园，一位戴草帽、黑色项链和白色衣裙的优雅女子，站在盛开的玫瑰花墙前。风吹拂着她的发丝，她轻触帽檐，眼神温柔而带有一丝沉思。镜头缓慢拉近，自然光斑，柔和暖色调，浅景深，极其细腻的动态，4K 高画质。\n镜头2（00:08-00:15）情绪的转折：\n电影特写镜头，女子缓缓摘下头上的草帽，低下头，表情带有淡淡的怅惘与眷恋。柔和的风掠过，画面光影微变化，呈现出故事感与叙事氛围，35mm 胶片质感，深沉优雅，电影感光线。\n镜头3（00:15-00:23）回归现实·车内：\n行驶的车内后座视角，同一个女子侧颜，手枕在车门上，凝视着挂满雨滴的车窗外。窗外模糊的绿植与光影迅速退后，车内光线阴沉而温暖，侧面轮廓精致，极具电影情绪感，真实胶片颗粒，慢速摄影，优雅忧郁。\n镜头4（00:23-00:30）最后的凝望：\n极近面部特写，女子在车窗旁缓缓闭上双眼，流露出沉静而释怀的表情。雨滴在车窗玻璃上缓缓滑落，焦距逐渐转移到玻璃雨滴上，背景人物虚化，画面逐渐淡出黑屏，王家卫风格电影感，深情且流畅。\n
+```
+
+</details>
+
+<a id="first-last-frame-06"></a>
+### 85. Steampunk Snow Village Builder
+
+`wan3.0-image-to-video` · 13s · 16:9 · **[▶ Run on APIKO](https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=first-last-frame-06#first-last-frame-06)** · [Official source](https://help.aliyun.com/zh/model-studio/wan3-video-generation-prompt-guide)
+
+Fixed isometric game-cinematic timelapse: a furnace sparks an ordered steampunk snow town ending with a train arriving.
+
+<table>
+<tr><th>First frame</th><th>Last frame</th><th>Output</th></tr>
+<tr><td align="center"><img src="https://media.apiko.app/prompts/wan-3-0/first-last-frame-06-in-img1.webp" width="220" alt="First frame"></td><td align="center"><img src="https://media.apiko.app/prompts/wan-3-0/first-last-frame-06-in-img2.webp" width="220" alt="Last frame"></td><td align="center"><a href="https://apiko.app/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=first-last-frame-06#first-last-frame-06"><img src="https://media.apiko.app/prompts/wan-3-0/first-last-frame-06-out.webp" width="360" alt="Steampunk Snow Village Builder"></a></td></tr>
+</table>
+
+**Prompt:**
+
+```text
+Snowy steampunk city-builder animation, fixed angled overhead camera matching the exact composition, viewpoint, camera height, and terrain bounds of reference Image1 (first frame) and Image2 (last frame). The scene is a frigid snowfield where surrounding pines, rocks, and distant snow textures remain completely stationary. The sequence starts from a lone furnace at the center of an empty snowfield and ends with a completed steampunk village and a train pulling into the station. Visual style is a refined game cutscene with strong warm-cool contrast between cool blue snowfield ambient light and fiery orange-red heat from the furnace. Overall motion is an orderly, mechanical construction process emerging from nothing—clean, structured, and never chaotic explosive growth. The site is a flat clearing on a frozen snowfield.
+At the start, only the furnace stands at frame center: a dark cylindrical metal structure puffing white steam from its top chimney with orange-red fire glowing inside its grate. Heat from the furnace casts a warm circular halo onto the snow, gradually fading into the cold blue snowfield. Snow pines and rocks at the edges and distance stay fixed in place. All subsequent structures radiate outward from the furnace to form a rectangular steampunk village.
+Shot 01, fixed overhead establishing shot. Camera holds a high angled overhead wide framing with the furnace centered. At the start there are no other buildings, no perimeter walls, no tracks, no platform, and no train—only the furnace burning alone, warming the snow around it as white steam drifts steadily upward. Lit snow glows soft warm tones while distant snow stays cool blue. Audio bed: freezing wind, low furnace rumble, faint metallic vibration, and steam pressure hiss. Hold briefly only to establish the furnace as the village core.
+Shot 02, first ring of buildings spawns. Camera remains locked at the exact angle. Faint golden blueprint construction lines glow across the snow around the furnace, expanding outward like mechanical schematics. Timber cabins nearest the furnace form first—foundations emerge from under the snow, walls snap cleanly together, roofs drop into place, and chimneys rise. On the opposite side a workshop builds more slowly: metal frame first, then brick walls, gears, pipes, and a small chimney. A warehouse builds rapidly, wooden beams, sidewalls, and pitched roof assembling in quick sequence. Each structure builds at a distinct pace—some popping up briskly, others assembling layer by layer or framing before detailing—never spawning simultaneously like copy-paste duplicates, maintaining clear build order and hierarchy.
+Shot 03, second ring expands outward. Radiating from the furnace, more steampunk buildings appear in the outer ring. A power tower rises slowly on one flank, metal trusses locking section by section upward until its blue energy core lights up at the apex. Additional small workshops and cabins appear across varied plots, filling in roofs, window frames, porches, and chimneys in sequence. Steam pipes snake outward from the furnace base like metallic arteries linking each building; some pause mid-run before connecting cleanly into their target structure. Generating buildings push snow aside to reveal wooden boardwalks, flagstone paths, and metal foundations, accompanied by crisp metallic snaps, timber thuds, meshing gears, and steam vents. The village grows bustling yet remains crisp and orderly.
+Shot 04, inner village completes. Holding the same overhead viewpoint with at most an imperceptibly gentle pull-back to reveal the full rectangular town outline, the furnace remains the center and brightest heat source. All interior structures finish—cabins, workshops, warehouses, power tower, steam pipes, and paths tightly arranged around the furnace. Warm lights flicker on inside windows one by one, chimneys begin smoking, and machinery starts turning. Packed trails and wooden deck edges appear in the snow. Do not shift the pines or rocks, and do not let buildings swallow natural landmarks. Inside the town is now complete, with no outer wall yet.
+Shot 05, perimeter wall construction. Along the rectangular border, defensive walls begin building—not all at once, but rapidly segment by segment starting from the four corners and gatehouse positions. Corner tower bases appear first, followed by timber-and-metal walls rising, then parapets, buttresses, and steam lamps. Walls extend along the rectangular perimeter from both sides until sealing at the front gatehouse and corner towers. The wall builds faster than interior houses while clearly showing each segment lock into place. As the wall closes, lamps along the gatehouse light one by one, sharply defining the town border, backed by heavy timber thuds, metallic rivet locks, and mechanical gate latches. Never let the wall appear before the interior buildings finish.
+Shot 06, railway tracks and platform build. Once the wall is complete, two parallel dark tracks begin forming on the snowfield outside the upper edge. Rails extend from the distant upper frame toward the side of the village—wooden ties drop onto the snow one by one and steel rails lock cleanly atop them. Beside the tracks, the train platform forms: timber deck foundations first, then platform edges, canopy frame, lamp posts, and a small steam signal lamp, linking clearly to the village entrance. Tracks and platform press real indentations into the snow with displaced snowbanks pushed along the edges. Track laying flows linearly like a route unrolling from afar. Never let the train appear before tracks and platform are fully built.
+Shot 07, steam train arrives. After tracks and platform are complete, a steam locomotive emerges from the upper distance, driving decisively along the tracks toward the station. Thick white steam billows from its stack, drive wheels and connecting rods turn cleanly, and dark metal-and-wood steampunk carriages follow behind. The train decelerates smoothly, venting a big plume of steam as it nears the platform. Station lamps illuminate and the signal switches from cool to warm. The train glides to a smooth halt alongside the platform, wheels stopping and steam drifting outward to both sides. The furnace keeps burning at the village center; all buildings, walls, tracks, platform, and train compose the completed final frame.
+End on a stable overhead composition of the finished town and docked train.
+Physical effects must stay clear throughout: furnace orange heat lighting the snow, rising white steam, cool-to-warm snow transition, foundations emerging from snow, planks and steel trusses snapping together, chimneys rising one by one, steam pipes extending in stages, window lights turning on sequentially, wall segments closing, railway ties dropping one by one, displaced snow ridges along edges, spinning train wheels, and vented steam dispersing in cold air. Lighting begins with the furnace as the sole warm source against cool blue snow, then windows, steam lamps, and signal lamps gradually add warm point lights until the central furnace, windows, wall lamps, and station form a glowing warm heart; as the train arrives, its headlamp sweeps warm light across the snow and illuminates steam plumes. Maintain crisp overhead game-cinematic quality, high detail, sharp building edges, and clean snow texture. Do not alter camera angle or framing; do not let pines, rocks, or terrain drift; do not spawn all buildings simultaneously; do not build walls before interior buildings, tracks before walls, or the train before tracks and platform; no clipping, overlapping, or floating buildings; no buildings disappearing or jumping positions; no derailing train or train passing through buildings or stopping off-platform; no flicker, frame jumps, camera shake, or angle cuts; no character close-ups; no text, watermarks, UI buttons, or game HUD.
+
+```
+
+<details>
+<summary>Original prompt (Chinese)</summary>
+
+```text
+冰雪蒸汽朋克建造动画，固定俯视斜角镜头，保持参考图1（首帧）与图2（尾帧）的构图、视角、镜头高度和地形范围一致。 画面是一片极寒雪原，四周散落的雪松、岩石和远处雪地纹理保持稳定不变。 全片从空旷雪原中央的一座熔炉开始，到完整蒸汽朋克村庄建成并有火车进站结束。 画面风格为精致游戏过场动画，雪地冷蓝色环境光与熔炉橙红色热光形成强烈冷暖对比。 整体运动是建筑从无到有的生成过程，干净、有秩序、有机械感，不要混乱爆炸式生长。 场景位于极寒雪原中的一片平整空地。\n 开场只有熔炉立在画面中央，熔炉是深色金属圆柱结构，顶部烟囱冒出白色蒸汽，炉口内部有橙红色火光。 熔炉的热量在雪地上形成一圈温暖的圆形光晕，光晕边缘逐渐过渡到冷蓝色雪原。 雪松和岩石分布在远处与画面边缘，位置始终保持不变。 后续所有建筑都以熔炉为中心向外生成，最终形成一个矩形蒸汽朋克村庄。\n 镜头01，固定俯视建立。 摄影机保持高位斜俯视，广角构图，熔炉位于画面中心。 画面开始时没有其他建筑，没有围墙，没有铁轨，没有站台，没有火车。 只有熔炉独自燃烧，橙红色热光照亮周围雪面。 熔炉顶部持续冒出白色蒸汽，蒸汽缓慢向上飘散。 雪面被火光照亮的区域呈现柔和暖色，远处雪原仍是冷蓝色。 底层声音是寒风、熔炉低沉燃烧声、金属炉体轻微震动声和蒸汽泄压声。 本镜停留时间较短，只交代熔炉是整个村庄生成的核心。\n镜头02，第一圈建筑生成。 摄影机仍然固定不动，视角不变。 熔炉周围的雪地开始出现一圈淡淡的金色施工光纹，像机械蓝图一样从熔炉底部向外扩散。 靠近熔炉的木屋最先生成，地基先从雪地下浮现，随后墙体快速拼接，屋顶落下，烟囱竖起。 另一侧的工坊以更慢的速度生成，先出现金属框架，再出现砖墙、齿轮、管线和小型烟囱。 仓库生成速度较快，木梁、侧墙和斜屋顶几乎连续拼合完成。 每个独立建筑的生成速度都不同，有的快速弹出成型，有的逐层搭建，有的先出框架再补细节。 不要让所有建筑同步生成，不要像复制粘贴一样同时冒出来。 生成过程要有清晰的先后关系和层次感。\n镜头03，第二圈建筑扩展。 以熔炉为中心，更多蒸汽朋克建筑向外圈逐步生成。 发电塔在一侧缓慢升起，金属支架一节一节向上锁定，顶部蓝色能量核心最后亮起。 多个小型工坊与居住木屋在不同位置陆续出现，屋顶、窗框、门廊和烟囱依次补齐。 蒸汽管道从熔炉底部向四周延伸，像金属血管一样连接到各个建筑。 有些管道先铺到一半停顿片刻，再继续接入对应建筑。 地面上的雪被生成中的建筑挤开，露出木质平台、石板路和金属地基。 建筑生成时伴随细小的金属拼接声、木板落位声、齿轮咬合声和蒸汽喷气声。 整个村庄逐渐变得繁忙，但画面仍然秩序清晰。\n镜头04，完整内部村庄成型。 摄影机保持同一俯视角度，可以做极其轻微的缓慢拉远，让整个矩形村庄轮廓逐渐被看见。 熔炉仍然是画面中心和最亮的热源。 所有内部建筑基本生成完成，木屋、工坊、仓库、发电塔、蒸汽管道和道路围绕熔炉形成紧凑布局。 不同建筑的窗户陆续亮起暖光，有的烟囱开始冒烟，有的机器开始转动。 雪地上出现被踩实的道路纹理和木制平台边缘。 不要改变雪松和岩石的位置，不要让自然景物被建筑吞掉。 此时村庄内部已经完整，但外围还没有围墙。\n镜头05，围墙生成。 矩形村庄边缘开始生成围墙。 围墙不是一次性出现，而是从四个角落和几个门楼位置分段快速搭建。 先出现角楼地基，再升起木质与金属混合的墙体，随后补上护栏、支撑柱和蒸汽灯。 围墙沿着矩形边界向两侧延伸，最后在正面大门和两侧角楼处闭合。 围墙生成速度比内部建筑更快，但仍能看出每一段墙体依次落位。 围墙闭合时，门楼上的灯一盏盏亮起，整个村庄的边界变得清晰。 底层声音加入沉重木桩落地声、金属铆钉锁紧声和门楼机械合拢声。 不要让围墙先于内部建筑出现，必须是所有主要建筑完成后再生成围墙。\n镜头06，铁轨与站台生成。 围墙完成后，画面上方外侧的雪地开始出现两条平行的暗色轨迹。 铁轨从画面上方远处向村庄侧边延伸，枕木一根一根落入雪地，钢轨随后贴合锁紧。 铁轨旁边的站台开始生成，先出现木质平台地基，再出现站台边缘、棚架、灯柱和小型蒸汽信号灯。 站台与村庄入口形成清晰连接。 雪地被铁轨和站台压出真实凹痕，旁边堆起少量被推开的积雪。 铁轨生成的速度比建筑更线性，像一条路线从远处铺向村庄。 不要让火车提前出现，必须等铁轨和站台完整生成后再出现火车。\n镜头07，火车驶入。 铁轨和站台完全成型后，画面上方远处出现一列蒸汽火车。 火车沿铁轨从画面上方驶来，方向明确，逐渐靠近站台。 车头冒出浓白蒸汽，车轮与连杆机械运动清晰，车身是深色金属与木质车厢结合的蒸汽朋克风格。 火车速度逐渐减慢，接近站台时喷出一大团蒸汽。 站台灯光亮起，信号灯从冷色转为暖色。 火车最终平稳停靠在站台旁，车轮停止转动，蒸汽向两侧扩散。 熔炉仍在村庄中心燃烧，所有建筑、围墙、铁轨、站台和火车构成完整尾帧。\n 画面结束在完整村庄与停靠火车的稳定俯视构图里。\n全片物理效果需要清晰可见：熔炉橙红热光照亮雪面、白色蒸汽上升、雪地冷暖光过渡、建筑地基从雪中浮现、木板与金属框架拼接、烟囱逐个竖起、蒸汽管道逐段延伸、窗户暖光逐个点亮、围墙分段闭合、铁轨枕木逐根落位、积雪被挤开形成边缘堆雪、火车车轮转动、蒸汽喷出并在冷空气中扩散。 光线前段以熔炉作为唯一暖色光源，周围雪原保持冷蓝色环境光。 建筑生成后，窗户、蒸汽灯、信号灯逐步加入新的暖色点光源。 村庄完成后，中央熔炉光、建筑窗光、围墙灯光和站台灯光共同形成温暖核心。 火车进站时，车头灯在雪地上扫出一道暖光，蒸汽被灯光照亮。 整体保持清晰俯视游戏质感，高细节，建筑边缘锐利，雪地纹理干净。 不要改变镜头视角和构图。 不要让雪松、岩石和远处自然地形漂移。 不要让所有建筑同时生成。 不要让围墙早于内部建筑出现。 不要让铁轨和站台早于围墙出现。 不要让火车早于铁轨和站台出现。 不要建筑互相穿模、重叠或漂浮。 不要建筑生成后又消失或位置跳动。 不要火车脱轨、穿过建筑或停在站台外。 不要画面闪烁、跳帧、抖动或中途切换视角。 不要出现人物近景。 不要出现文字、水印、界面按钮或游戏UI。\n
+```
+
+</details>
+
 <a id="faq"></a>
 ## ❓ FAQ
 
@@ -4317,7 +5364,7 @@ Yes, the prompts are free to copy, edit and run. The sample videos are Alibaba's
 <details>
 <summary><b>Do I need to write prompts in Chinese?</b></summary>
 
-No. Wan 3.0 takes Chinese and English prompts of up to 20,000 characters. The official text is Chinese; the English, Traditional Chinese and Korean versions here are translations, and Copy gives the version in your site language.
+No. Wan 3.0 takes Chinese and English prompts of up to 20,000 characters. The official text is Chinese; the English, Traditional Chinese, Korean and Japanese versions here are translations, and Copy gives the version in your site language.
 
 </details>
 
@@ -4362,6 +5409,6 @@ Billing is per second of output, and reference-video seconds count too. Dated pr
 <a id="license"></a>
 ## 📄 License and credits
 
-The prompts and example videos come from Alibaba's [Wan 3.0 creator handbook](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9) and belong to Alibaba; they are shared here for reference with the source credited. Translations, descriptions and the build scripts are released under [CC BY 4.0](LICENSE).
+The prompts and example videos come from Alibaba's [Wan 3.0 creator handbook](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9) and [Model Studio prompt guide](https://help.aliyun.com/zh/model-studio/wan3-video-generation-prompt-guide) and belong to Alibaba; they are shared here for reference with the source credited. Translations, descriptions and the build scripts are released under [CC BY 4.0](LICENSE).
 
 If this list saves you time, a ⭐ helps others find it.

@@ -3,7 +3,7 @@
 <a href="https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-wan-3.0-prompts"><img src="assets/banner.jpg" alt="Awesome Wan 3.0 프롬프트" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-59_official_cases-111111)](#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-85_official_cases-111111)](#menu)
 [![Try Wan 3.0 on APIKO](https://img.shields.io/badge/Try_Wan_3.0-on_APIKO-4F46E5)](https://apiko.app/ko/models/wan3.0-text-to-video?utm_source=github&utm_medium=badge&utm_campaign=awesome-wan-3.0-prompts&utm_content=model_try)
 [![Wan 3.0 API docs](https://img.shields.io/badge/Wan_3.0-API_docs-111111)](https://apiko.app/docs/api-manual/video-series/wan3.0/wan3.0-overview?utm_source=github&utm_medium=badge&utm_campaign=awesome-wan-3.0-prompts&utm_content=docs)
 
@@ -11,6 +11,7 @@
 [![🇨🇳 简体中文](https://img.shields.io/badge/%F0%9F%87%A8%F0%9F%87%B3_%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-%E6%9F%A5%E7%9C%8B-4F46E5)](README_zh-CN.md)
 [![🇹🇼 繁體中文](https://img.shields.io/badge/%F0%9F%87%B9%F0%9F%87%BC_%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87-%E6%9F%A5%E7%9C%8B-4F46E5)](README_zh-TW.md)
 [![🇰🇷 한국어](https://img.shields.io/badge/%F0%9F%87%B0%F0%9F%87%B7_%ED%95%9C%EA%B5%AD%EC%96%B4-Current-111111)](README_ko.md)
+[![🇯🇵 日本語](https://img.shields.io/badge/%F0%9F%87%AF%F0%9F%87%B5_%E6%97%A5%E6%9C%AC%E8%AA%9E-%E8%A6%8B%E3%82%8B-4F46E5)](README_ja.md)
 
 </div>
 
@@ -19,14 +20,14 @@
 <a id="introduction"></a>
 ## 🌟 소개
 
-**알리바바 공식 Wan 3.0 크리에이터 핸드북에 실린 프롬프트 59개와 각 프롬프트로 만든 영상입니다.**
+**알리바바 공식 Wan 3.0 크리에이터 핸드북과 Model Studio 프롬프트 가이드의 공식 예시 85개와 각 결과 영상입니다.**
 
-텍스트만으로 만드는 영상부터 이미지·영상·오디오 참조, 기존 영상 편집과 연장까지 용도별로 나눴습니다. 원하는 장면과 비슷한 예시를 찾아 복사한 뒤 필요한 부분만 바꾸면 됩니다. 결과 영상과 원본 영상은 모두 GitHub에서 바로 재생됩니다.
+텍스트만으로 만드는 영상부터 이미지·영상·오디오 참조, 기존 영상 편집과 연장까지 용도별로 나눴습니다. 원하는 장면과 비슷한 예시를 찾아 복사한 뒤 필요한 부분만 바꾸면 됩니다.
 
 검색과 필터는 [apiko.app/wan-3-0-prompts](https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-wan-3.0-prompts&utm_content=intro).
 
 > [!NOTE]
-> 중국어 프롬프트가 핸드북 원문이고, 영어·번체 중국어·한국어는 번역입니다. 각 예시의 *원문 프롬프트(중국어)* 에 원문을 함께 실었습니다.
+> 중국어 프롬프트가 공식 원문이고, 영어·번체 중국어·한국어·일본어는 번역입니다. 각 예시의 *원문 프롬프트(중국어)* 에 원문을 함께 실었습니다.
 
 <a id="quick-start"></a>
 ## 🚀 빠른 시작
@@ -81,7 +82,7 @@ done
 <a id="menu"></a>
 ## 📑 목차
 
-- [🎬 텍스트 투 비디오](#text-to-video) (17)
+- [🎬 텍스트 투 비디오](#text-to-video) (19)
   - [가운 속 침묵](#text-to-video-01)
   - [텅 빈 병원의 구조 요청](#text-to-video-02)
   - [원테이크 스캔들 코미디](#text-to-video-03)
@@ -99,7 +100,9 @@ done
   - [석굴 속 비천 대 금강](#text-to-video-15)
   - [하바나 거리의 거대한 주사위](#text-to-video-16)
   - [밤의 집, 낙서 괴물 습격](#text-to-video-17)
-- [🖼️ 이미지 참조](#image-reference) (15)
+  - [귀여운 웰시코기의 털실 공 추격전](#text-to-video-18)
+  - [1인칭 레고 브릭 거실 질주 어드벤처](#text-to-video-19)
+- [🖼️ 이미지 참조](#image-reference) (26)
   - [빗속 승강장의 작별](#image-reference-01)
   - [다섯 인물 머리장식 카드 넘김](#image-reference-02)
   - [잠자리식 초고속 추격](#image-reference-03)
@@ -115,15 +118,33 @@ done
   - [두 모델의 하드컷 패션 필름](#image-reference-13)
   - [네온 도시 빛구슬 추격](#image-reference-14)
   - [블랙 트러플 견과 크리스프 제품 소개](#image-reference-15)
-- [🎥 영상 참조](#video-reference) (3)
+  - [차이나타운 골목 변신 결투](#image-reference-16)
+  - [오퍼레이터 3인 게임 홍보 PV](#image-reference-17)
+  - [작은 소녀와 아기 백호의 식인꽃 탈출](#image-reference-18)
+  - [아기 하마 루메이의 주방 댄스](#image-reference-19)
+  - [고전 유화 트로이 목마 선형 FPV 비행](#image-reference-20)
+  - [동양 선협 산수 선형 FPV 비행](#image-reference-21)
+  - [폐공장 근접 유술·무한 루프 격투](#image-reference-22)
+  - [선협 동굴 거처 전갈 대화](#image-reference-23)
+  - [주체 캐릭터와 콘텐츠 결합 영상](#image-reference-24)
+  - [정글 트리하우스 4단 업그레이드 원테이크](#image-reference-25)
+  - [에메랄드 데이터 입자 로고 부팅 연출](#image-reference-26)
+- [🎥 영상 참조](#video-reference) (10)
   - [스케이트보드 동작, 새 주인공](#video-reference-01)
   - [옥상 커피, 참고 카메라 워크](#video-reference-02)
   - [인물에게 에너지 이펙트 옮기기](#video-reference-03)
+  - [클레이 백모의 실사 재렌더링](#video-reference-04)
+  - [비 오는 창가 통화 음색·립싱크](#video-reference-05)
+  - [사이버펑크 차이나타운 액션 모방 결투](#video-reference-06)
+  - [헤어드라이어 내부 분해도 모션 그래픽](#video-reference-07)
+  - [MG 스타일 로고 등장 모션 복제](#video-reference-08)
+  - [할리우드 뮤지컬 군무 센터·백댄서 교체](#video-reference-09)
+  - [화이트 호리존 폰캠 질감 댄스 복제](#video-reference-10)
 - [🎵 오디오 참조](#audio-reference) (3)
   - [헬스장 운동 약속 대화](#audio-reference-01)
   - [오디오 비트에 맞춘 아이돌 댄스](#audio-reference-02)
   - [창가에서 통화하는 남자](#audio-reference-03)
-- [✂️ 영상 편집](#video-edit) (15)
+- [✂️ 영상 편집](#video-edit) (18)
   - [수영장 잡동사니 제거](#video-edit-01)
   - [나무 테이블에 꽃병 추가](#video-edit-02)
   - [왼쪽 남자 제거](#video-edit-03)
@@ -139,26 +160,32 @@ done
   - [대사를 영어로 바꾸기](#video-edit-13)
   - [참고 모자와 데님 셔츠로 착장 교체](#video-edit-14)
   - [남자가 기타를 들고 연주](#video-edit-15)
+  - [스케이트보더 인물·의상 교체](#video-edit-16)
+  - [영상을 클레이 애니메이션 스타일로 변환](#video-edit-17)
+  - [스토리 재구성: 남자가 기타를 연주하다](#video-edit-18)
 - [⏩ 영상 연장](#video-extend) (3)
   - [찻집의 납기 협상](#video-extend-01)
   - [무도회장의 왈츠 초대](#video-extend-02)
   - [눈 덮인 숲길의 미소](#video-extend-03)
-- [🎞️ 첫·끝 프레임](#first-last-frame) (3)
+- [🎞️ 첫·끝 프레임](#first-last-frame) (6)
   - [대나무 숲의 먹그림 검객](#first-last-frame-01)
   - [밀짚모자 여인의 회상](#first-last-frame-02)
   - [서호의 물의 여신](#first-last-frame-03)
+  - [수묵 대나무숲 검객 결투](#first-last-frame-04)
+  - [35mm 필름 장미 정원에서 빗속 차창으로](#first-last-frame-05)
+  - [설원 스팀펑크 마을 건설 애니메이션](#first-last-frame-06)
 - [❓ 자주 묻는 질문](#faq)
 - [🔗 관련 링크](#related)
 
 <a id="text-to-video"></a>
 ## 🎬 텍스트 투 비디오
 
-> 텍스트만으로 쓴 영상으로, 최대 30초에 여러 샷을 담을 수 있습니다. · 17개
+> 텍스트만으로 쓴 영상으로, 최대 30초에 여러 샷을 담을 수 있습니다. · 19개
 
 <a id="text-to-video-01"></a>
 ### 1. 가운 속 침묵
 
-`wan3.0-text-to-video` · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=text-to-video-01#text-to-video-01)** · [핸드북 원문](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-text-to-video` · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=text-to-video-01#text-to-video-01)** · [공식 출처](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 핸드헬드 호흡감이 살아 있는 단독 클로즈업, 시선이 카메라에서 손으로 옮겨 가며 자연광으로 질감을 살립니다.
 
@@ -185,7 +212,7 @@ done
 <a id="text-to-video-02"></a>
 ### 2. 텅 빈 병원의 구조 요청
 
-`wan3.0-text-to-video` · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=text-to-video-02#text-to-video-02)** · [핸드북 원문](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-text-to-video` · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=text-to-video-02#text-to-video-02)** · [공식 출처](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 카메라가 뒤로 물러나며 따라가고, 발소리와 외침이 긴장을 키우며, 연녹색 차가운 색감이 화면을 짓누릅니다.
 
@@ -212,7 +239,7 @@ done
 <a id="text-to-video-03"></a>
 ### 3. 원테이크 스캔들 코미디
 
-`wan3.0-text-to-video` · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=text-to-video-03#text-to-video-03)** · [핸드북 원문](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-text-to-video` · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=text-to-video-03#text-to-video-03)** · [공식 출처](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 한 번의 촬영으로 감독과 배우 사이를 빠르게 팬하며, 표정이 뒤집히는 대사 리듬을 살립니다.
 
@@ -247,7 +274,7 @@ done
 <a id="text-to-video-04"></a>
 ### 4. 카트가 광고판으로
 
-`wan3.0-text-to-video` · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=text-to-video-04#text-to-video-04)** · [핸드북 원문](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-text-to-video` · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=text-to-video-04#text-to-video-04)** · [공식 출처](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 네 개의 시간 구간이 끊김 없이 이어지며, 소년이 쇼핑 카트를 타고 광고판의 평면 세계로 들어갑니다.
 
@@ -302,7 +329,7 @@ done
 <a id="text-to-video-05"></a>
 ### 5. 해골 병사와 꽃
 
-`wan3.0-text-to-video` · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=text-to-video-05#text-to-video-05)** · [핸드북 원문](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-text-to-video` · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=text-to-video-05#text-to-video-05)** · [공식 출처](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 일곱 개의 시간 구간을 따라, 명령을 거스르고 싹튼 꽃을 지키는 해골 기계 병사의 도주를 그립니다.
 
@@ -641,7 +668,7 @@ GERMINATION COMPLETE
 <a id="text-to-video-06"></a>
 ### 6. 폭풍 바다를 가르는 괴수
 
-`wan3.0-text-to-video` · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=text-to-video-06#text-to-video-06)** · [핸드북 원문](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-text-to-video` · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=text-to-video-06#text-to-video-06)** · [공식 출처](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 폭풍우 속 어선이 흔들리다가 심해에서 거대한 해상 괴수가 솟아오르는 과정을 열 개의 스토리보드으로 담습니다.
 
@@ -690,7 +717,7 @@ GERMINATION COMPLETE
 <a id="text-to-video-07"></a>
 ### 7. 카우걸의 말 주유
 
-`wan3.0-text-to-video` · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=text-to-video-07#text-to-video-07)** · [핸드북 원문](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-text-to-video` · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=text-to-video-07#text-to-video-07)** · [공식 출처](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 고정된 와이드 샷과 갑작스러운 극단적 클로즈업이 대비를 이루며, 주유기가 풀을 뿜는 황당한 장면을 코미디로 만듭니다.
 
@@ -790,7 +817,7 @@ GERMINATION COMPLETE
 <a id="text-to-video-08"></a>
 ### 8. 호수 한가운데의 거대한 발광 식물
 
-`wan3.0-text-to-video` · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=text-to-video-08#text-to-video-08)** · [핸드북 원문](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-text-to-video` · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=text-to-video-08#text-to-video-08)** · [공식 출처](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 조심스러운 접근에서 경외감으로 이어지는 네 개의 샷, 빛나는 호수에서 거대한 반투명 식물이 떠오릅니다.
 
@@ -817,7 +844,7 @@ GERMINATION COMPLETE
 <a id="text-to-video-09"></a>
 ### 9. 절벽 끝의 흰 드레스 소녀
 
-`wan3.0-text-to-video` · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=text-to-video-09#text-to-video-09)** · [핸드북 원문](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-text-to-video` · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=text-to-video-09#text-to-video-09)** · [공식 출처](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 역광 속에서 하늘이 짙은 파랑에서 주황으로 바뀌고, 슬로모션 도약에 찢어진 드레스 자락이 꽃처럼 피어납니다.
 
@@ -848,7 +875,7 @@ GERMINATION COMPLETE
 <a id="text-to-video-10"></a>
 ### 10. 지친 복서의 연타
 
-`wan3.0-text-to-video` · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=text-to-video-10#text-to-video-10)** · [핸드북 원문](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-text-to-video` · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=text-to-video-10#text-to-video-10)** · [공식 출처](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 샌드백을 연타할 때마다 반동이 보이고, 땀에 젖고 고통스러운 표정이 그가 버티고 있음을 암시합니다.
 
@@ -875,7 +902,7 @@ GERMINATION COMPLETE
 <a id="text-to-video-11"></a>
 ### 11. 공허 앞의 차가운 미소
 
-`wan3.0-text-to-video` · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=text-to-video-11#text-to-video-11)** · [핸드북 원문](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-text-to-video` · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=text-to-video-11#text-to-video-11)** · [공식 출처](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 단일 샷이 천천히 올라가며, 어둠의 판타지 악역이 영어 대사를 읊고 손바닥의 성운이 폭발해 흩어집니다.
 
@@ -910,7 +937,7 @@ GERMINATION COMPLETE
 <a id="text-to-video-12"></a>
 ### 12. 농장 소를 납치한 UFO
 
-`wan3.0-text-to-video` · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=text-to-video-12#text-to-video-12)** · [핸드북 원문](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-text-to-video` · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=text-to-video-12#text-to-video-12)** · [공식 출처](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 차가운 톤의 유화 질감 농장 장면, UFO의 녹색 빛기둥이 소를 들어 올리고 2층 창가의 소년이 이를 지켜봅니다.
 
@@ -937,7 +964,7 @@ GERMINATION COMPLETE
 <a id="text-to-video-13"></a>
 ### 13. 흑백 스튜디오 5인 댄스 무대
 
-`wan3.0-text-to-video` · 25초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=text-to-video-13#text-to-video-13)** · [핸드북 원문](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-text-to-video` · 25초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=text-to-video-13#text-to-video-13)** · [공식 출처](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 흑백 하드 라이트 스튜디오에서 다섯 명이 비트에 맞춰 움직이며, 와이드 부채꼴 대형과 슬로모션 클로즈업을 오갑니다.
 
@@ -964,7 +991,7 @@ MV概念风的五人韩国女团硬核大片舞段，纯黑与纯白无缝影棚
 <a id="text-to-video-14"></a>
 ### 14. 봉제 우주 고래 탈출기
 
-`wan3.0-text-to-video` · 20초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=text-to-video-14#text-to-video-14)** · [핸드북 원문](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-text-to-video` · 20초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=text-to-video-14#text-to-video-14)** · [공식 출처](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 세 마리 봉제 동물이 조종하는 봉제 우주선이 거대한 봉제 고래를 피해 단추 소행성대를 통과하는 여덟 구간의 탈출극입니다.
 
@@ -1150,7 +1177,7 @@ MV概念风的五人韩国女团硬核大片舞段，纯黑与纯白无缝影棚
 <a id="text-to-video-15"></a>
 ### 15. 석굴 속 비천 대 금강
 
-`wan3.0-text-to-video` · 18초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=text-to-video-15#text-to-video-15)** · [핸드북 원문](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-text-to-video` · 18초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=text-to-video-15#text-to-video-15)** · [공식 출처](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 한 번의 촬영으로 이어지는 돈황풍 대결. 황금빛 빛기둥 속에서 비천 무용수와 금강 무사가 네 구간에 걸쳐 맞붙습니다.
 
@@ -1201,7 +1228,7 @@ MV概念风的五人韩国女团硬核大片舞段，纯黑与纯白无缝影棚
 <a id="text-to-video-16"></a>
 ### 16. 하바나 거리의 거대한 주사위
 
-`wan3.0-text-to-video` · 25초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=text-to-video-16#text-to-video-16)** · [핸드북 원문](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-text-to-video` · 25초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=text-to-video-16#text-to-video-16)** · [공식 출처](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 25초 세로형 패션 영상입니다. 흑백 거리가 점차 컬러로 바뀌고, 모델이 거대한 주사위를 차며, 마지막은 노란 낙서 드로잉으로 마무리됩니다.
 
@@ -1896,7 +1923,7 @@ summer fashion film in colorful Havana streets, Caribbean old town editorial, yo
 <a id="text-to-video-17"></a>
 ### 17. 밤의 집, 낙서 괴물 습격
 
-`wan3.0-text-to-video` · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=text-to-video-17#text-to-video-17)** · [핸드북 원문](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-text-to-video` · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=text-to-video-17#text-to-video-17)** · [공식 출처](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 1인칭 시점의 야간 실내 촬영 위에 거친 크레용 낙서가 겹칩니다. 별, 나비, 문어, 햄버거 괴물이 차례로 등장합니다.
 
@@ -2173,15 +2200,86 @@ MG动画不能使用光滑贝塞尔曲线、均匀描边、纯净矢量填色、
 
 </details>
 
+<a id="text-to-video-18"></a>
+### 18. 귀여운 웰시코기의 털실 공 추격전
+
+`wan3.0-text-to-video` · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=text-to-video-18#text-to-video-18)** · [공식 출처](https://help.aliyun.com/zh/model-studio/wan3-video-generation-prompt-guide)
+
+15초 픽사풍 3D 단편: 검은 배경 위 복슬복슬한 웰시코기가 얄밉게 피하는 털실 공을 쫓다 얼굴에 맞고 시무룩해집니다.
+
+<table>
+<tr><th>결과</th></tr>
+<tr><td align="center"><a href="https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=text-to-video-18#text-to-video-18"><img src="https://media.apiko.app/prompts/wan-3-0/text-to-video-18-out.webp" width="640" alt="귀여운 웰시코기의 털실 공 추격전"></a></td></tr>
+</table>
+
+**프롬프트:**
+
+```text
+[스타일/조명/분위기] 3D 픽사/디즈니 애니메이션 영화 질감, 초현실적 봉제 털 재질 렌더링, 보송보송하고 부드러운 털 디테일, 부드러운 웜톤 키 라이트 + 약한 측역광, 섬세한 하이라이트와 그림자 계조, 깨끗하고 투명한 화면, 주체를 돋보이게 하는 미니멀한 순백의 블랙 배경, 고채도 웜톤, 치유되고 따스한 분위기, 유쾌한 반전 귀여움, 사랑스럽고 말랑한 캐릭터 표정, 자연스러운 감정 고조, 8K 초고화질, 영화적 디테일, 카툰 렌더링, <마이펫의 이중생활>·<주토피아> 스타일, 문자·워터마크 없는 순수 화면.
+[00:00-00:02 미디엄 클로즈업] 짧은 다리 웰시코기가 나무 바닥에 앉아 동글동글한 엉덩이를 붙이고 꼬리를 미친 듯이 흔들며 환하게 웃고 있습니다. 기대와 설렘이 가득한 얼굴로 앞에서 굴러가는 알록달록한 털실 공을 뚫어지게 바라보며, 주황과 흰색의 보송한 털 위에 따뜻한 빛이 내려앉아 솜털 가장자리에 부드러운 하이라이트가 생깁니다.
+[00:02-00:04 클로즈업] 코기가 입을 가까이 대고 털실 공을 물려던 순간 공이 갑자기 방향을 틀어 미끄러져 나갑니다. 코기는 고개를 갸웃거리며 눈을 가늘게 뜨고 영문을 모르겠다는 듯 어리둥절해하고, 까맣고 반짝이는 눈동자에 털실 공이 비치며 실 공 표면에도 은은한 빛 반사가 맺힙니다.
+[00:04-00:07 빠른 컷] 코기가 연달아 덮치고 물고 앞발로 긁어 보지만 계속 헛치고, 털실 공은 이리저리 구르며 끊임없이 피해 다닙니다. 코기는 의아함에서 조바심과 짜증으로 표정이 변하고 꼬리도 신나게 흔들던 것에서 뻣뻣하게 까딱거리기 시작하며, 덮치는 동작에 맞춰 따뜻한 빛과 그림자도 살짝 흔들려 코믹한 리듬을 살립니다.
+[00:07-00:10 템포 가속] 코기가 발끝으로 뛰어오르듯 덮치고 앞뒤로 오가며 추격합니다. 짧은 다리가 달릴 때마다 통통 튀고 동그란 엉덩이도 함께 출렁이며, 탄력 넘치는 털실 공은 계속 방향을 바꾸며 과장되게 도망치고 빛이 코기의 동글동글한 실루엣을 감쌉니다.
+[00:10-00:12 슬로모션] 코기가 앞발로 털실 공을 딱 눌러 잡지만 순식간에 공이 빠져나가 달아나고, 허공을 헛짚은 코기는 바닥에 납작 엎드려 앞발 위에 머리를 축 늘어뜨린 채 잔뜩 풀이 죽어 실망한 표정을 짓습니다. 슬로모션 속에서 털의 보송한 질감과 부드러운 빛의 온기가 한층 포근하게 느껴집니다.
+[00:12-00:15 클라이맥스] 코기가 제자리에서 콩콩 뛰며 바닥을 긁는 사이 털실 공이 튀어 올라 얼굴에 철썩 부딪혔다 스르르 미끄러져 떨어집니다. 코기는 잠시 눈을 동그랗게 뜨고 멍하니 충격에 빠졌다가 이내 얼굴이 무너지고 두 귀가 축 처지며 완전히 멘붕한 모습으로 정지하고, 억울한 작은 얼굴에 따뜻한 하이라이트가 비춰 웃기고도 힐링되는 마무리를 짓습니다.
+
+```
+
+<details>
+<summary>원문 프롬프트(중국어)</summary>
+
+```text
+【风格/光影/氛围】3D皮克斯/迪士尼动画电影质感，超写实毛绒材质渲染，蓬松柔软的毛发细节，柔和暖调主光+轻微侧逆光，细腻高光与阴影过渡，干净通透的画面，极简黑背景突出主体，高饱和度暖色调，治愈温馨氛围，搞笑反差萌，可爱软萌的角色表情，情绪递进自然，8K超清，电影级细节，卡通渲染，《爱宠大机密》《疯狂动物城》风格，无文字水印，纯画面【00:00-00:02 中近景】短腿柯基蹲坐在木质地板上，屁股墩儿圆滚滚，尾巴疯狂摇摆，咧嘴开心，满脸兴奋期待，紧盯前方滚动的彩色毛线球，暖光打在它蓬松的橙白毛发上，绒毛边缘有柔和的高光。【00:02-00:04 特写】柯基嘴巴凑近想要叼住毛线球，球突然转向滑开，柯基歪头眯眼，满脸不解疑惑，黑亮的眼睛里映出毛线球的影子，光影在毛线球表面形成柔和的反光。【00:04-00:07 快剪】柯基反复扑咬、扒拉接连失败，毛线球滚来滚去不停躲闪，柯基从疑惑变得焦躁恼火，尾巴从摇摆变成僵硬地晃，暖调光影随扑咬动作轻微晃动，强化搞笑节奏【00:07-00:10 节奏加快】柯基踮脚猛扑、来回追击，小短腿跑起来一颠一颠，屁股墩儿跟着晃动，毛线球弹性十足不断变向夸张逃脱，光影勾勒出柯基圆滚滚的身体轮廓。【00:10-00:12 慢动作】柯基前爪稳稳按住毛线球，转瞬球体挣脱溜走，柯基扑空，趴在地上，脑袋耷拉在爪子上，满脸挫败失望，慢镜头下毛发的蓬松质感和光影的柔化效果更显温馨。【00:12-00:15 高潮】柯基原地蹦跳扒地，毛线球弹起糊在它脸上再滑落，柯基先是一脸呆滞震惊，眼睛瞪得大大的，随即垮下脸，耳朵耷拉下来，最终崩溃定格暖调高光打在它委屈的小脸上，搞笑又治愈。\n
+```
+
+</details>
+
+<a id="text-to-video-19"></a>
+### 19. 1인칭 레고 브릭 거실 질주 어드벤처
+
+`wan3.0-text-to-video` · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=text-to-video-19#text-to-video-19)** · [공식 출처](https://help.aliyun.com/zh/model-studio/wan3-video-generation-prompt-guide)
+
+15초 초실사 1인칭 레고 시점 원테이크 질주로 거대한 키보드·물컵·발걸음 사이를 무BGM 고충실도 환경음과 함께 돌파합니다.
+
+<table>
+<tr><th>결과</th></tr>
+<tr><td align="center"><a href="https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=text-to-video-19#text-to-video-19"><img src="https://media.apiko.app/prompts/wan-3-0/text-to-video-19-out.webp" width="640" alt="1인칭 레고 브릭 거실 질주 어드벤처"></a></td></tr>
+</table>
+
+**프롬프트:**
+
+```text
+핵심: 영화급 초실사, 1인칭 레고 브릭 시점, 끊김 없는 원테이크 질주, 하드코어 어드벤처와 차갑고 날카로운 질감, 대사·BGM 없이 고충실도 환경음만 사용하며 15초 내내 고속 스릴 회피 주행으로 레고 플라스틱 질감과 스케일 대비를 극대화합니다.
+화면: 레고 브릭 시점으로 거대한 인간 가정집 공간에 뛰어듭니다. 바닥 = 황야, 책상 = 고원, 책 = 절벽, 물컵 = 마천루 타워, 키보드 = 기계 군집이며, 손바닥과 발걸음이 강한 압박감을 주고 카툰 느낌 없이 현실 가정집 논리에 맞춥니다.
+스토리보드(15초):
+0-2초: 미니어처 저공 시점으로 바닥/책상 가장자리에서 튕겨 나와 지면에 바짝 붙어 질주하며, 초광각으로 스케일 대비를 극대화해 순식간에 미시 모험에 몰입시킵니다.
+2-5초: 레고 부품, 책, 펜, 키보드, 물컵을 스치며 고속 통과하고, 드리운 손바닥 그림자를 피해 지면 밀착·급강하·틈새 돌파로 극한 장애물 회피를 펼칩니다.
+5-8초: 고위험 질주—소파를 향해 미끄러지고 의자 다리를 통과하며 책장 절벽을 돌진하고 물컵과 인간의 발걸음을 아슬아슬하게 피해 템포가 빨라지며 위기가 최고조에 달합니다.
+8-11초: 인간 활동 구역 진입—타이핑하는 손가락, 책장 넘김, 물 마시는 동작을 피해 질주하며 키보드 타건음이 기계 굉음처럼, 책장 넘기는 바람이 강풍처럼 몰아치는 극한 회피를 이어갑니다.
+11-13초: 위험 구역을 돌파해 레고 반제품/부품 구역으로 진입하며 잠시 숨을 고르고 레고 시점을 분명히 각인시킵니다.
+13-15초: 급속 상승하며 완성된 레고 작품을 정지 구도로 비추고 배경에 거대한 집 안 잔영을 남겨 날카롭고 인상적인 엔딩을 맺습니다.
+사운드: 무 BGM. 도입부 바람 가르는 소리·플라스틱 마찰음, 중반부 키보드·종이·발걸음·진동음, 후반부 플라스틱 스터드 체결음·미세한 바람 소리로 스케일 대비를 증폭합니다.
+
+```
+
+<details>
+<summary>원문 프롬프트(중국어)</summary>
+
+```text
+核心：电影级超写实，第一人称乐高颗粒视角，一镜到底丝滑穿梭，硬核冒险、冷峻质感，无台词无 BGM，仅高保真环境音，15 秒全程高速惊险避险，放大乐高塑料质感与尺度反差。\n画面：乐高颗粒视角闯入巨型人类家居场景，地板 = 荒野、桌面 = 荒原、书本 = 山崖、水杯 = 摩天塔、键盘 = 机械群，手掌 / 脚步带来强压迫感，无卡通感，贴合家居逻辑。\n分镜（15 秒）\n0-2s：微缩低空视角，从地板 / 桌面边缘弹射冲出，贴地狂飙，超广角强化尺度反差，快速代入微型冒险。\n2-5s：高速穿越，擦过乐高零件、书本、笔、键盘、水杯，躲避手掌阴影，贴地 / 俯冲 / 钻缝，极限避障。\n5-8s：高风险穿梭，滑向沙发、穿椅腿、冲书页断崖、躲水杯 / 人类脚步，节奏加快，险境拉满。\n8-11s：闯入人类活动区，躲避打字、翻书、饮水动作，键盘轰鸣、翻书如狂风，极限避险穿梭。\n11-13s：冲出险境，进入乐高半成品 / 零件区，氛围短暂舒缓，明确乐高视角。\n13-15s：急速拉升定格乐高成品，背景留巨型家居残影，收尾犀利有记忆点。\n音效：无 BGM，开场风切 / 塑料摩擦声；中段键盘 / 纸张 / 脚步 / 震动声；后半段塑料卡扣 / 微弱风声，放大尺度反差。\n
+```
+
+</details>
+
 <a id="image-reference"></a>
 ## 🖼️ 이미지 참조
 
-> 최대 열 장의 이미지를 Image1, Image2로 불러 인물·제품·스타일을 유지합니다. · 15개
+> 최대 열 장의 이미지를 Image1, Image2로 불러 인물·제품·스타일을 유지합니다. · 26개
 
 <a id="image-reference-01"></a>
-### 18. 빗속 승강장의 작별
+### 20. 빗속 승강장의 작별
 
-`wan3.0-reference-video` · 20초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-01#image-reference-01)** · [핸드북 원문](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-reference-video` · 20초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-01#image-reference-01)** · [공식 출처](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 스토리보드 참고 이미지 한 장으로 비 오는 승강장의 이별을 여섯 샷에 담고, 쪽지와 기차 헤드라이트로 마무리합니다.
 
@@ -2206,9 +2304,9 @@ MG动画不能使用光滑贝塞尔曲线、均匀描边、纯净矢量填色、
 </details>
 
 <a id="image-reference-02"></a>
-### 19. 다섯 인물 머리장식 카드 넘김
+### 21. 다섯 인물 머리장식 카드 넘김
 
-`wan3.0-reference-video` · 10초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-02#image-reference-02)** · [핸드북 원문](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-reference-video` · 10초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-02#image-reference-02)** · [공식 출처](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 다섯 장의 인물 참고 이미지가 고정된 화면에서 카드처럼 뒤집히며, 각 인물이 머무는 동안 전통 머리장식 디테일을 보여 줍니다.
 
@@ -2349,9 +2447,9 @@ MG动画不能使用光滑贝塞尔曲线、均匀描边、纯净矢量填色、
 </details>
 
 <a id="image-reference-03"></a>
-### 20. 잠자리식 초고속 추격
+### 22. 잠자리식 초고속 추격
 
-`wan3.0-reference-video` · 10초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-03#image-reference-03)** · [핸드북 원문](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-reference-video` · 10초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-03#image-reference-03)** · [공식 출처](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 장난감 방의 단일 연속 샷으로, 작은 요정이 잠자리처럼 정지-순간 도약-급정지를 반복하며 수중 공간까지 내려갑니다.
 
@@ -2803,9 +2901,9 @@ MG动画不能使用光滑贝塞尔曲线、均匀描边、纯净矢量填色、
 </details>
 
 <a id="image-reference-04"></a>
-### 21. 고양이 두 마리의 대칭 대소동
+### 23. 고양이 두 마리의 대칭 대소동
 
-`wan3.0-reference-video` · 20초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-04#image-reference-04)** · [핸드북 원문](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-reference-video` · 20초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-04#image-reference-04)** · [공식 출처](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 두 마리 고양이 참고 이미지가 호텔 복도, 세탁기, 수하물 컨베이어, 전화 부스를 지나며 대칭 구도로 엉뚱한 장면을 완성합니다.
 
@@ -2862,9 +2960,9 @@ MG动画不能使用光滑贝塞尔曲线、均匀描边、纯净矢量填色、
 </details>
 
 <a id="image-reference-05"></a>
-### 22. 갈대밭의 일대일 대결
+### 24. 갈대밭의 일대일 대결
 
-`wan3.0-reference-video` · 16초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-05#image-reference-05)** · [핸드북 원문](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-reference-video` · 16초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-05#image-reference-05)** · [공식 출처](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 두 장의 캐릭터 카드와 호숫가 갈대밭 배경에서, 짧은 대사 뒤 맨손 근접 대결이 이어지며 슬로모션은 두 번뿐입니다.
 
@@ -2963,9 +3061,9 @@ MG动画不能使用光滑贝塞尔曲线、均匀描边、纯净矢量填色、
 </details>
 
 <a id="image-reference-06"></a>
-### 23. 종이에서 UI로 드러나는 공개 영상
+### 25. 종이에서 UI로 드러나는 공개 영상
 
-`wan3.0-reference-video` · 9초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-06#image-reference-06)** · [핸드북 원문](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-reference-video` · 9초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-06#image-reference-06)** · [공식 출처](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 다섯 장의 참고 이미지를 따라 9초 동안, 색종이가 걷히며 UI 패널과 카드가 드러나는 제품 공개 영상입니다.
 
@@ -3004,9 +3102,9 @@ MG动画不能使用光滑贝塞尔曲线、均匀描边、纯净矢量填色、
 </details>
 
 <a id="image-reference-07"></a>
-### 24. 립글로스 모델 발색 영상
+### 26. 립글로스 모델 발색 영상
 
-`wan3.0-reference-video` · 15초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-07#image-reference-07)** · [핸드북 원문](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-reference-video` · 15초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-07#image-reference-07)** · [공식 출처](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 립글로스 제품 이미지 한 장만으로 15초 세로형 모델 발색 영상을 만들어 입술 색감을 강조합니다.
 
@@ -3031,9 +3129,9 @@ MG动画不能使用光滑贝塞尔曲线、均匀描边、纯净矢量填色、
 </details>
 
 <a id="image-reference-08"></a>
-### 25. 마감 후 건넨 온기
+### 27. 마감 후 건넨 온기
 
-`wan3.0-reference-video` · 20초 · 4:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-08#image-reference-08)** · [핸드북 원문](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-reference-video` · 20초 · 4:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-08#image-reference-08)** · [공식 출처](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 참고 이미지 한 장으로 만든 셀 애니메이션 풍 장면. 라멘집 주인이 빗속 길고양이의 울음에 문을 열고 무릎을 굽힙니다.
 
@@ -3064,9 +3162,9 @@ MG动画不能使用光滑贝塞尔曲线、均匀描边、纯净矢量填色、
 </details>
 
 <a id="image-reference-09"></a>
-### 26. 점토 여우의 사과 여행
+### 28. 점토 여우의 사과 여행
 
-`wan3.0-reference-video` · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-09#image-reference-09)** · [핸드북 원문](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-reference-video` · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-09#image-reference-09)** · [공식 출처](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 점토 질감의 작은 여우가 미니어처 마을을 지나 사과를 집어 들고, 석양 아래 담장 위에서 사과를 베어 뭅니다.
 
@@ -3091,9 +3189,9 @@ MG动画不能使用光滑贝塞尔曲线、均匀描边、纯净矢量填色、
 </details>
 
 <a id="image-reference-10"></a>
-### 27. 카페 앞 레이스 블라우스 룩
+### 29. 카페 앞 레이스 블라우스 룩
 
-`wan3.0-reference-video` · 8초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-10#image-reference-10)** · [핸드북 원문](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-reference-video` · 8초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-10#image-reference-10)** · [공식 출처](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 참고 이미지 두 장으로, 오후의 부드러운 빛 아래 복고풍 카페 앞에서 레이스 블라우스의 디테일을 차례로 보여 줍니다.
 
@@ -3118,9 +3216,9 @@ MG动画不能使用光滑贝塞尔曲线、均匀描边、纯净矢量填色、
 </details>
 
 <a id="image-reference-11"></a>
-### 28. 마법 골목으로 가는 문
+### 30. 마법 골목으로 가는 문
 
-`wan3.0-reference-video` · 15초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-11#image-reference-11)** · [핸드북 원문](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-reference-video` · 15초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-11#image-reference-11)** · [공식 출처](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 세 개의 연속 구간. 아이가 현대식 아파트 현관문을 열고 축축한 고딕풍 골목으로 걸어 들어가며, 하드 컷은 없습니다.
 
@@ -3153,9 +3251,9 @@ MG动画不能使用光滑贝塞尔曲线、均匀描边、纯净矢量填色、
 </details>
 
 <a id="image-reference-12"></a>
-### 29. 세 영웅 게임 PV
+### 31. 세 영웅 게임 PV
 
-`wan3.0-reference-video` · 15초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-12#image-reference-12)** · [핸드북 원문](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-reference-video` · 15초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-12#image-reference-12)** · [공식 출처](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 캐릭터 일러스트 세 장으로 만든 15초 게임 광고 PV입니다. 세 구간에 걸쳐 스킬을 보여 주고, 마지막은 세 원소의 파티클이 합쳐집니다.
 
@@ -3252,9 +3350,9 @@ MG动画不能使用光滑贝塞尔曲线、均匀描边、纯净矢量填色、
 </details>
 
 <a id="image-reference-13"></a>
-### 30. 두 모델의 하드컷 패션 필름
+### 32. 두 모델의 하드컷 패션 필름
 
-`wan3.0-reference-video` · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-13#image-reference-13)** · [핸드북 원문](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-reference-video` · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-13#image-reference-13)** · [공식 출처](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 순백 공간에서 두 모델이 하드컷으로 엇갈리고 등을 맞대는 장면을 교차하며, 슬로모션과 천천히 빠지는 줌아웃으로 마무리합니다.
 
@@ -3305,9 +3403,9 @@ MG动画不能使用光滑贝塞尔曲线、均匀描边、纯净矢量填色、
 </details>
 
 <a id="image-reference-14"></a>
-### 31. 네온 도시 빛구슬 추격
+### 33. 네온 도시 빛구슬 추격
 
-`wan3.0-reference-video` · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-14#image-reference-14)** · [핸드북 원문](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-reference-video` · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-14#image-reference-14)** · [공식 출처](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 두 무술 고수가 하나의 빛구슬을 두고 거리, 인파, 차량 사이를 누비며 다투다가, 버스에 가려진 틈을 타 탈출합니다.
 
@@ -3404,9 +3502,9 @@ MG动画不能使用光滑贝塞尔曲线、均匀描边、纯净矢量填色、
 </details>
 
 <a id="image-reference-15"></a>
-### 32. 블랙 트러플 견과 크리스프 제품 소개
+### 34. 블랙 트러플 견과 크리스프 제품 소개
 
-`wan3.0-reference-video` · 15초 · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-15#image-reference-15)** · [핸드북 원문](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-reference-video` · 15초 · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-15#image-reference-15)** · [공식 출처](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 참고 이미지 두 장으로 만든 쇼핑몰 제품 영상입니다. 원경에서 포장 클로즈업으로 옮긴 뒤, 뒷면의 성분 표시까지 보여 줍니다.
 
@@ -3430,15 +3528,550 @@ MG动画不能使用光滑贝塞尔曲线、均匀描边、纯净矢量填色、
 
 </details>
 
+<a id="image-reference-16"></a>
+### 35. 차이나타운 골목 변신 결투
+
+`wan3.0-reference-video` · 28초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-16#image-reference-16)** · [공식 출처](https://help.aliyun.com/zh/model-studio/wan3-video-generation-prompt-guide)
+
+25초 8샷 홍콩 무협 판타지 액션: 치파오 여인이 호랑이 인간으로 변신해 카멜레온 불량배를 제압합니다.
+
+<table>
+<tr><th>이미지1</th><th>이미지2</th><th>이미지3</th><th>이미지4</th><th>이미지5</th><th>이미지6</th><th>이미지7</th><th>결과</th></tr>
+<tr><td align="center"><img src="https://media.apiko.app/prompts/wan-3-0/image-reference-16-in-img1.webp" width="150" alt="이미지1"></td><td align="center"><img src="https://media.apiko.app/prompts/wan-3-0/image-reference-16-in-img2.webp" width="150" alt="이미지2"></td><td align="center"><img src="https://media.apiko.app/prompts/wan-3-0/image-reference-16-in-img3.webp" width="150" alt="이미지3"></td><td align="center"><img src="https://media.apiko.app/prompts/wan-3-0/image-reference-16-in-img4.webp" width="150" alt="이미지4"></td><td align="center"><img src="https://media.apiko.app/prompts/wan-3-0/image-reference-16-in-img5.webp" width="150" alt="이미지5"></td><td align="center"><img src="https://media.apiko.app/prompts/wan-3-0/image-reference-16-in-img6.webp" width="150" alt="이미지6"></td><td align="center"><img src="https://media.apiko.app/prompts/wan-3-0/image-reference-16-in-img7.webp" width="150" alt="이미지7"></td><td align="center"><a href="https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-16#image-reference-16"><img src="https://media.apiko.app/prompts/wan-3-0/image-reference-16-out.webp" width="360" alt="차이나타운 골목 변신 결투"></a></td></tr>
+</table>
+
+**프롬프트:**
+
+```text
+도심 판타지 쿵후 액션 영화 장면, 해 질 녘 차이나타운의 좁은 골목입니다. 홍콩 실사 영화 스타일, 채도 높은 따뜻한 노란 홍등 빛과 네온 간판의 붉고 푸른 빛 포인트, 높은 대비, 미세한 필름 그레인, 실제 촬영 질감이며 분위기는 경쾌함에서 긴장감으로, 다시 따뜻함으로 돌아옵니다. 전체 25초, 8개 샷으로 가벼운 도입, 돌발 충돌, 짧은 폭발, 따뜻한 마무리의 리듬을 따릅니다. 모든 연기와 격투는 실제 대형 홍콩 액션 영화처럼 묵직한 무게감이 있어야 하며, 게임 CG 느낌이나 뮤직비디오식 과시, 과장된 슬로모션 영웅 포즈는 금지합니다.
+주체 고정: 어린 소녀 이미지6, 막대사탕 이미지7, 불량배 이미지4, 카멜레온 인간 이미지5, 치파오 여인 이미지2, 호랑이 인간 이미지3, 차이나타운 골목 이미지1.
+배경은 차이나타운 골목 이미지1입니다. 좁은 골목 양옆에 세로 한자 간판과 쇠창살 창문이 걸려 있고, 머리 위에는 붉은 홍등과 빨랫줄이 가로질러 있으며, 벽 아래엔 종이상자와 플라스틱 바구니가 쌓여 있고, 젖은 바닥 물웅덩이에 빛이 반사됩니다. 여섯 살가량의 소녀는 분홍 원피스에 양 갈래 머리를 하고 알록달록한 막대사탕을 들고 있습니다. 불량배는 마르고 키 큰 청년으로, 초록색 짧은 머리에 꽃무늬 셔츠, 빨간 반바지 차림으로 건들거리며 걷습니다. 치파오 여인은 20대로 짙은 남색 은은한 무늬의 치파오를 입고 곧은 자세와 차분한 표정을 짓고 있습니다. 골목 안쪽은 어두워지고, 골목 입구 쪽에서는 주황빛 노을이 스며듭니다.
+샷 01, 전경 설정 트래킹. 24mm 광각 로우 앵글로 지면 가까이에서 소녀의 뒤를 천천히 달리 트래킹합니다. 소녀가 가벼운 발걸음으로 막대사탕을 핥으며 걷고, 머리 위 홍등이 바람에 흔들리며 빨랫줄 옷가지가 펄럭입니다. 바닥음으로 먼 큰길의 시장 소리, 웍 볶는 소리, 광둥어 말소리, 자전거 벨 소리가 골목에 막혀 먹먹하게 들립니다.
+샷 02, 미디엄 샷으로 골목 깊은 곳에서 등장. 50mm 고정 카메라에 약간의 더치 앵글로 불안감을 줍니다. 불량배가 그림자 속에서 처음엔 역광 실루엣으로 걸어 나오다 두 걸음 다가오며 얼굴을 드러내고, 사탕을 노려보며 비웃습니다. 불량배: "사탕, 내놔." 시장 소음이 잦아들고 그의 발소리와 슬리퍼 끌리는 소리만 남습니다.
+샷 03, 클로즈업 리액션 샷. 85mm 망원 얕은 심도로 배경이 홍등 보케로 번집니다. 소녀가 멈춰 서서 사탕을 가슴 쪽으로 끌어안고 반 걸음 물러서며, 공포에 울부짖지 않고 놀라고 경계하는 표정을 짓습니다.
+샷 04, 치파오 여인의 등장. 액자 속 액자 구도로 측면 아치형 문틈에서 골목 안을 찍습니다. 치파오 여인이 화면 옆쪽에서 서두르지 않는 걸음으로 걸어 들어와 치파오 밑단이 살랑이며 소녀 앞 반 걸음 위치에 서서 아이를 등 뒤로 가립니다. 치파오 여인: "어린애 괴롭히지 마." 동작은 일상에서 무심히 끼어든 듯 자연스러워야 하며, 슬로모션 등장이나 포즈 잡기는 금지합니다.
+샷 05, 벽을 향한 발차기. 핸드헬드 트래킹에 빠른 휩 팬을 쓰며 짧은 모션 블러를 허용합니다. 여인이 불량배 가슴에 정면 발차기를 꽂자 치파오 트임이 발바람에 펄럭입니다. 카메라는 날아가는 불량배를 따라 빠르게 휩 팬하고, 그는 벽돌 벽에 세게 부딪혀 회반죽이 떨어지고 종이상자가 와르르 무너지며 머리 위 홍등이 격렬하게 흔들립니다. 놀란 소녀가 뒤로 물러서며 막대사탕을 떨어뜨려 바닥에 두 바퀴 구릅니다.
+샷 06, 변신과 혀 공격. 불량배 얼굴 클로즈업: 목에서부터 피부 위로 물결이 번지며 피부색이 짙은 초록과 청회색으로 바뀌고, 양 눈알이 각기 바깥으로 돌아가며 동공이 세로로 찢어져 카멜레온 인간 이미지5로 변신합니다. 카메라는 초고속 푸시인합니다. 그가 입을 벌리자 매우 긴 혀가 치파오 여인을 향해 맹렬히 뻗어 나옵니다. 변신 과정은 빛 덩어리로 뭉개지지 않고 피부색이 층층이 바뀌는 파동이 뚜렷이 보여야 합니다.
+샷 07, 변신과 근접 난투. 여인이 몸을 비켜 혀를 피하자 혀끝이 귀 옆 벽면을 스쳐 벽돌 가루가 흩어집니다. 그녀가 낮게 포효하자 목 옆과 손등에서 주황과 검은 호랑이 무늬가 돋아나고 손톱이 날카로운 발톱으로 변하며 눈동자가 호박색으로 바뀌어 호랑이 인간 이미지3가 됩니다. 카메라는 핸드헬드의 호흡감 있는 흔들림을 유지한 채 둘 주위를 천천히 선회하고, 좁은 골목에서 발톱 그림자와 혀 채찍이 홍등 빛 아래 엇갈리며 짧고 묵직한 공방이 오갑니다. 빨랫줄이 끊어져 옷이 떨어지고, 홍등 하나가 부서지며 불꽃이 바닥에 튐니다.
+샷 08, 장풍 타격과 마무리. 극단적 로우 앵글 앙각. 호랑이 인간이 카멜레온 인간의 가슴에 손바닥을 꽂자 눈에 보이는 기파 고리와 먼지가 일고, 카멜레온 인간은 뒤로 날아가 골목 끝 어둠 속으로 사라집니다. 호랑이 인간이 자세를 거두고 멈춰 서자 호랑이 무늬와 발톱이 서서히 사라져 다시 치파오 여인의 모습으로 돌아옵니다. 그녀는 돌아서 쪼그려 앉아 바닥의 사탕을 줍고 입으로 후 불어 소녀에게 돌려줍니다. 소녀는 활짝 웃으며 사탕을 받아 들고 그녀의 손을 잡습니다. 카메라는 천천히 뒤로 빠지며 살짝 상승하고, 두 사람의 뒷모습이 골목 입구의 따뜻한 빛을 향해 걸어가며 머리 위 홍등이 다시 고요히 흔들립니다.
+전체 물리 효과가 선명히 보여야 합니다: 치마와 치파오 밑단의 흔들림, 사탕 포장지 반사광, 홍등의 흔들림과 파손, 끊어진 빨랫줄의 옷가지 낙하, 골목 안 수증기와 부유 먼지, 떨어지는 벽 회반죽, 무너지는 상자, 기파에 날리는 전단지, 카멜레온 인간의 피부 변색 파동과 젖은 혀의 반사, 호랑이 인간의 호랑이 무늬 발현과 목 털 곤두섬, 장풍 기파와 바닥 먼지 비산, 젖은 바닥의 네온 반사. 조명은 머리 위 홍등과 양옆 간판을 실광원으로, 골목 입구 저녁 하늘빛을 역광 윤곽광으로 쓰며, 간판 네온의 적녹 광반이 젖은 벽과 물웅덩이를 수놓아 하드 라이트와 웜 라이트가 섞인 고채도 고대비를 이룹니다. 격투 중 홍등이 깨지며 잠깐 빛이 출렁일 수 있으나 플리커링은 금지합니다.
+소녀가 다치거나 피를 흘리거나 지나치게 울부짖지 말 것, 잔혹한 유혈 묘사 금지, 화면 깜빡임이나 프레임 튐 또는 임의 컷 삽입 금지, 얼굴 왜곡이나 정체성 이탈 금지, 변신 과정이 빛 덩어리로 뭉개지지 말 것, 카멜레온 혀가 끊어지거나 달라붙어 형태가 무너지지 말 것, 호랑이 인간이 네 발 짐승으로 변하지 말고 인간형에 호랑이 특징을 유지할 것, 여분 손가락과 사지 어긋남 금지, 문자 및 워터마크 금지.
+
+```
+
+<details>
+<summary>원문 프롬프트(중국어)</summary>
+
+```text
+都市奇幻功夫动作片场景，傍晚时分的唐人街小巷。港味写实电影风格，高饱和暖黄灯笼光配霓虹招牌的红绿点缀，高对比，轻微胶片颗粒，真实摄影质感，情绪由轻快转为紧张、再落回温暖。全片二十五秒，八个镜头，节奏为轻快铺垫、突发冲突、短促爆发、温暖收尾。整体表演与打斗必须真实有重量感，像真实大制作的港片动作场面，不要游戏 CG 感，不要 MV 式炫技，不要英雄式夸张慢动作亮相。\n主体锁定：小女孩图6、棒棒糖图7、小流氓图4、变色龙人图5、旗袍姑娘图2、老虎人图3、唐人街小巷图1。\n场景位于唐人街小巷图1，巷道狭窄，两侧挂中文竖招牌与铁窗花，头顶横拉红灯笼与晾衣绳，墙根堆纸箱塑料筐，地面湿润有积水反光。小女孩约六岁，粉色连衣裙、两条小辫，手举彩色棒棒糖。小流氓瘦高青年，绿色短发、花衬衫、红色短裤，走路带痞气。旗袍姑娘二十余岁，深蓝色暗纹旗袍，身形挺拔神情沉静。巷子深处光线渐暗，巷口方向透进傍晚橙金色天光。\n镜头 01，全景建立跟拍。24mm 广角低机位贴近地面，摄影机在小女孩身后缓慢推轨。小女孩边走边舔棒棒糖，脚步轻快，头顶红灯笼在风里轻摇，晾衣绳衣物飘动。底层是远处主街市声、炒锅声、粤语人声与自行车铃，被巷子隔得发闷。\n镜头 02，中景巷深现身。50mm 静止机位，构图略带荷兰角制造不安。小流氓从阴影里走出，先是逆光剪影，走近两步露出脸，嘴角坏笑视线锁在棒棒糖上。小流氓：\"糖，给我。\"市声压低，只剩他的脚步和拖鞋擦地声。\n镜头 03，近景反应镜头。85mm 长焦浅景深，背景虚化成灯笼光斑。小女孩停下把棒棒糖往怀里收，往后退半步，表情是错愕与警惕，不要惊恐哭喊。\n镜头 04，旗袍姑娘出场。框中框构图，摄影机从侧面拱形门洞向巷内拍。旗袍姑娘从画面侧方走进，步子不快旗袍下摆轻摆，停在小女孩身前半步把孩子挡在身后。旗袍姑娘：\"不许欺负小孩。\"动作要像随手插进来的日常，不要慢动作亮相、不要摆造型。\n镜头 05，一脚踢墙。手持跟拍快速甩镜允许短暂运动模糊。姑娘一脚正踢小流氓胸口，旗袍开衩处被腿风扬起。摄影机随小流氓被踢飞方向甩镜跟随，他重重撞上砖墙，墙灰剥落，纸箱哗啦塌下，头顶灯笼剧烈摇晃。小女孩惊得后退，棒棒糖脱手落地滚了两圈。\n镜头 06，变身与舌击。近景特写小流氓的脸，皮肤自颈部向上泛起一层波纹，颜色由肤色转为墨绿与青灰，眼球分别向两侧转动，瞳孔竖裂，变成变色龙人图5。摄影机极速推进。他张口一条极长的舌头猛地弹出直射旗袍姑娘。变身过程要是清晰可见的逐层皮肤变色波纹，不要糊成一团光斑。\n镜头 07，变身与缠斗。姑娘侧身避过舌头，舌尖擦过耳侧墙面砖屑飞散。她低吼一声，橙黑虎纹自颈侧与手背浮现，指甲变利爪，眼瞳转为琥珀色，变成老虎人图3。摄影机沿两人缓慢环绕保持手持呼吸抖动，两人在狭窄巷内快速交手，爪影与舌鞭在灯笼光下交错，招式短促实在。晾衣绳被扯断衣物飘落，一只灯笼被打碎火光溅地。\n镜头 08，一掌打飞与收尾。极低角度仰拍。老虎人一掌拍在变色龙人胸口，掌风激起一圈可见气浪与尘土，变色龙人向后倒飞出去撞进巷尾阴影里不见踪影。老虎人收势站定，虎纹与利爪缓缓褪去恢复旗袍姑娘的模样。她转身蹲下拾起地上的棒棒糖，吹了吹递还给小女孩。小女孩笑起来接过糖牵住她的手。摄影机缓慢拉远并轻微升高，两人背影沿小巷走向巷口暖光，红灯笼在头顶重新安静地摇晃。\n全片物理效果需清晰可见：裙摆与旗袍下摆随动作摆动、棒棒糖糖纸反光、红灯笼摇晃与碎裂、晾衣绳衣物飘落、巷内蒸汽与浮尘、墙灰剥落、纸箱塌落、传单纸片被气浪掀飞、变色龙人皮肤变色波纹与舌面湿润反光、老虎人虎纹浮现与颈侧毛发竖起、掌风气浪与地面尘土扬起、湿地面上的霓虹倒影。光线以头顶红灯笼与两侧招牌作实景光源，巷口傍晚天光作逆光轮廓，招牌霓虹的红绿光斑点缀在湿墙与地面积水上，硬光与暖光混合，高饱和高对比。打斗段落可让灯笼碎裂造成短暂光线跳变，但不要频闪。\n不要小女孩受伤、流血或过度惊恐哭喊；不要血腥残暴打斗细节；不要画面闪烁抖动跳帧或中途自行插入剪辑点；不要人脸扭曲变形或身份漂移；不要变身过程糊成一团光斑；不要变色龙人舌头断裂粘连或形变失控；不要老虎人变成全身四足兽形，须保持人形加虎化特征；不要多余手指与肢体错位；不要文字与水印。\n
+```
+
+</details>
+
+<a id="image-reference-17"></a>
+### 36. 오퍼레이터 3인 게임 홍보 PV
+
+`wan3.0-reference-video` · 15초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-17#image-reference-17)** · [공식 출처](https://help.aliyun.com/zh/model-studio/wan3-video-generation-prompt-guide)
+
+15초 오퍼레이터 3인 캐릭터 PV로 등장 클로즈업, 원소 스킬 컷 전환, 립싱크 대사 군상을 담았습니다.
+
+<table>
+<tr><th>이미지1</th><th>이미지2</th><th>이미지3</th><th>결과</th></tr>
+<tr><td align="center"><img src="https://media.apiko.app/prompts/wan-3-0/image-reference-17-in-img1.webp" width="220" alt="이미지1"></td><td align="center"><img src="https://media.apiko.app/prompts/wan-3-0/image-reference-17-in-img2.webp" width="220" alt="이미지2"></td><td align="center"><img src="https://media.apiko.app/prompts/wan-3-0/image-reference-17-in-img3.webp" width="220" alt="이미지3"></td><td align="center"><a href="https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-17#image-reference-17"><img src="https://media.apiko.app/prompts/wan-3-0/image-reference-17-out.webp" width="360" alt="오퍼레이터 3인 게임 홍보 PV"></a></td></tr>
+</table>
+
+**프롬프트:**
+
+```text
+[영상 유형] 게임 모객용 캐릭터 PV 쇼케이스
+[영상 길이] 15초
+[참고 자료] 오퍼레이터 캐릭터 일러스트 3장: 붉은 여우 쌍권총 사수 페이쇼우 이미지1, 인간 연금술 학자 즈뤄 이미지2, 호랑이 무늬 수인 마법사 팅웨 이미지3
+[샷 구성]
+1구간(0-3초): 세 명이 차례로 어둠 속에서 모습을 드러내는 등장 클로즈업. 각자의 고유 원소 입자가 주위를 감싸며(페이쇼우 이미지1 여우불 환영 화염, 팅웨 이미지3 번개 독수리 술법, 즈뤄 이미지2 연금술 정수), 카메라가 천천히 얼굴로 푸시인하며 캐릭터 특유의 표정을 담습니다(페이쇼우 이미지1 기민한 뒤돌아보기, 팅웨 이미지3 묵직한 응시, 즈뤄 이미지2 지적인 미소).
+2구간(3-10초): 스킬 연출 다이내믹 샷, 빠른 전환 컷:
+- 페이쇼우 이미지1: 몸을 낮게 숙인 채 양손의 수발총을 연사하고, 민트 골드 빛 여우불이 총구에서 터져 나와 세 갈래 여우 그림자 분신으로 응축되어 돌진 타격. 총성 효과음 + 여우불 입자 VFX.
+- 팅웨 이미지3: 마법 지팡이를 비스듬히 들어 올려 금빛 독수리가 날아오르게 하고, 짙은 초록 청동빛 번개가 지팡이 끝에서 폭발해 적을 제압. 뇌명 효과음 + 번개 빛 입자 VFX.
+- 즈뤄 이미지2: 한 손으로 황동 천칭을 높이 들자 손끝에서 보랏빛 정수 액류가 솟아올라 유체 복제체로 응결해 주위를 감쌈. 정수 파동 효과음 + 투명 보라빛 입자 VFX.
+카메라가 원소 궤적을 따라 흔들리며 움직이고, 캐릭터는 역동적인 전투 자세와 집중한 전투 표정을 보여 줍니다.
+3구간(10-15초): 세 명이 나란히 서 있는 군상 샷. 풀샷에서 미디엄 샷으로 천천히 다가가며, 등 뒤에서 세 사람의 고유 원소가 교차 융합하고(여우불 + 번개 독수리 + 정수 혼합 입자 구름), 색감이 민트 골드 + 짙은 초록 청동 + 바이올렛으로 그라데이션되며, 각자의 개성 있는 표정과 함께 이름이 차례로 번쩍입니다.
+[표정 및 대사]
+- 페이쇼우 이미지1: 날카로움이 배어 있는 기민한 시선, 장난기 있으면서도 단호한 눈빛. 대사 "방아쇠 아래, 도망칠 곳은 없다" 립싱크.
+- 팅웨 이미지3: 위엄이 감도는 침착한 응시, 매처럼 날카로운 눈빛. 대사 "창공의 매가 닿는 곳, 그곳이 곧 뇌명이다" 립싱크.
+- 즈뤄 이미지2: 신비로운 지적인 미소, 다정하면서도 고요한 눈빛. 대사 "모든 것은 등가교환이지, 운명마저도" 립싱크.
+[비주얼 스타일] 어두운 톤 + 높은 대비. 페이쇼우 민트 골드, 팅웨 짙은 초록 청동, 즈뤄 바이올렛. 여우불·번개 독수리·정수 입자의 교차 융합. 게임 로고 등장, 캐릭터명 점멸, 스킬명 표기. 어둠 배경 -> 전투 장면 -> 고공 뇌운 배경으로 전환.
+
+```
+
+<details>
+<summary>원문 프롬프트(중국어)</summary>
+
+```text
+【视频类型】游戏买量角色 PV 展示视频\n【视频时长】15 秒\n【参考素材】三张干员角色立绘图：赤狐双枪枪手·绯狩图1、人类炼金学者·紫珞图2、虎纹兽人法师·霆岳图3\n【镜头结构】\n第 1 段（0-3 秒）：三人依次登场特写镜头，从暗影中显现，专属元素粒子环绕（绯狩图1狐火幻焰、霆岳图3雷雕术法、紫珞图2炼金精华），镜头缓缓推进聚焦面部，表情展现角色特质（绯狩图1机敏回眸、霆岳图3沉稳凝视、紫珞图2知性微笑）\n第 2 段（3-10 秒）：技能展示动态镜头，快速转场切换\n- 绯狩图1：侧身低伏、双手燧发长枪连射，薄荷金色狐火自枪口迸发凝成三道狐影分身穿梭突袭，枪鸣音效 + 狐火粒子特效\n- 霆岳图3：斜举魔法长杖引金雕振翅腾空，墨绿古铜色雷霆自杖端爆发席卷震慑敌方，雷鸣音效 + 雷光粒子特效\n- 紫珞图2：单手高举黄铜天平、指尖涌出紫罗兰色精华液流，凝成流形复制体环绕，精华涌动音效 + 紫光透明粒子特效\n镜头跟随元素轨迹摇动，角色动作姿势动态展现，表情专注战斗状态\n第 3 段（10-15 秒）：三人并肩站立群像镜头，从全景缓慢拉近至中景，三人专属元素在身后交汇融合（狐火 + 雷雕 + 精华混合粒子云），色调渐变（薄荷金 + 墨绿古铜 + 紫罗兰），三人各自展现角色特质表情，三人名称依次闪现\n【表情与台词】\n- 绯狩图1：机敏回眸，略带锋锐，眼神轻佻而笃定，台词\"扳机之下，无人能逃\"口型同步\n- 霆岳图3：沉稳凝视，略带威严，眼神锐利如鹰，台词\"苍鹰所至，即是雷霆\"口型同步\n- 紫珞图2：知性微笑，略带神秘，眼神亲切沉静，台词\"万物皆可等价，包括命运\"口型同步\n【视觉风格】暗色调 + 高对比，绯狩薄荷金、霆岳墨绿古铜、紫珞紫罗兰；狐火粒子、雷雕粒子、精华粒子交汇融合；游戏 Logo 浮现、角色名称闪现、技能名称标注；暗影背景 → 战斗场景 → 高空雷云背景渐变。\n
+```
+
+</details>
+
+<a id="image-reference-18"></a>
+### 37. 작은 소녀와 아기 백호의 식인꽃 탈출
+
+`wan3.0-reference-video` · 19초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-18#image-reference-18)** · [공식 출처](https://help.aliyun.com/zh/model-studio/wan3-video-generation-prompt-guide)
+
+15초 픽사풍 3D 매크로 어드벤처: 엄지손가락 크기 소녀와 아기 백호가 솟구치는 식인 덩굴을 피해 달아납니다.
+
+<table>
+<tr><th>이미지1</th><th>결과</th></tr>
+<tr><td align="center"><img src="https://media.apiko.app/prompts/wan-3-0/image-reference-18-in-img1.webp" width="220" alt="이미지1"></td><td align="center"><a href="https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-18#image-reference-18"><img src="https://media.apiko.app/prompts/wan-3-0/image-reference-18-out.webp" width="360" alt="작은 소녀와 아기 백호의 식인꽃 탈출"></a></td></tr>
+</table>
+
+**프롬프트:**
+
+```text
+0초-2초: 지미집 부감 샷이 천천히 하강하며 거대한 버섯 숲 전경을 담습니다. 빨간 물방울 무늬 버섯 갓이 큰 나무처럼 솟아 있고, 바닥은 빛나는 이끼와 이슬로 뒤덮여 있습니다. 엄지손가락 크기로 작아진 인간 소녀(약 8세, 갈색 양 갈래 머리, 초록색 후드 망토 착용)가 버섯 갓 위로 올라가고, 그녀의 동반자인 똑같이 작은 아기 백호(파란 눈, 둥글둥글한 픽사 스타일)가 버섯 뿌리 쪽에서 황금빛 발광 이끼 냄새를 호기심 어린 모습으로 맡고 있어 따뜻하고 치유되는 분위기를 자아냅니다.
+2초-4.5초: 미디엄 트래킹 샷. 소녀가 버섯 갓 위에서 멀리 바라보다 보랏빛 형광으로 반짝이는 유난히 아름다운 꽃밭을 발견하고 들뜬 모습으로 백호를 향해 손짓합니다. 백호가 그녀의 어깨 위로 뛰어오르고, 둘은 굽은 버섯 줄기를 타고 미끄러져 내려와 약간의 모션 블러를 동반한 채 꽃밭을 향해 달려갑니다.
+4.5초-7초: 로우 앵글 앙각 푸시인. 둘이 보라색 꽃밭 바로 앞에 다다라 소녀가 꽃잎을 만지려 손을 뻗는 순간, 꽃잎이 확 벌어지며 뾰족한 이빨이 가득한 자홍색 입속을 드러내더니 거대한 식인꽃으로 돌변해 덮쳐 옵니다. 소녀가 비명을 지르며 뒤로 젖혀 피하고, 백호는 등을 둥글게 말고 포효합니다.
+7초-9.5초: 항공 샷 급상승. 식인꽃의 뿌리와 줄기가 땅에서 폭발하듯 찢어지며 보랏빛 형광 가시가 돋은 수많은 가시 덩굴로 변해 바닥을 따라 고속으로 퍼지며 소녀와 백호를 추격하고, 덩굴이 지나간 자리의 이끼는 시들어 검게 변합니다.
+9.5초-12초: 스테디캠 측면 트래킹. 백호가 소녀를 등에 태운 채 무너지는 거대 버섯들 사이를 누비며 도약합니다. 덩굴이 버섯 기둥을 휘감아 세차게 끌어당기자 버섯이 굉음과 함께 쓰러지며 파편이 튀고, 둘은 좁은 틈을 빠져나가지만 덩굴이 사방에서 조여 옵니다.
+12초-14초: 클로즈업 급푸시인. 소녀가 발아래 이끼 낀 바위틈에서 어두운 작은 동굴 입구를 발견합니다. 그녀가 백호를 붙잡고 몸을 날려 뛰어들자마자 입구가 보라색 덩굴에 순식간에 틀어막힙니다.
+14초-15초: 동굴 내부 고정 롱테이크. 칠흑 같은 어둠 속에 오직 백호의 두 파란 눈만이 부드럽고 은은한 빛을 내고, 소녀는 백호를 꼭 껴안은 채 동굴 깊은 곳에 웅크려 조용히 숨을 고르며 바깥 덩굴 스치는 소리가 멀어지는 가운데 화면이 정지합니다.
+전체 구간 자막·대사 없이 환경음과 동작 효과음만 삽입합니다. 배경음악은 전개에 맞춰 초반엔 가볍고 따뜻하며 편안하다가, 변이 순간 급격히 불안한 현악기로 바뀌고, 도주 구간에서는 긴박한 타악기가 몰아치며, 결말에는 숨소리와 멀어지는 덩굴 마찰음만 남아 고요해집니다. 픽사 3D 애니메이션 영화 질감으로 모든 캐릭터와 배경을 3D CG로 렌더링하며, 캐릭터는 둥글고 부드러운 3D 볼륨, 양식화된 서브서페이스 스캐터링 피부, 크고 생동감 있는 픽사풍 눈, 3D 모델링 머리카락, 두께감과 자연스러운 드레이프가 있는 의상을 갖춥니다. 미니어처 버섯 숲에는 이끼·이슬·포자 입자가 풍성하고 강한 심도 흐림으로 매크로 감각을 살리며, 버섯 갓을 뚫고 들어오는 볼류메트릭 빛줄기가 빛방울을 뿌립니다. 8K 초고화질, 16:9 가로 화면, 지미집+항공+스테디캠+클로즈업 급푸시인 복합 카메라 워크. 실사 촬영 금지, 실사 피부 질감 금지, 2D 평면 채색 금지, 일본 애니메이션풍 금지, 읽을 수 있는 모든 문자·자막·워터마크 금지.
+
+```
+
+<details>
+<summary>원문 프롬프트(중국어)</summary>
+
+```text
+0s-2s：摇臂俯拍缓缓下降，巨大蘑菇森林全景——红色波点蘑菇伞高耸如大树、地面铺满发光苔藓与露珠，一个缩小到拇指大小的人类小女孩（约8岁，棕色双马尾、穿绿色连帽斗篷）正攀上一朵蘑菇伞顶，她的伙伴——一只同样迷你的白色幼虎（蓝色眼睛、圆润皮克斯造型）在蘑菇根部好奇嗅闻金色发光苔藓，氛围温暖治愈。\n2s-4.5s：中景跟拍，女孩站在蘑菇伞顶远眺，发现远处一片闪烁紫色荧光的花丛格外美丽，兴奋地朝白虎招手，白虎跳上她肩头，两人沿着弯曲的蘑菇茎滑下，奔向花丛，镜头带轻微动态模糊。\n4.5s-7s：低角度仰拍推进，两人走到紫色花丛正前方，女孩伸手想摸花瓣——花瓣猛然张开露出满嘴尖齿与紫红色内壁，变异成巨大食人花朝她扑咬，女孩惊叫后仰闪避，白虎弓背怒吼。\n7s-9.5s：航拍急速拉升，食人花根茎在地面炸裂、化为无数带紫色荧光尖刺的荆棘藤蔓，沿地面高速蔓延追赶女孩和白虎，藤蔓所过之处苔藓枯萎变黑。\n9.5s-12s：斯坦尼康侧向跟拍，白虎驮着女孩在倒塌的巨型蘑菇间穿梭跳跃，藤蔓缠上蘑菇杆猛拉、蘑菇轰然倒塌碎片飞溅，两人闪身穿过狭窄缝隙，藤蔓从四面八方包围收紧。\n12s-14s：特写急推，女孩低头发现脚下苔藓岩石缝隙间有一个暗色小山洞入口，她拽住白虎纵身跳入，洞口瞬间被紫色藤蔓封堵。\n14s-15s：洞内静止长镜，漆黑一片，只有白虎一双蓝色眼睛在黑暗中发出柔和微光，女孩抱紧白虎蜷缩在洞穴深处安静喘息，外面藤蔓摩擦声渐远，画面定格。\n全程无字幕、无人物对白，仅搭配环境音效、动作音效。配乐节奏贴合剧情，开篇轻松温暖舒缓，异变阶段骤然转为紧张不安的弦乐，逃亡阶段紧张急促打击乐，结尾回归安静仅剩呼吸声与远处藤蔓消退的摩擦声。皮克斯3D动画电影质感，全部角色与场景为三维CG渲染——角色有圆润柔和的三维体积、风格化次表面散射皮肤、大而灵动的皮克斯式眼睛、头发为三维模型、服装布料有厚度与自然垂坠；微缩蘑菇森林场景中苔藓露珠孢子粒子丰富、景深虚化强烈突出微距感，体积光穿透蘑菇伞洒下光斑。8K超高清画质，16:9横屏，摇臂+航拍+斯坦尼康+特写急推复合运镜。禁止真人实拍、禁止写实皮肤纹理、禁止2D手绘平涂、禁止日式动漫风、禁止任何可读文字字幕水印。\n
+```
+
+</details>
+
+<a id="image-reference-19"></a>
+### 38. 아기 하마 루메이의 주방 댄스
+
+`wan3.0-reference-video` · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-19#image-reference-19)** · [공식 출처](https://help.aliyun.com/zh/model-studio/wan3-video-generation-prompt-guide)
+
+스토리보드와 캐릭터 시트를 바탕으로 3D 귀여운 아기 하마가 설거지하며 노래하고 춤춥니다.
+
+<table>
+<tr><th>이미지1</th><th>이미지2</th><th>결과</th></tr>
+<tr><td align="center"><img src="https://media.apiko.app/prompts/wan-3-0/image-reference-19-in-img1.webp" width="220" alt="이미지1"></td><td align="center"><img src="https://media.apiko.app/prompts/wan-3-0/image-reference-19-in-img2.webp" width="220" alt="이미지2"></td><td align="center"><a href="https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-19#image-reference-19"><img src="https://media.apiko.app/prompts/wan-3-0/image-reference-19-out.webp" width="360" alt="아기 하마 루메이의 주방 댄스"></a></td></tr>
+</table>
+
+**프롬프트:**
+
+```text
+이미지1을 광고 스토리보드로 활용하여 촬영을 연출하되, 이미지1 스토리보드 자체를 단일 이미지로 영상화하지 마세요. 이미지2를 캐릭터로 사용하여 레이스 보닛과 멜빵바지, 작은 앞치마를 두른 노란색 카툰 아기 하마 '루메이'가 주방에서 설거지하며 춤추는 전 과정을 촬영합니다(연기는 매우 경쾌하고 말랑귀여우며, 설거지를 하면서 엉덩이를 흔들고 빙글 돌며 춤추고, 설거지 솔을 마이크처럼 들어 올려 노래하며, 사지 동작은 디즈니 캐릭터 애니메이션 연기 방식을 참고해 과장되고 생동감 있게 표현). 동작과 카메라 워크는 자연스럽고 매끄럽게 이어집니다.
+[화면 질감] 영화적인 렌즈, 3D 렌더링 질감 화면, C4D 렌더링 질감, Octane 렌더러 렌더링 질감, 픽사/지브리풍 말랑하고 귀여운 카툰, 부드러운 시네마틱 라이팅, 시네마틱 컬러 그레이딩, 필름 그레인, 심도.
+[음악 및 효과음] [장난스러운 어린아이 허밍] 샷과 캐릭터 연기에 맞춰 경쾌하고 즐거운 배경음악과 효과음을 함께 생성합니다: 산뜻한 첼레스타와 마림바 메인 멜로디, 설거지 찰랑이는 물소리, 비눗방울 톡 터지는 가벼운 소리, 회전할 때 딩동 울리는 음표 소리, 마지막에 귀여운 "후~" 한숨 소리.
+```
+
+<details>
+<summary>원문 프롬프트(중국어)</summary>
+
+```text
+使用图1作为广告故事板进行指导拍摄，禁止将图1故事板作为单张图像生成视频，将图2作为角色，拍摄一只戴蕾丝软帽、穿背带裤系小围裙的黄色卡通小河马“噜妹”在厨房里一边洗碗一边跳舞的全过程（她的表演非常欢快软萌，一边洗碗一边扭胯旋转跳舞，把洗碗刷举起来当话筒唱歌，四肢动作夸张灵动，参考迪斯尼角色动画表演方式）；动作、运镜自然流畅
+【画面质感】电影感镜头，3D 渲染质感画面，C4D 渲染质感，Octane 渲染器渲染质感，皮克斯／吉卜力式软萌卡通，soft cinematic lighting，cinematic color grade，film grain，depth of field；
+【音乐音效】【俏皮童声哼唱】同时生成轻松欢快的背景音乐以及音效，配合镜头以及角色表演：轻快的钢片琴与马林巴主旋律、洗碗的哗哗流水声、泡泡破裂的轻响、旋转带起的音符叮咚、收尾一声软萌的“呼～”。
+```
+
+</details>
+
+<a id="image-reference-20"></a>
+### 39. 고전 유화 트로이 목마 선형 FPV 비행
+
+`wan3.0-reference-video` · 20초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-20#image-reference-20)** · [공식 출처](https://help.aliyun.com/zh/model-studio/wan3-video-generation-prompt-guide)
+
+고전 유화 스타일 원테이크 FPV가 경로 1~5를 따라 트로이 목마 배 아래를 통과해 머리 주변을 선회합니다.
+
+<table>
+<tr><th>이미지1</th><th>결과</th></tr>
+<tr><td align="center"><img src="https://media.apiko.app/prompts/wan-3-0/image-reference-20-in-img1.webp" width="220" alt="이미지1"></td><td align="center"><a href="https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-20#image-reference-20"><img src="https://media.apiko.app/prompts/wan-3-0/image-reference-20-out.webp" width="360" alt="고전 유화 트로이 목마 선형 FPV 비행"></a></td></tr>
+</table>
+
+**프롬프트:**
+
+```text
+[기본 화면 필수 요건]
+완성 영상에서 모든 빨간 선, 숫자 표기, 화살표, 보조 마크를 완전히 제거하고 화면에 문자나 워터마크가 없어야 합니다. 초현실적이고 사실적인 8K 고전 유화 질감으로 임파스토 붓터치와 물감 질감이 선명히 드러나며, UE5 시네마틱 라이팅 렌더링, 고대 그리스 오후의 따뜻한 측역광, 빛줄기 속에 금갈색 먼지가 휘날립니다. 거대한 흰 목마, 나무 수레와 바퀴, 팽팽한 굵은 삼줄, 왼쪽 트로이 석조 성벽과 원형 망루, 원경 산성 건축군은 원작의 형태·비율·위치를 그대로 유지합니다. 인체 비율은 왜곡 없이 자연스럽게, 기존 줄을 당기는 군중과 성벽 수비병만 남기고 추가 인물은 넣지 않으며, 복장은 원작의 황토색·남색·황갈색·미색을 유지합니다.
+[핵심 카메라 워크 규칙]
+1인칭 FPV 드론 시점 원테이크로, 이미지1의 빨간 선 1->2->3->4->5 전체 경로를 건너뛰거나 단순화하거나 순서를 바꾸지 않고 끊김 없이 연속 비행합니다. 출발 구간은 직선 수평 비행이 아니라 먼저 왼쪽 위로 솟구쳐 견인 줄 구역을 넘은 뒤 급강하하는 큰 파도형 곡선을 그립니다. 포인트 2는 반드시 목마 배 아래 실제 공간을 관통해야 하며 옆으로 비켜 가거나 스쳐 지나가지 않습니다. 전체 속도 리듬은 빠름 -> 느림 -> 빠름 순입니다.
+[포인트별 구간]
+1구간(포인트 1 -> 포인트 2): 고속 진입 돌진, 상승 후 급강하.
+카메라가 화면 오른쪽 끝, 창을 들고 환호하는 병사들의 창끝 옆에서 저공 이륙해 맹렬한 속도로 왼쪽 위로 치솟아 팽팽한 견인 줄들을 넘고 원경 산성 지붕 위를 스친 뒤, 목마 앞가슴 오른쪽에서 기수를 급히 아래로 꺾어 군중의 머리 위와 치켜든 창끝을 스치며 급강하합니다. 사람들의 팔과 깃발이 양옆으로 스쳐 지나가고 먼지가 기류에 찢겨 긴 줄기를 이루며 기수는 목마 배 아래 그림자로 직진합니다.
+2구간(포인트 2, 복부 관통): 목마 배 아래로 파고들며 급격히 감속.
+카메라가 극단적으로 낮게 깔려 목마의 거대한 기둥 같은 네 다리 사이로 들어가 배 바로 아래 어두운 공간을 통과합니다. 머리 위에는 목마 배의 나무판 이음새와 끌 자국, 양옆에는 굵은 밧줄과 수레 목재·철테 바퀴, 아래에는 수많은 발에 밟힌 먼지 땅이 있고, 빛이 급격히 어두워져 틈새로 새는 황금빛 줄기만 남아 거대한 스케일의 압박감을 극대화합니다.
+3구간(포인트 2 -> 포인트 3): 고속 프레임 슬로모션, 기수 들며 급선회.
+목마 배 반대편으로 빠져나온 뒤 왼쪽 성벽 근처에서 슬로모션으로 크게 U자형 상승 호를 그리며 말 꼬리와 뒷다리의 조각 질감을 스쳐 지나고, 기체가 천천히 들리면서 배경의 거대한 석조 성벽과 원형 망루가 화면을 채웁니다.
+4구간(포인트 3 -> 포인트 4): 슬로모션 유지, 등줄기를 따라 상승 선회.
+카메라가 목마의 등뼈 선에 바짝 붙어 뒤에서 앞으로 천천히 오르며 등판 나무 틈, 말린 갈기 조각, 목 근육의 굴곡을 차례로 훑고, 하늘을 맴도는 새들이 카메라 앞에서 흩어지며 성벽 위 수비병과 원경 산성이 아래로 천천히 물러납니다.
+5구간(포인트 4 -> 포인트 5): 급가속, 말 머리를 휘감는 선회 마무리.
+갈기 꼭대기를 넘자마자 급격히 가속해 오른쪽으로 말 머리를 완전히 감싸 도는 폐곡선 선회를 펼칩니다. 먼저 말 머리 오른쪽 앞 탁 트인 하늘로 치고 나갔다가 반대로 급선회해 되돌아와, 마지막 순간 목마 얼굴 정면을 향해 맹렬히 돌진한 뒤 찰나에 급정지합니다.
+[최종 정지 화면]
+카메라는 목마 머리 정면 바로 앞 근접 클로즈업 위치에서 정지합니다. 말의 눈, 콧구멍, 조각된 갈기가 화면 중심을 채우고, 역광이 머리 윤곽에 금빛 테두리를 두르며, 배경에는 흐려진 파란 하늘과 구름, 먼 산성이 펼쳐집니다.
+[광영·화질 보충]
+전 구간 편집·컷 분할·전환 단절 없이 단일 연속 FPV 광각 렌즈 특유의 미세 왜곡 질감을 유지합니다. 오후의 황금빛 태양은 시종 화면 오른쪽 상단에서 비추며, 배 아래를 지날 때 명->암->명으로 자연스러운 노출 변화를 겪습니다. 먼지 입자와 공기 중 미세먼지 밀도는 속도에 비례해 강해지며, 유화 붓터치와 물감 질감은 전편 일관되어 실사 플라스틱 느낌으로 변질되지 않습니다.
+
+```
+
+<details>
+<summary>원문 프롬프트(중국어)</summary>
+
+```text
+【基础画面硬性要求】\n成片完整清除所有红线、数字标号、箭头、辅助标记，画面无文字、无水印；超现实写实 8K 古典油画质感，厚涂笔触与颜料肌理清晰可辨，UE5 电影级光影渲染，古希腊午后的暖调侧逆光，金褐色尘土在光柱中翻腾弥漫；巨型白色木马、木质拖车与滚轮、绷紧的粗麻绳索、左侧特洛伊石砌城墙与圆形箭塔、远景山城建筑群全部保持原图形制、比例与位置不变；人体比例自然无畸变，只保留原生拉绳的众人与城墙上的守军，不新增多余人物，衣袍为原图的赭红、靛蓝、土黄与米白。\n【核心运镜规则】\n第一人称 FPV 穿越机视角，一镜到底，全程不间断单次连续运动，贴合图1红线 1→2→3→4→5 的完整路径飞行，不跳段、不简化轨迹、不改变先后顺序；起手段不是直线平飞，而是先向左上方扬起越过牵引绳区、再俯冲下压的一道大波浪弧线；点位 2 必须真实从木马腹部下方的空间穿过，不可绕开马身、不可从马侧掠过；整段速度分层节奏为 快 → 慢 → 快。\n【按点位分段】\n第 1 段（点位 1 → 点位 2）：高速切入突进，先扬后压的俯冲。\n镜头自画面右侧边缘、举矛欢呼者的矛尖旁低空起飞，以极高速度向左上方猛然扬起，越过一排排绷紧的牵引麻绳，拉高到远景山城建筑群的上方掠过，随后在木马前胸右侧的位置急转向下压机头，贴着人群头顶与高举的矛尖一路俯冲下坠，人群的手臂与旗帜在两侧飞速刷过，扬起的尘土被气流撕成长条，机头直取木马腹下的阴影。\n第 2 段（点位 2，穿腹而过）：钻入马腹下方，速度骤然收慢。\n镜头压到极低，从木马四条巨柱般的腿之间钻入，穿过马腹正下方的阴影空间——头顶是木马腹部的木纹拼板与凿痕，两侧是粗大的绳索、拖车的木板与铁箍滚轮，下方是被无数只脚踩踏的尘土地面，光线骤暗只剩缝隙间漏下的金色光条，尺度压迫感拉到最大。\n第 3 段（点位 2 → 点位 3）：升格慢动作，仰头急转。\n镜头从马腹另一侧钻出，在木马后方、临近左侧城墙的位置以升格慢速拉出一道大 U 形上扬弧线，掠过马尾与后腿的雕刻纹理，机身缓缓仰起，背景中石砌城墙与圆形箭塔的巨大体量随镜头抬升逐渐充满画面。\n第 4 段（点位 3 → 点位 4）：维持升格慢速，沿背脊爬升环绕。\n镜头贴着木马的背脊线由后向前缓慢爬升，逐一掠过马背的木缝、卷曲的鬃毛雕刻与颈部肌肉的起伏，天空中盘旋的飞鸟在镜头前散开，城墙上密布的守军与远景山城在下方缓慢平移退去。\n第 5 段（点位 4 → 点位 5）：骤然加速，绕头回旋收尾。\n镜头越过马鬃顶端后猛然提速，向右甩出一个绕过马头的完整闭合回旋——先冲到马头右前方的开阔天空，再急转回身反向压回，最后正对着木马的头部急速逼近，速度在最后一瞬骤停。\n【最终定格画面】\n镜头最终定格在木马头部正前方的近距离特写机位，马的眼睛、鼻孔与凿刻的鬃毛占据画面主体，逆光勾出头部轮廓的金边，背景是被虚化的蓝天、流云与远处山城。\n【光影画质补充】\n全程无剪辑、无镜头拆分、无转场断点，保持单条连续镜头的原生 FPV 广角轻微畸变质感；午后金光始终来自画面右侧偏上方，穿腹而过时经历一次由明到暗再回明的自然曝光过渡；尘土颗粒与空气中的微尘密度随速度变化而增强，油画笔触与颜料肌理在全片保持一致，不出现照片写实化的塑料质感。\n
+```
+
+</details>
+
+<a id="image-reference-21"></a>
+### 40. 동양 선협 산수 선형 FPV 비행
+
+`wan3.0-reference-video` · 20초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-21#image-reference-21)** · [공식 출처](https://help.aliyun.com/zh/model-studio/wan3-video-generation-prompt-guide)
+
+동양 선협 산수 원테이크 FPV가 경로 1~6을 따라 전각 내부를 관통하고 푸른 못과 폭포를 지나 산문으로 솟구칩니다.
+
+<table>
+<tr><th>이미지1</th><th>결과</th></tr>
+<tr><td align="center"><img src="https://media.apiko.app/prompts/wan-3-0/image-reference-21-in-img1.webp" width="220" alt="이미지1"></td><td align="center"><a href="https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-21#image-reference-21"><img src="https://media.apiko.app/prompts/wan-3-0/image-reference-21-out.webp" width="360" alt="동양 선협 산수 선형 FPV 비행"></a></td></tr>
+</table>
+
+**프롬프트:**
+
+```text
+[기본 화면 필수 요건]
+이미지1 완성본에서 모든 빨간 선, 숫자 표기, 화살표, 보조 마크를 완전히 제거하고 화면에 문자나 워터마크가 없어야 합니다. 초현실적이고 사실적인 8K 동양 선협 산수 질감으로 UE5 시네마틱 라이팅 렌더링, 황금빛 아침 햇살이 퍼지는 따뜻한 측역광, 굽이치는 운해, 우림과 폭포 물안개를 가르는 틴들 빛줄기, 공기 중에 떠다니는 금빛 미세먼지와 수증기 입자를 담습니다. 청기와 처마, 주홍빛 기둥, 백석 난간, 공중 부유섬, 원형 제단 법진 문양은 원작의 형태와 위치를 그대로 유지하며, 인물 비율은 왜곡 없이 자연스럽게, 원래 걷고 있는 수사들만 남기고 추가 인물은 넣지 않습니다.
+[핵심 카메라 워크 규칙]
+1인칭 FPV 드론 시점 원테이크로, 빨간 선 1->2->3->4->5->6 전체 경로를 건너뛰거나 단순화하거나 순서를 바꾸지 않고 끊김 없이 연속 비행합니다. 포인트 2는 반드시 전각 내부를 실제로 관통해 반대편으로 나와야 하며, 우회하거나 바깥 처마만 스치지 않습니다. 전체 속도 리듬은 빠름 -> 느림 -> 빠름입니다.
+[포인트별 구간]
+1구간(포인트 1 -> 포인트 2): 고속 진입 돌진.
+카메라가 화면 왼쪽 위 절벽 봉우리에서 이륙해 왼쪽 겹겹이 쌓인 청기와 누각 외벽 처마를 따라 급강하하며, 처마와 고송 나뭇가지 사이 틈을 통과해 좌우로 빠르게 몸을 틀어 도리와 솔가지를 피하고, 고속 기류로 구름 안개를 가르며 아래 2층 전각 처마 밑 문으로 직진합니다.
+2구간(포인트 2, 전각 관통): 지면 가까이 파고들며 감속 시작.
+카메라가 2층 전각 정면 열린 문으로 곧장 들어가 내부 공간을 관통합니다. 주홍 기둥, 어두운 우물천장, 드리워진 휘장, 빛이 반사되는 바닥 청벽돌이 양옆으로 스쳐 지나가고, 실내 조명이 급격히 어두워져 옆 창문에서 새어든 금빛 줄기만 화면을 가른 뒤 반대편 창살 문으로 빠져나와 다시 밝은 하늘빛 속으로 나옵니다.
+3구간(포인트 2 -> 포인트 3): 슬로모션 전환.
+전각을 나온 뒤 속도를 한층 늦춰 복도 다리 아래쪽 모서리로 하강해 다리 밑 들보를 따라 오른쪽으로 느리게 수평 활공합니다. 화면 위쪽 다리 위에는 걸어가는 수사와 펄럭이는 옷자락이 보이고 다리 목조 결이 차례로 지나가며, 이어 화면 하단 중앙 전경 절벽 끝을 스쳐 나옵니다.
+4구간(포인트 3 -> 포인트 4): 저공 큰 호선 활공, 슬로모션 유지.
+절벽을 따라 오른쪽으로 큰 호선을 그리며 풀과 나무에 바짝 붙어 저공비행하고, 오른쪽 아래 터키석빛 깊은 연못 수면을 스쳐 지나갑니다. 수면은 기류에 잔물결이 일며 절벽 반영을 비추고 물보라가 렌즈에 튀며, 이어 연못가 수변 전각의 처마 끝과 난간을 스쳐 통과합니다.
+5구간(포인트 4 -> 포인트 5): 느림에서 빠름으로, 절벽 밀착 횡단 돌진.
+연못을 따라 낮게 깔리며 오른쪽으로 가속해 S자 회전을 그리며 오른쪽 거대 폭포 절벽 아래 전각을 향해 돌진하고, 쏟아지는 폭포가 일으킨 짙은 물안개와 무지개 빛무리 속을 뚫고 전각 처마와 절벽 암벽을 따라 점점 빨라지는 속도로 고속 통과합니다.
+6구간(포인트 5 -> 포인트 6): 급가속, 수직 상승 후 산문 돌입 마무리.
+절벽 아래 전각 부근에서 기수를 확 들어 올려 오른쪽 폭포 암벽과 층층이 매달린 공중 누각을 따라 수직으로 곧장 치솟습니다. 양옆 암벽과 정자가 아래로 빠르게 멀어지고 물안개를 벗어난 뒤 오른쪽 위 역광 속 황금 산문 패루를 향해 전속력으로 돌진하며, 문틈에서 뿜어져 나오는 금빛 기둥이 렌즈 정면을 관통해 명암비가 극대화됩니다.
+[최종 정지 화면]
+카메라는 산문 패루 정면 바로 앞 앙각 위치에서 정지합니다. 문틈에서 쏟아지는 강렬한 금빛이 화면을 채우고, 패루의 공포 처마와 양옆 산 실루엣이 프레임 안에 온전히 담기며 그 아래 끝없이 운해가 펼쳐집니다.
+[광영·화질 보충]
+전 구간 편집·컷 분할·전환 단절 없이 단일 연속 FPV 광각 렌즈 특유의 미세 왜곡 질감을 유지합니다. 아침 햇살 금빛은 시종 화면 오른쪽 위 산문 방향에서 비추며, 비행 중 역광에서 정면 직사광으로 서서히 바뀌고 전각 통과 시 명->암->명으로 자연스러운 노출 변화를 겪습니다. 물안개, 구름 기운, 금빛 먼지 입자 밀도는 속도에 따라 짙어집니다.
+
+```
+
+<details>
+<summary>원문 프롬프트(중국어)</summary>
+
+```text
+【基础画面硬性要求】\n图1成片完整清除所有红线、数字标号、箭头、辅助标记，画面无文字、无水印；超现实写实 8K 东方仙侠山水质感，UE5 电影级光影渲染，金色晨曦漫射的暖调侧逆光，云海翻涌、丁达尔光柱穿透雨林与飞瀑水雾，空气中悬浮金色微尘与水汽粒子；青瓦飞檐、朱漆廊柱、白石栏板、悬空浮岛、圆形祭坛法阵纹样全部保持原图形制与位置不变；人物比例自然无畸变，只保留原生行走的修士身影，不新增多余人物。\n【核心运镜规则】\n第一人称 FPV 穿越机视角，一镜到底，全程不间断单次连续运动，贴合红线 1→2→3→4→5→6 的完整路径飞行，不跳段、不简化轨迹、不改变先后顺序；点位 2 必须真实穿过殿宇内部再穿出，不可绕行、不可只掠过外檐；整段速度分层节奏为 快 → 慢 → 快。\n【按点位分段】\n第 1 段（点位 1 → 点位 2）：高速切入突进。\n镜头自画面左上方的悬崖峰顶起飞，贴着左侧层叠的青瓦阁楼群外檐急速俯冲下压，从飞檐与古松枝叶的缝隙间穿过，机身左右快速摆动躲避檩枋与松枝，云雾被高速气流撕开，直取下方第二重殿宇的檐下门洞。\n第 2 段（点位 2，穿殿而过）：贴地钻入，速度开始收慢。\n镜头从第二重殿宇正面的敞开门洞直接钻入殿内，穿过殿宇内部空间——朱漆廊柱、幽暗藻井、悬垂帷幔与地面反光的青砖依次贴着镜头两侧飞掠，殿内光线骤暗、只有侧窗漏进的金色光条切过画面，随后从殿宇另一侧的窗棂门洞穿出，重新回到明亮的天光之中。\n第 3 段（点位 2 → 点位 3）：升格慢动作转场。\n出殿后速度进一步放缓，镜头向下沉降切到长廊桥的下沿，以慢速平移贴着廊桥底部横梁向右滑行，画面上方可见廊桥上行走的修士与飘动的衣袂，桥体木构纹理逐一掠过，随后掠出画面底部中央的前景崖体边缘。\n第 4 段（点位 3 → 点位 4）：低位大弧线掠行，维持升格慢速。\n镜头沿崖体拉出一道向右的大弧线，紧贴草木低飞，掠过右下方那片绿松石色的深潭水面，水面被气流压出涟漪并映出崖壁倒影，水雾扑上镜头，随后擦着潭边那座临水殿宇的檐角与栏板通过。\n第 5 段（点位 4 → 点位 5）：由慢转快，横向贴壁突进。\n镜头压低沿潭面向右加速，做一个 S 形回转甩身，冲向右侧巨大瀑布崖壁底部的那座殿宇，穿过飞瀑砸落激起的浓密水雾与彩虹光晕，贴着殿宇的飞檐与崖壁岩体高速通过，速度层层加码。\n第 6 段（点位 5 → 点位 6）：骤然加速，垂直爬升冲门收尾。\n镜头在崖壁底部殿宇处猛然仰头拉起，沿右侧瀑布的崖壁与层层悬空楼阁笔直向上攀升，两侧岩体与亭台向下急速退去，脱出水雾后继续向右上方全速冲向那座逆光的金色山门牌楼，金色光柱从门洞中喷涌而出正面直贯镜头，光比迅速拉爆。\n【最终定格画面】\n镜头最终定格在山门牌楼正前方仰视机位，画面被门洞中溢出的金色强光充满，牌楼的斗拱飞檐与两侧山体剪影完整收入画框，云海在下方铺展至无尽远处。\n【光影画质补充】\n全程无剪辑、无镜头拆分、无转场断点，保持单条连续镜头的原生 FPV 广角轻微畸变质感；晨曦金光始终来自画面右上方山门方向，飞行过程中光线由背光逐渐转为迎光直射，穿殿而过时经历一次由明到暗再回明的自然曝光过渡；水雾、云气、金尘的粒子密度随速度变化而增强。\n
+```
+
+</details>
+
+<a id="image-reference-22"></a>
+### 41. 폐공장 근접 유술·무한 루프 격투
+
+`wan3.0-reference-video` · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-22#image-reference-22)** · [공식 출처](https://help.aliyun.com/zh/model-studio/wan3-video-generation-prompt-guide)
+
+8개 샷으로 이어지는 폐공장 실사 격투 시퀀스: 여성이 지렛대 원리와 유리 반사로 거구의 상대를 제압하고 첫 샷 자세로 루프를 닫습니다.
+
+<table>
+<tr><th>이미지1</th><th>이미지2</th><th>이미지3</th><th>결과</th></tr>
+<tr><td align="center"><img src="https://media.apiko.app/prompts/wan-3-0/image-reference-22-in-img1.webp" width="220" alt="이미지1"></td><td align="center"><img src="https://media.apiko.app/prompts/wan-3-0/image-reference-22-in-img2.webp" width="220" alt="이미지2"></td><td align="center"><img src="https://media.apiko.app/prompts/wan-3-0/image-reference-22-in-img3.webp" width="220" alt="이미지3"></td><td align="center"><a href="https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-22#image-reference-22"><img src="https://media.apiko.app/prompts/wan-3-0/image-reference-22-out.webp" width="360" alt="폐공장 근접 유술·무한 루프 격투"></a></td></tr>
+</table>
+
+**프롬프트:**
+
+```text
+주인공 이미지1
+악역 이미지2
+배경 이미지3: 폐공장 내부, 오후, 높은 창문에서 들어오는 측역광, 공기 중에 떠다니는 먼지, 바닥의 물웅덩이와 깨진 유리, 중경의 녹슨 철기둥 두 개, 우측 후방에 쌓인 나무 상자와 빈 유리병, 왼쪽에 옆으로 누운 녹슨 철제 드럼통, 천장 들보에서 내려온 쇠사슬 몇 가닥
+스타일: 실사 격투
+인물 관계: 주인공은 28세 중국인 여성 선옌으로 마르고 단단한 체격에 낮은 포니테일, 회청색 속건성 긴팔 상의와 진회색 카고 팬츠, 양손에 흰 복싱 붕대를 감았으며 근접 클린치·유술 메치기·관절기에 능하고 각도와 지렛대, 체중 이동으로 힘의 열세를 만회합니다. 악역은 40세 중국인 남성 루펑으로 크고 두꺼운 체구에 검은 민소매, 모래빛 갈색 카고 팬츠, 하이탑 가죽 부츠 차림이며 오른손에 60cm 녹슨 강관을 들고 절대적인 힘과 체중, 리치와 완력으로 압박합니다. 전 편에 걸쳐 체격 차이가 한눈에 드러나야 하며 주인공은 결코 힘 대 힘으로 맞부딪혀 이기지 않습니다.
+액션 설계 원칙: 전 편은 끊김 없는 하나의 연속 격투 체인으로, 각 샷의 마지막 자세가 곧 다음 샷의 시작 자세가 되며 위치, 무게중심 방향, 힘의 방향이 그대로 이어져야 하고 순간이동이나 뜬금없는 자리 바꿈, 무게중심과 관절 가동 범위를 거스르는 동작을 금지합니다. 모든 메치기와 관절기는 실제 주짓수와 레슬링의 힘 전달 순서를 따라 먼저 상대의 중심을 무너뜨린 뒤 관성을 이용해 지렛대를 걸어야 하며, 한 손으로 거구를 번쩍 들어 던지는 초능력적 연출은 절대 금지합니다.
+샷 1
+길이: 1.4초
+샷 크기: 미디엄 클로즈업
+카메라 앵글: 아이 레벨
+카메라 워크: 느린 수평 트래킹 + 호흡감 있는 미세 흔들림
+피사계 심도: 중간 심도
+조명: 측역광, 고대비, 따뜻한 주황 + 차가운 청록
+화면 묘사: 2m 거리를 두고 비스듬히 내리쬐는 빛줄기를 사이에 둔 채 대치합니다. 선옌은 중심을 낮추고 왼발을 앞으로 둔 사선 격투 스탠스를 취하며 붕대 감은 두 손으로 뺨과 턱 사이를 가드하고, 루펑은 두 발을 벌리고 서서 오른손에 강관을 아래로 비스듬히 늘어뜨린 채 호흡에 맞춰 어깨와 등이 오르내립니다. 충돌점: 없음. 충격파 형태: 없음. 매질층: 빛줄기 속 먼지가 천천히 맴돌고 두 사람의 입김이 역광 속에 보입니다. 파괴층: 발바닥 미세 이동으로 바닥 물웅덩이 표면에 잔물결이 일어납니다. 카메라 피드백: 극도로 느린 수평 트래킹에 호흡 흔들림, 전 구간 정초점.
+배경음악: 낮고 무거운 현악 지속음에 느린 심장 박동 저주파 레이어 추가.
+인물음/효과음: 엇갈리는 두 사람의 호흡(중앙), 먼 물방울 떨어지는 소리(서라운드), 강관 끝이 바닥을 스치는 짧은 긁힘(우측 채널).
+AI 프롬프트: 실사 영화, 미디엄 클로즈업, 폐공장 내부에서 아시아 여성 격투가와 강관을 든 거구의 아시아 남성이 측역광 빛줄기를 사이에 두고 대치, 부유 먼지, 고대비 웜 오렌지·쿨 시안, 고화질 실사 촬영, 8K, 시네마틱 라이팅.
+카메라 지시: 왼쪽에서 오른쪽으로 극히 천천히 수평 이동, 호흡에 맞춰 미세하게 상하 유동, 끝 프레임은 두 사람이 정면 대치한 구도로 정지.
+샷 2
+길이: 1.6초
+샷 크기: 미디엄 샷
+카메라 앵글: 아이 레벨 우측 편향, 약한 더치 앵글
+카메라 워크: 급속 푸시인 + 공격 호를 따른 소폭 휩 팬
+피사계 심도: 얕은 심도
+조명: 측역광, 하드 라이트
+화면 묘사: 루펑이 발을 내디디며 강관을 오른쪽 위에서 왼쪽 아래로 맹렬히 내리찍습니다. 선옌은 정면으로 막지 않고 왼쪽 앞 사선으로 파고들며 고개를 젖혀 강관이 오른쪽 귀 옆을 스쳐 옆의 녹슨 철제 드럼통에 내리꽂히게 만들고, 동시에 오른손으로 루펑의 강관 쥔 오른손목을 아래에서 감싸 제압합니다. 충돌점: 강관과 드럼통 벽면. 충격파 형태: 맞은 부위가 안으로 찌그러지며 눈에 보이는 공기 파동 고리가 퍼집니다. 매질층: 공기 파문 왜곡과 함께 드럼통 입구에서 묵은 먼지 기둥이 분출됩니다. 파괴층: 드럼통이 충격에 옆으로 반 미터 튕겨 나가고 새 찌그러짐이 생기며 바닥 유리 조각이 튀어 오릅니다. 카메라 피드백: 타격 프레임에서 화면이 가로로 격렬히 1회 흔들리고 0.08초 초점이 나가며 화면 가장자리에 미세한 보라색 색수차가 나타납니다.
+배경음악: 타악기 강세가 급습하고, 현악은 지속음에서 다급한 스타카토로 전환.
+인물음/효과음: 강관이 드럼통을 내리치는 금속 굉음과 울림 여운(중앙), 먼지가 터져 나오는 묵직한 소리(좌측), 선옌의 짧은 숨 들이쉼(근접).
+AI 프롬프트: 실사 격투, 미디엄 샷, 거구 남성이 녹슨 강관을 위에서 아래로 내리치고 아시아 여성이 스텝으로 피하며 손목을 역으로 감싸 잡는 순간 강관이 드럼통을 강타해 먼지와 찌그러짐 발생, 카메라 흔들림과 아웃포커스, 시네마틱 라이팅, 8K.
+카메라 지시: 급속 푸시인, 강관 궤적을 따른 소폭 휩 팬, 충돌 순간 격렬한 가로 흔들림 후 신속히 안정화.
+샷 3
+길이: 1.7초
+샷 크기: 클로즈업
+카메라 앵글: 약간 낮은 앙각
+카메라 워크: 고정 앵글 + 동작에 맞춘 짧은 상향 틸트
+피사계 심도: 얕은 심도
+조명: 측역광, 미세 먼지가 묻은 더티 렌즈
+화면 묘사: 손목 제압에 이어 선옌이 왼손 손바닥 뿌리로 루펑의 강관 쥔 팔꿈치 안쪽을 아래에서 위로 강하게 쳐 올리며 오른손으로 손목을 바깥쪽으로 비틀어 꺾습니다. 팔꿈치 지지를 먼저 무너뜨린 뒤 엄지 쪽 악력을 푸는 정석 무기 해제 순서입니다. 루펑의 손가락이 강제로 펴지며 강관이 화면 왼쪽 위로 한 바퀴 반 회전하며 빛줄기 속으로 날아갑니다. 충돌점: 손바닥 뿌리와 팔꿈치 안쪽, 손목 관절. 충격파 형태: 팔꿈치 타격 부위 주변의 작은 기압 파동. 매질층: 두 팔이 휘저은 먼지 난류와 루펑 전완에서 튕겨 나가는 땀방울. 파괴층: 루펑의 오른팔이 들리며 어깨선이 비틀리고 중심이 반 걸음 앞으로 쏠립니다. 카메라 피드백: 팔꿈치 타격에 맞춰 카메라가 짧게 위로 들리고 렌즈 유리에 미세 먼지가 묻은 더티 렌즈가 형성되나 초점은 유지됩니다.
+배경음악: 북소리가 촘촘히 연타되고 콘트라베이스가 급상승.
+인물음/효과음: 손바닥 뿌리가 팔꿈치 안쪽을 치는 둔탁한 타격음(중앙), 손목 비틀리는 미세한 뚝 소리(좌근접), 날아가는 강관의 금속 바람 소리(중앙에서 좌상단).
+AI 프롬프트: 실사 영화, 클로즈업, 약한 로우 앵글, 아시아 여성이 손바닥 뿌리로 상대 팔꿈치를 올려 치고 손목을 비틀어 녹슨 강관을 빼앗아 공중으로 날림, 땀방울 비산, 더티 렌즈, 시네마틱 라이팅, 8K.
+카메라 지시: 고정 위치에서 타격에 맞춰 짧게 상향 이동, 더티 렌즈 유지, 끝 프레임에서 강관은 여전히 공중에 있음.
+샷 4
+길이: 1.8초
+샷 크기: 미디엄 샷
+카메라 앵글: 아이 레벨
+카메라 워크: 밀착 약 90도 선회 트래킹
+피사계 심도: 중간 심도
+조명: 측역광 빛줄기가 두 사람 사이를 가름
+화면 묘사: 반격할 틈을 주지 않고 선옌은 이미 비튼 루펑의 오른팔을 바깥쪽으로 계속 눌러 꺾는 동시에 왼발을 그의 오른발 바깥에 걸어 지지 다리를 후리고 오른무릎으로 그의 허벅지 바깥쪽을 밀어 올립니다. 아래에서 중심이 뽑히자 루펑의 상체가 앞아래로 고꾸라지며 한 손으로 바닥 물웅덩이를 짚습니다. 카메라는 두 사람 몸에 바짝 붙어 약 90도 선회하며 공간적 힘 관계를 명확히 보여 줍니다. 충돌점: 무릎과 허벅지 바깥, 발목 걸기. 충격파 형태: 폭발 없이 신체 압박으로 인한 의복 주름과 기류만 발생. 매질층: 빠른 회전이 일으킨 원형 먼지 고리가 빛줄기를 순간 끊으며 번쩍입니다. 파괴층: 구두 밑창이 물웅덩이를 밀어 호형 물자국을 남기고 유리 조각이 차여 스치며 루펑의 손바닥이 물에 손자국을 찍습니다. 카메라 피드백: 선회 중 안정적으로 유지되다 다리 걸기 타격 프레임에서만 아주 짧은 멈칫거림이 있습니다.
+배경음악: 현악이 계속 고조되고 타악기는 당김음 리듬으로 전환.
+인물음/효과음: 옷감 마찰과 당겨지는 소리(근접), 젖은 바닥에서 밑창이 미끄러지는 끽 소리(하단), 루펑의 분노에 찬 포효(중앙).
+AI 프롬프트: 실사 격투, 미디엄 샷, 선회 트래킹, 아시아 여성이 관절 압박과 다리 걸기로 상대 중심을 무너뜨려 거구 남성이 한 손으로 물웅덩이를 짚고 고꾸라짐, 호형 물자국, 부유 먼지, 시네마틱 라이팅, 8K.
+카메라 지시: 밀착 약 90도 선회, 다리 걸기 프레임에 짧은 타격감 멈칫거림 1회, 끝 프레임은 루펑이 한 손으로 바닥을 짚고 선옌이 옆 위쪽에 선 자세.
+샷 5
+길이: 1.9초
+샷 크기: 미디엄 클로즈업
+카메라 앵글: 아이 레벨에서 약간 높은 앵글로 전환
+카메라 워크: 핸드헬드 추적 + 격렬한 흔들림 + 짧은 후퇴
+피사계 심도: 얕은 심도
+조명: 측역광
+화면 묘사: 전세 역전. 루펑이 팔 통증을 무시하고 체중과 완력으로 억지로 몸을 일으켜 세운 뒤 반대 손으로 선옌의 왼전완을 움켜쥐고 옆 뒤쪽으로 거세게 내동댕이칩니다. 그녀의 두 발이 반 걸음쯤 바닥에서 끌리다 등이 중경의 녹슨 철기둥에 세게 부딪칩니다. 그녀는 기둥 반동을 이용해 두 발로 기둥을 차고 허리를 비틀어 잡힌 팔을 축으로 몸을 반 바퀴 회전합니다. 초능력적 점프가 아니라 잡힌 팔을 회전축으로 삼은 반동 이용입니다. 충돌점: 등과 기둥, 양 발바닥과 기둥 표면. 충격파 형태: 충돌 지점에서 위아래로 퍼지는 기둥 진동과 먼지 고리. 매질층: 기둥에 쌓였던 먼지가 막처럼 쏟아져 내리며 역광에 미세 가루가 반짝입니다. 파괴층: 철기둥이 뚜렷이 떨리며 녹가루가 후드득 떨어지고, 기둥 아래 고인 물에 파문이 일며 선옌의 등 옷에 잿빛 자국이 묻습니다. 카메라 피드백: 충돌 프레임에서 화면이 격렬히 두 번 떨리고 0.12초 아웃포커스된 뒤 회전 궤적을 담기 위해 짧게 뒤로 빠지며 더티 렌즈가 짙어집니다.
+배경음악: 0.2초간 갑자기 소리가 비며 금속 배음 하나만 남았다가 전 악기 강음으로 폭발.
+인물음/효과음: 등이 철기둥에 부딪히는 둔중한 굉음과 기둥 울림(중앙), 루펑의 힘주는 신음(우측), 선옌의 충격 신음(근접), 녹가루 떨어지는 사락거림(하단).
+AI 프롬프트: 실사 영화, 미디엄 클로즈업, 거구 남성이 여성의 팔뚝을 잡아 녹슨 철기둥에 내던지자 그녀가 두 발로 기둥을 차고 반동으로 팔을 축 삼아 반 바퀴 회전, 기둥에서 쏟아지는 녹가루와 역광 먼지막, 격렬한 카메라 진동과 아웃포커스, 더티 렌즈, 시네마틱 라이팅, 8K.
+카메라 지시: 거친 핸드헬드 추적, 충돌 프레임 2회 진동 및 아웃포커스 후 회전 추적용 짧은 풀백, 더티 렌즈 유지.
+샷 6
+길이: 2.1초
+샷 크기: 미디엄 샷
+카메라 앵글: 아이 레벨에서 서서히 낮은 앵글로 하강
+카메라 워크: 추락하는 신체에 맞춘 동반 하강 + 소폭 선회
+피사계 심도: 중간 심도
+조명: 측역광, 바닥 물웅덩이 반사광
+화면 묘사: 회전이 완료되는 순간 선옌의 오른팔이 이미 등 뒤에서 루펑의 목을 감아 잠그고 두 다리가 그의 허리 뒤로 교차 잠금되어 온 체중을 등 뒤에 매달아 뒤아래로 끌어내립니다. 정적인 초크가 아니라 자신의 체중으로 상대의 무게중심을 계속 뒤로 당겨 쓰러뜨리는 기술입니다. 루펑이 두 걸음 비틀거리며 허공을 허우적대다 결국 물웅덩이와 깨진 유리 위에 대자로 뒤로 넘어지며 물보라와 유리 파편이 동시에 사방으로 튀어 오릅니다. 카메라는 쓰러지는 몸과 함께 지면 가까이까지 하강합니다. 충돌점: 루펑의 등과 뒤통수가 물웅덩이 바닥에 충돌. 충격파 형태: 낙하지점을 중심으로 원형 물왕관 확산과 부채꼴 유리 파편 비산. 매질층: 역광 속 금빛 물방울 입자와 압축된 공기 파문. 파괴층: 지름 1.5m 물왕관이 터지고 유리 파편이 사방으로 튀며 물줄기를 그으며 바닥 먼지가 눌렸다가 말려 오릅니다. 카메라 피드백: 착지 프레임에서 격렬한 진동과 0.15초 아웃포커스가 걸리며 렌즈 유리에 물방울이 튀어 선명한 더티 렌즈가 됩니다.
+배경음악: 금관악기의 묵직한 장음이 내리누르고 팀파니가 두 번 연타.
+인물음/효과음: 몸이 바닥을 때리는 무거운 굉음(중앙), 물보라 터지는 쏴아 소리(전방위 서라운드), 깨진 유리 튕기는 맑은 소리(좌우), 목이 눌린 루펑의 거친 호흡(근접).
+AI 프롬프트: 실사 격투, 미디엄 샷, 여성이 등 뒤에서 상대 목을 감고 허리를 다리로 잠가 체중으로 뒤로 끌어 쓰러뜨리자 거구 남성이 물웅덩이 속으로 정면 누워 추락하며 금빛 물보라와 유리 파편이 방사형으로 폭발, 카메라 동반 하강, 물방울 더티 렌즈, 시네마틱 라이팅, 8K.
+카메라 지시: 추락에 맞춰 바닥 높이까지 하강하며 백초크 관계가 보이도록 소폭 선회, 착지 프레임 격렬 진동 및 아웃포커스 후 물방울 더티 렌즈 유지.
+샷 7
+길이: 2.3초
+샷 크기: 클로즈업 -> 미디엄 샷
+카메라 앵글: 지면 밀착 로우 앵글
+카메라 워크: 고정 저지대 위치 + 명중 후 급속 소폭 푸시인
+피사계 심도: 얕은 심도
+조명: 측역광, 바닥 물 반사광이 턱 밑을 비춤
+화면 묘사: 그라운드 난투. 루펑이 완력으로 목 조르기에서 팔을 억지로 빼내며 몸을 뒤집어 위로 올라타 체중으로 선옌을 누르고 오른주먹을 들어 올립니다. 주먹이 떨어지는 순간, 선옌의 왼손이 바닥 물웅덩이에서 유리 파편을 만지더니 찌르는 대신 창빛을 반사해 날카로운 흰 광점을 루펑의 눈에 직사합니다. 본능적으로 눈을 감고 고개를 돌리면서 주먹이 빗나가 그녀의 귀 옆 물웅덩이를 강타합니다. 그 0.5초 틈에 선옌이 두 다리를 들어 올려 그의 팔 하나와 목을 조이고 골반을 위로 밀어 올려 암바를 완성하자 루펑의 팔꿈치 관절이 한계까지 꺾이며 옆으로 쓰러집니다. 충돌점: 주먹과 바닥 물웅덩이, 다리와 팔꿈치 관절. 충격파 형태: 주먹이 물을 쳐 기둥 모양 물보라가 솟구침. 매질층: 물보라와 빛 반사가 겹쳐 산란광 무리를 만들고 먼지가 밝아집니다. 파괴층: 물웅덩이에 패인 자국과 방사형 물결이 생기고 주먹 바람에 유리가 밀려나며 루펑의 팔꿈치 피부가 팽팽하게 당겨집니다. 카메라 피드백: 빛줄기가 렌즈를 스칠 때 가로 렌즈 플레어와 약한 눈부심이 생기고, 주먹이 물을 치는 프레임에 1회 진동 및 0.1초 아웃포커스 후 잠긴 팔꿈치 디테일로 급속 소폭 푸시인합니다.
+배경음악: 모든 악기가 고음 현악의 팽팽한 지속음 하나로 수렴되고 주먹 낙하 시 북이 한 번 강타.
+인물음/효과음: 주먹이 물웅덩이를 내리치는 둔탁한 물소리(중앙), 유리 반사광 순간의 고주파 금속 배음(우측), 팔꿈치가 꺾이는 루펑의 억눌린 신음(근접), 선옌의 짧은 힘주기 호흡(근접).
+AI 프롬프트: 실사 영화, 바닥 로우 앵글, 그라운드 격투, 거구 남성이 위에서 내리치려는 순간 여성이 유리 파편 반사광으로 눈을 부시게 해 주먹이 귀 옆 물웅덩이로 빗나가고, 즉시 다리로 팔을 감아 암바로 팔꿈치를 꺾어 제압, 물기둥, 렌즈 플레어, 얕은 심도, 시네마틱 라이팅, 8K.
+카메라 지시: 지면 고정, 빛줄기 스칠 때 가로 플레어, 주먹 낙하 프레임 진동·아웃포커스 후 팔꿈치 관절 록 디테일로 급속 푸시인.
+샷 8
+길이: 2.2초
+샷 크기: 풀샷
+카메라 앵글: 로우 앵글 앙각 -> 아이 레벨
+카메라 워크: 급속 풀백 + 천천히 회전하며 원위치 복귀
+피사계 심도: 깊은 심도
+조명: 측역광, 바닥 물웅덩이 하이라이트 반사
+화면 묘사: 수습과 루프 닫기. 격통 속에서 루펑이 다른 손으로 바닥을 짚고 일어나며 선옌까지 함께 일으켜 세우자, 그녀는 그 상승력을 이용해 다리 잠금을 풀고 발을 디딘 뒤 동시에 오른발로 바닥의 강관 중앙을 정확히 옆차기로 찹니다. 바닥에서 고속 회전하며 튕겨 나간 강관이 정확히 그의 정강이뼈를 가로로 강타하자 중심을 잃은 그가 오른쪽 뒤 빈 유리병 더미로 옆으로 넘어져 병들이 산산조각 나며 파편이 부채꼴로 날리고, 그는 넘어진 채 1m 더 미끄러져 멈춥니다. 선옌은 저린 왼손을 털며 천천히 샷 1의 원래 자리로 걸어가 다시 중심을 낮추고 두 손을 얼굴 앞에 들어 올립니다. 끝 프레임의 자세, 위치, 중심 높이는 샷 1의 첫 프레임과 완벽히 일치하며 먼지와 마지막 유리 조각이 가라앉아 루프 준비를 마칩니다. 충돌점: 발바닥과 강관, 강관과 정강이, 몸과 유리병 더미. 충격파 형태: 강관 탄출 기류선과 병 더미의 부채꼴 폭발. 매질층: 기류가 깨진 유리 가루와 먼지를 퍼뜨려 역광 속에 반짝이는 입자 막을 만듭니다. 파괴층: 유리병이 모두 깨져 나무 상자에서 쏟아지고 몸이 미끄러진 젖은 자국이 남으며 강관이 두 번 튕기고 먼 쇠사슬이 기류에 살짝 흔들립니다. 카메라 피드백: 파쇄 프레임에서 화면이 격렬히 흔들리고 0.18초 아웃포커스된 뒤 급속 풀백 및 천천히 회전해 샷 1의 카메라 위치와 구도로 돌아가며, 마지막 숨과 함께 더티 렌즈가 서서히 사라집니다.
+배경음악: 전 오케스트라의 마침표 합주 강타 후 콘트라베이스 긴 여운으로 급감쇠하며 환경 암소음만 남음.
+인물음/효과음: 강관 튕겨 나가는 고주파 금속 윙 소리(중앙에서 우측), 유리병 와장창 깨지는 소리(전방위 서라운드), 쓰러지고 미끄러지는 둔탁한 마찰음(우측), 점차 고르게 진정되는 선옌의 거친 호흡(근접), 먼 물방울 소리 재등장(서라운드).
+AI 프롬프트: 실사 영화, 풀샷, 로우 앵글, 아시아 여성이 바닥의 강관을 옆차기로 튕겨 상대 정강이를 맞추고 거구 남성이 균형을 잃어 빈 유리병 더미를 부수며 넘어진 뒤, 여성이 원래 자리로 걸어가 다시 가드를 올려 끝 프레임이 첫 프레임과 완벽히 일치, 먼지와 유리 가라앉음, 시네마틱 라이팅, 8K.
+카메라 지시: 파쇄 프레임 격렬 진동·아웃포커스 후 급속 풀백 및 천천히 회전해 샷 1 구도로 복귀, 안정 마무리, 더티 렌즈 서서히 소멸.
+
+```
+
+<details>
+<summary>원문 프롬프트(중국어)</summary>
+
+```text
+主角 图1\n反派 图2\n场景 图3：废弃工厂内部，午后，高窗射入的侧逆光，空气中飘浮尘埃，地面有水渍和碎玻璃，中景有两根生锈铁柱，右后方堆放木箱与空玻璃瓶，左侧有横躺的锈蚀铁桶，房梁垂下几条铁链\n风格：写实格斗\n角色关系：主角为中国女性沈砚，二十八岁，精瘦有力，束低马尾，灰蓝速干长袖加深灰工装裤，双手缠白色拳绷带，擅长贴身缠斗、擒抱摔投与关节技，靠角度、杠杆与体重转移弥补力量劣势；反派为中国男性陆丰，四十岁，高大厚重，黑背心加沙褐工装裤加高帮皮靴，右手持一截六十厘米生锈钢管，力量与体重占绝对优势，靠钢管长兵与蛮力压制。全片体格差必须一眼可辨，主角绝不以硬碰硬取胜。\n动作设计总则：全片是一条不中断的连贯格斗链，每一镜的结束姿势就是下一镜的起始姿势，人物站位、重心朝向、受力方向必须延续，不得瞬移、不得凭空换位、不得出现违反重心与关节活动范围的动作。所有摔投与关节技必须符合真实柔术与摔跤的发力顺序：先破坏对手重心，再借其惯性方向施加杠杆，绝不出现单手把大体重对手凭空举起或抛飞的超能力表现。\n镜头 1\n时长：1.4秒\n景别：中近景\n摄像机角度：平视\n运镜方式：横向慢移 + 呼吸感微晃\n焦距与景深：中等景深\n光线：侧逆光，高对比，暖橙+冷青\n画面描述：双方相距两米，隔着一道斜射的光柱对峙。沈砚重心压低、左脚在前呈斜身格斗站架，双手护在面颊与下颌之间，指节绷带绷紧；陆丰双脚开立、右手垂握钢管使管身斜指地面，肩背随呼吸起伏。碰撞点：无；冲击波形态：无；介质层：光柱中尘埃缓慢翻滚，两人呼出的白气在逆光中可见；破坏层：地面水渍表面因脚掌轻微碾动泛起细纹；镜头反馈层：极缓横移带轻微呼吸浮动，全程实焦。\n背景音乐：低沉弦乐持续音，加一层缓慢的心跳低频\n人声/音效：两人交错的呼吸声（中心），远处滴水声（环绕），钢管管口摩擦地面的短促刮擦（右声道）\n中文AI提示词：写实电影，中近景，废弃工厂内一名亚洲女性格斗者与一名高大亚洲男性持钢管对峙，隔着侧逆光光柱，尘埃浮动，高对比暖橙冷青，高清写实摄影，8K，电影级光影\n镜头运动指令：由左向右极缓横移，伴随呼吸轻微上下浮动，尾帧停在两人正对的构图\n镜头 2\n时长：1.6秒\n景别：中景\n摄像机角度：平视偏右，略带荷兰角\n运镜方式：急速推近 + 随攻击弧线小幅甩摇\n焦距与景深：浅景深\n光线：侧逆光，硬光\n画面描述：陆丰迈步压上，钢管由右上向左下猛劈。沈砚不作硬挡——她向左前方斜步切入，头部随之侧偏，钢管沿着她右耳侧擦过并砸在身侧的锈蚀铁桶上；同一瞬间她右手已经反手扣住陆丰持管的右手腕。碰撞点：钢管与铁桶桶壁；冲击波形态：桶壁受击处向内凹陷并向外扩散一圈可见的空气涟漪；介质层：空气波纹扭曲，桶内积存的灰尘从桶口喷出成一柱；破坏层：铁桶被震得横向弹跳半米，桶身留下新的凹坑，地面碎玻璃被震得跳起；镜头反馈层：撞击帧画面剧烈横向抖动一次，失焦0.08秒，画面边缘出现轻微紫边色散。\n背景音乐：打击乐重音突入，弦乐由持续音转为急促断奏\n人声/音效：钢管砸中铁桶的金属巨响与嗡鸣余振（中心），灰尘喷出的闷噗声（左声道），沈砚短促的吸气（近场）\n写实格斗，中景，高大男子挥生锈钢管由上向下劈砍，亚洲女性侧步闪避同时反手扣住其手腕，钢管砸中锈铁桶迸发灰尘与凹坑，镜头抖动失焦，电影级光影，8K\n镜头运动指令：急速推近，随钢管下劈弧线小幅甩摇，撞击瞬间剧烈横抖后迅速稳定\n镜头 3\n时长：1.7秒\n景别：近景\n摄像机角度：略低角度仰拍\n运镜方式：固定机位 + 顺势短促上抬\n焦距与景深：浅景深\n光线：侧逆光，脏镜微尘\n画面描述：承接扣腕，沈砚左手掌根由下往上猛挫陆丰持管手的肘关节内侧，同时右手向外拧转他的手腕——这是一个标准的破械发力顺序：先撬肘让手臂失去支撑，再拧腕让虎口打开。陆丰手指被迫松开，钢管脱手向画面左上方翻转飞出，管身在光柱中翻滚了一圈半。碰撞点：掌根与肘窝、手腕关节；冲击波形态：肘部受挫处一圈小幅气浪；介质层：空气中的尘埃被两人手臂搅出乱流，陆丰前臂汗珠被震出成点状；破坏层：陆丰整条右臂被顶得抬起，肩线歪斜，重心被迫前倾半步；镜头反馈层：随挫肘动作短促上抬一次，镜头玻璃沾上细尘形成脏镜，无失焦。\n背景音乐：鼓点密集连击，加入低音提琴急速上行\n人声/音效：掌根击中肘窝的沉闷肉响（中心），手腕关节被拧的细微咯声（近场左），钢管脱手翻滚的金属呼啸（由中心甩向左上）\n写实电影，近景，略低角度，亚洲女性以掌根上挫对手肘窝并拧腕夺械，生锈钢管脱手翻飞，汗珠飞散，脏镜效果，电影级光影，8K\n固定机位，随挫肘发力短促上抬，保持脏镜，尾帧钢管仍在半空\n镜头 4\n时长：1.8秒\n景别：中景\n摄像机角度：平视\n运镜方式：贴身环绕跟拍（约九十度）\n焦距与景深：中等景深\n光线：侧逆光，光柱穿过两人之间\n画面描述：不给对手回手时间。沈砚顺着已经拧转的方向把陆丰的右臂向他身体外侧继续压转，同时左脚插到他右脚外侧绊住其支撑腿，右膝顶在他大腿外侧发力——重心被从下方抽走，陆丰上身被迫向前下方倾倒，一只手撑向地面的水渍。镜头贴着两人身体绕行近九十度，把动作的空间关系交代清楚。碰撞点：膝盖与大腿外侧、脚踝与脚踝；冲击波形态：无爆点，只有身体挤压产生的衣物褶皱与气流；介质层：两人快速转身带起地面浮尘成环形，光柱被身体切断闪动一次；破坏层：地面水渍被鞋底碾开成弧形水痕，碎玻璃被踢开划出细响，陆丰撑地手掌压出一个掌印；镜头反馈层：环绕过程中画面保持稳定，仅在绊腿受力帧有一次极短的顿感。\n背景音乐：弦乐持续拉升，打击乐改为切分节奏\n人声/音效：两人衣物摩擦与布料被扯紧的声音（近场），鞋底在湿地上急促打滑的吱声（下方），陆丰的怒吼（中心）\n：写实格斗，中景，环绕跟拍，亚洲女性反关节压住对手手臂并以插腿绊腿破坏其重心，高大男子上身前倾单手撑地，地面水渍被碾出弧形水痕，浮尘环绕，电影级光影，8K\n贴身环绕跟拍约九十度，绊腿受力帧一次极短顿感，尾帧停在陆丰撑地、沈砚在其身侧上方的姿势\n镜头 5\n时长：1.9秒\n景别：中近景\n摄像机角度：平视转略高\n运镜方式：手持跟拍 + 剧烈晃动 + 短促后拉\n焦距与景深：浅景深\n光线：侧逆光\n画面描述：形势反转。陆丰不再顾及手臂，靠体重与蛮力硬生生撑起身体，反手抓住沈砚的左前臂，把她整个人向侧后方猛甩，她的双脚被拖离地面半步，后背重重撞上中景那根生锈铁柱。她借着撞击的反弹力，双腿顺势蹬柱、腰腹发力，整个人绕着仍被抓着的那条手臂旋转半圈——这是借力而非跳跃，用被抓的手臂作轴。碰撞点：背部与铁柱、双脚脚掌与柱面；冲击波形态：撞柱处向上下扩散的柱身震颤与灰尘环；介质层：柱身积灰被震落成一片下落的尘幕，空气中细屑被逆光照亮；破坏层：铁柱明显震颤并簌簌落锈屑，柱脚积水被震出涟漪，沈砚背部衣物被磨出灰痕；镜头反馈层：撞击帧画面剧烈震颤两次，失焦0.12秒，随即短促后拉以容纳她的旋转轨迹，脏镜加重。\n背景音乐：音乐骤然抽空0.2秒，只留一记金属泛音，随后重音全乐器爆入\n人声/音效：背部撞击铁柱的沉重闷响与柱身嗡鸣（中心），陆丰发力的低吼（右），沈砚被撞出的一声闷哼（近场），锈屑落地的细密沙沙（下方）\n写实电影，中近景，高大男子抓住亚洲女性前臂将其甩撞到生锈铁柱上，她双脚蹬柱借反弹力绕手臂旋转半圈，柱身震落大量锈屑与灰尘，逆光尘幕，镜头剧烈震颤失焦，脏镜，电影级光影，8K\n手持跟拍剧烈晃动，撞柱帧震颤两次并失焦，随后短促后拉跟住旋转，脏镜保持\n镜头 6\n时长：2.1秒\n景别：中景\n摄像机角度：由平视缓降至略低角度\n运镜方式：随人体下坠同步下沉 + 小幅环绕\n焦距与景深：中等景深\n光线：侧逆光，地面水渍反光\n画面描述：旋转到位的瞬间，沈砚的右臂已经从背后绕过陆丰的颈侧扣住，双腿从他腰后交叠锁紧，全身重量挂在他背上向后下方坠——不是勒喉的静态定格，而是用自身体重把对手的重心持续向后拽。陆丰踉跄两步、双手向后抓挠，最终仰面倒地，重重砸在积水与碎玻璃的地面上，水花与玻璃碴同时向外炸开。镜头随人体下坠一起下沉，机位落到接近地面的高度。碰撞点：陆丰背部与地面、后脑与积水；冲击波形态：以落点为中心的圆形水花冠状扩散，外加一圈扇形碎玻璃弹射；介质层：水花在逆光中呈金色颗粒，空气被压出一圈可见涟漪；破坏层：积水被砸开一个直径一米五的水冠，碎玻璃向外弹射并划出细小水线，地面浮尘被压平后再向外翻卷；镜头反馈层：落地帧剧烈震动，失焦0.15秒，镜头玻璃溅上水滴形成明显脏镜。\n背景音乐：铜管一记压顶长音落下，定音鼓连续两击\n人声/音效：身体砸地的沉重闷响（中心），水花炸开的哗然（全环绕），碎玻璃被弹开的清脆细响（左右），陆丰被压住气道的粗重挣扎喘息（近场）\n写实格斗，中景，亚洲女性从背后以手臂锁住高大男子颈侧并双腿夹腰，用自身体重把对手向后拽倒，男子仰面砸进积水，水花与碎玻璃呈放射状炸开，逆光金色水珠，机位随之下沉，镜头溅水脏镜，电影级光影，8K\n随人体下坠同步下沉至近地机位，小幅环绕保持锁颈关系可读，落地帧剧烈震动并失焦，之后带水滴脏镜\n镜头 7\n时长：2.3秒\n景别：近景 → 中景\n摄像机角度：近地低角度\n运镜方式：固定近地机位 + 击中后急速小幅推近\n焦距与景深：浅景深\n光线：侧逆光，地面反光打亮下颌\n画面描述：地面缠斗。陆丰用蛮力把手臂从颈侧的锁扣里硬拽出来，翻身反压，用体重压在沈砚身上并抬起右拳；就在拳头下落的瞬间，沈砚的左手在地面水渍里摸到一块碎玻璃，她并不刺出——而是用玻璃反射窗光，一道锐利的白色光斑直射陆丰眼睛。他本能闭眼偏头、这一拳砸偏，砸进她耳侧的积水里。趁着这半秒，沈砚双腿上抬夹住他的一条手臂与颈部，胯部向上一顶完成十字固的收紧动作，陆丰的肘关节被拉直到极限，整个人被迫翻侧。碰撞点：拳头与地面积水、腿部与肘关节；冲击波形态：拳头砸水的柱状水花向上迸起；介质层：水花与光斑同时在空气中形成散射光晕，尘埃被光斑照亮；破坏层：地面积水被砸出凹坑与放射水纹，碎玻璃被拳风推开，陆丰肘部皮肤被拉出紧绷褶皱；镜头反馈层：光斑扫过镜头时出现一道横向镜头光晕与轻微炫光，拳头砸水帧画面震动一次并失焦0.1秒，随后急速小幅推近到肘关节被锁的细节。\n背景音乐：全部乐器收束为一支持续的高频弦乐紧绷音，鼓点在拳落时一记重击\n人声/音效：拳头砸进积水的钝重水响（中心），玻璃反光时的一记高频金属泛音（象声化处理，右），陆丰肘关节被拉紧的沉重咽气与闷吼（近场），沈砚绷紧发力的短促呼气（近场）\n写实电影，近地低角度，地面缠斗，高大男子反压并挥拳，亚洲女性用碎玻璃反射窗光晃他眼睛使其挥空砸入积水，随即双腿夹臂完成十字固锁死其肘关节，水花迸起，镜头光晕，浅景深，电影级光影，8K\n固定近地机位，光斑扫过时带横向镜头光晕，拳落帧震动失焦，随后急速小幅推近到锁肘细节\n镜头 8\n时长：2.2秒\n景别：全景\n摄像机角度：低角度仰拍 → 平视\n运镜方式：急速后拉 + 缓慢旋转回位\n焦距与景深：深景深\n光线：侧逆光，地面水渍反射高光\n画面描述：收束与闭环。陆丰在剧痛中用另一只手把身体撑起、把沈砚整个人带起，两人一同起身；她借这股向上的力松开腿锁、双脚踩回地面，同时右脚精准侧踹在地上那截钢管的中段——钢管被踹得在地面高速旋转弹出，正好横撞进他的小腿胫骨，他重心一失、侧向撞进右后方那堆空玻璃瓶，玻璃瓶成片碎裂，碎片呈扇形高速飞溅，他倒地后又滑行了一米才停住。沈砚甩了甩发麻的左手，缓缓走回镜头1的原始站位，重新压低重心、双手抬起护在面前；尾帧她的姿势、站位、重心高度与镜头1的首帧完全一致，尘土与最后几片玻璃随之沉降，完成循环预备。碰撞点：脚掌与钢管、钢管与胫骨、身体与玻璃瓶堆；冲击波形态：钢管弹射带出一道低位气流线，瓶堆碎裂呈扇形炸开；介质层：空气带动碎玻璃与尘埃向外扩散，逆光中形成一整片闪光的颗粒幕；破坏层：玻璃瓶全部碎裂并从木箱上倾泻，地面被身体滑行划出一道湿痕，钢管弹开后在地面又弹跳两下，远处垂落的铁链被气流带得轻轻摇晃；镜头反馈层：碎裂帧画面剧烈震动，失焦0.18秒，随后急速后拉并缓慢旋转回到镜头1的机位与构图，脏镜随最后一次呼吸淡出消失。\n背景音乐：全乐队一记齐奏落幕重音，随后迅速衰减为低音提琴的长尾余响，最后只剩下环境底噪\n人声/音效：钢管弹射的高频金属嗡鸣（由中心甩向右），玻璃瓶成片碎裂（全环绕），身体倒地与滑行的闷响与摩擦（右），沈砚沉重而逐渐平稳的呼吸（近场），远处滴水声重新浮现（环绕）\n写实电影，全景，低角度仰拍，亚洲女性侧踹地面钢管使其弹射横撞对手小腿，高大男子失衡撞碎成堆空玻璃瓶，碎片扇形飞溅，随后女子走回原始站位重新架起双手，尾帧与首帧构图重合，尘埃与玻璃沉降，电影级光影，8K\n镜头运动指令：碎裂帧剧烈震动并失焦，随后急速后拉并缓慢旋转回到镜头1的机位与构图，稳定收尾，脏镜淡出消失\n
+```
+
+</details>
+
+<a id="image-reference-23"></a>
+### 42. 선협 동굴 거처 전갈 대화
+
+`wan3.0-reference-video` · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-23#image-reference-23)** · [공식 출처](https://help.aliyun.com/zh/model-studio/wan3-video-generation-prompt-guide)
+
+15초 CG 선협 숏폼 드라마: 예싱천이 축기 기운을 숨기고 석문을 열어 만보 교역회 소식을 전해 듣습니다.
+
+<table>
+<tr><th>이미지1</th><th>이미지2</th><th>이미지3</th><th>이미지4</th><th>결과</th></tr>
+<tr><td align="center"><img src="https://media.apiko.app/prompts/wan-3-0/image-reference-23-in-img1.webp" width="150" alt="이미지1"></td><td align="center"><img src="https://media.apiko.app/prompts/wan-3-0/image-reference-23-in-img2.webp" width="150" alt="이미지2"></td><td align="center"><img src="https://media.apiko.app/prompts/wan-3-0/image-reference-23-in-img3.webp" width="150" alt="이미지3"></td><td align="center"><img src="https://media.apiko.app/prompts/wan-3-0/image-reference-23-in-img4.webp" width="150" alt="이미지4"></td><td align="center"><a href="https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-23#image-reference-23"><img src="https://media.apiko.app/prompts/wan-3-0/image-reference-23-out.webp" width="360" alt="선협 동굴 거처 전갈 대화"></a></td></tr>
+</table>
+
+**프롬프트:**
+
+```text
+총 영상 길이: 15초
+화면 비율: 16:9
+화풍: CG 시네마 스타일
+핵심 줄거리:
+이전 클립의 마지막 프레임을 이어받아 예싱천이 자신의 동굴 거처로 돌아와 눈을 감고 호흡을 고르며 하룻밤이 지납니다. 다음 날 새벽, 종문 종소리가 아득히 울리고 산안개는 아직 걷히지 않았습니다. 동굴 안에서 눈을 뜬 예싱천은 축기 경지의 기운을 몸 안으로 눌러 감춰 겉보기에는 여전히 연기 후기 제자처럼 보입니다. 동굴 밖에서 노크 소리가 나고, 내문 여제자가 찾아와 소 사저가 내일 진시에 산문 앞에 모이라고 전했다며 성지 중심에서 3년마다 열리는 만보 교역회가 곧 열린다고 알립니다. 예싱천은 겉으로는 평온하나 마음속이 미세하게 움직입니다.
+대사:
+내문 여제자: "예 사제, 소 사저께서 내일 진시에 산문 앞에 모이라고 하셨어요."
+예싱천: "무슨 일이지?"
+내문 여제자: "성지 중심에서 3년마다 열리는 만보 교역회가 곧 열립니다."
+내문 여제자: "이번에 종문에서 제자 몇 명을 데리고 나가 견문을 넓히기로 했는데, 소 사저께서 사제 이름을 부르셨어요."
+이미지 참조:
+이미지1은 예싱천입니다.
+이미지2는 내문 여제자입니다.
+이미지3은 동굴 외부 배경입니다.
+이미지4는 동굴 내부 배경입니다.
+고정 공간 관계:
+시작은 동굴 내부 이미지4에서 예싱천이 석실 중앙이나 돌침대 앞에 가부좌를 틀고 앉아 있습니다. 중반부는 동굴 문앞으로 넘어가 예싱천은 문 안쪽 왼쪽에, 내문 여제자는 문 바깥 오른쪽 또는 계단 아래에 서 있으며 문 밖은 동굴 외부 이미지3입니다. 두 사람이 마주 보고 대화하며 예싱천은 왼쪽, 여제자는 오른쪽에 위치하고 복장, 헤어스타일, 얼굴형, 분위기가 뚜렷하게 달라야 합니다. 마지막 프레임은 예싱천이 동굴 문앞에 서서 소식을 들은 뒤 눈빛이 미세하게 흔들리는 모습에서 멈춥니다.
+0-2초:
+이전 클립 마지막 프레임을 이어갑니다. 예싱천이 동굴 내부에 가부좌를 틀고 앉아 있고, 돌침대·돌탁자·맑은 물웅덩이 등 소박한 수련 공간이 고요히 보입니다. 새벽 햇살이 문틈과 돌창으로 스며들어 그의 소매와 옆얼굴에 내려앉습니다. 멀리 종문 종소리가 은은히 울리고 산안개가 감돕니다.
+2-4초:
+예싱천이 천천히 눈을 뜹니다. 얼굴 클로즈업으로 실제 피부 결, 속눈썹, 눈동자 반사가 선명히 보입니다. 호흡이 고르고 어깨와 목이 편안하며 축기 이후의 영력 파동을 완전히 거둬들여 겉보기엔 여전히 연기 후기 제자 같습니다.
+4-6초:
+동굴 밖에서 조심스레 노크 소리가 들립니다. 예싱천이 고개를 들어 돌문을 바라본 뒤 일어나 소매와 옷깃을 정돈합니다. 손, 소맷부리, 허리의 저물주머니 클로즈업으로 비범한 기운을 차분히 감추는 절제된 동작을 보여 줍니다.
+6-8초:
+동굴 문앞으로 컷. 예싱천이 돌문을 열자 바깥의 새벽 산안개가 천천히 흘러듭니다. 내문 여제자가 문 밖 오른쪽에 공손한 자세로 서서 두 손을 모아 말합니다: "예 사제, 소 사저께서 내일 진시에 산문 앞에 모이라고 하셨어요." 그녀의 부드럽고 단아한 얼굴형은 예싱천의 차갑고 마른 인상과 완전히 다릅니다.
+8-10초:
+예싱천 상반신 클로즈업으로 컷. 문 안쪽 왼쪽에 서서 감정을 드러내지 않은 평온한 얼굴로 짧게 묻습니다: "무슨 일이지?" 새벽바람이 소매를 살랑이고 배경의 돌문과 산안개가 선명히 유지됩니다.
+10-12초:
+내문 여제자 상반신으로 복귀. 고개를 살짝 끄덕이며 이어 말합니다: "성지 중심에서 3년마다 열리는 만보 교역회가 곧 열립니다." 말할 때 입 모양이 자연스럽고 말투가 차분하며 허리의 작은 천 주머니가 흔들리고 옷자락과 머리카락이 아침 바람에 살짝 날립니다.
+12-14초:
+여전히 여제자 상반신과 동굴 문앞 배경에 머뭅니다. 문 밖 오른쪽에서 아침 바람을 맞으며 덧붙입니다: "이번에 종문에서 제자 몇 명을 데리고 나가 견문을 넓히기로 했는데, 소 사저께서 사제 이름을 부르셨어요." 배경은 동굴 문앞과 산안개를 유지하며 종문 산문·성지 중심·교역회 장면으로 넘어가지 않습니다.
+14-15초:
+동굴 문앞으로 복귀. 예싱천이 말을 듣고 가볍게 고개를 끄덕이며 얼굴은 평온하지만 눈빛 깊은 곳에 순간적인 변화가 스칩니다. 마지막 프레임은 예싱천이 문 안쪽 왼쪽, 여제자가 문 밖 오른쪽에 서 있고 새벽 안개가 흐르며 예싱천의 시선이 미세하게 움직이는 장면으로 고정됩니다.
+중요 요건:
+예싱천과 내문 여제자는 반드시 서로 다른 두 인물이어야 합니다. 예싱천은 이미지1, 여제자는 이미지2를 사용하며 같은 얼굴을 쓰거나 쌍둥이처럼 닮아서는 안 됩니다. 종문 산문, 성지 중심, 교역회 장면 노출 금지. 자막, 화면 문자, 배경음악 금지.
+
+```
+
+<details>
+<summary>원문 프롬프트(중국어)</summary>
+
+```text
+视频总时长：15秒\n画幅比例：16:9\n画风：CG电影风格\n核心剧情：\n承接上一段最后一帧，叶星辰回到自己的洞府后闭目调息，一夜过去。第二日清晨，宗门钟声悠远，山间雾气未散。叶星辰在洞府内睁开双眼，筑基气息已经被压回体内，外表仍像炼气后期弟子。洞府外传来敲门声，一名女内门弟子前来传话，说苏师姐让他明日辰时去山门前集合，圣地中心三年一度的万宝交易会要开了。叶星辰表面平静，心中微微一动。\n对白：\n女内门弟子：\"叶师弟，苏师姐让你明日辰时去山门前集合。\"\n叶星辰：\"何事？\"\n女内门弟子：\"圣地中心三年一度的万宝交易会要开了。\"\n女内门弟子：\"宗门这次带几名弟子过去见见世面，苏师姐点了你的名。\"\n图片引用：\n图1是叶星辰。\n图2是女内门弟子。\n图3是洞府外场景。\n图4是洞府内场景。\n固定空间关系：\n开头在洞府内景图4，叶星辰盘膝坐在石室中央或石床前。中段转到洞府门口，叶星辰站在门内偏左，女内门弟子站在门外偏右或台阶下，门外为洞府外场景图3。两人面对面说话，叶星辰在左侧，女内门弟子在右侧，服装、发型、脸型和气质必须明显不同。最后一帧停在叶星辰站在洞府门口，听完消息后眼神微动。\n0-2秒：\n承接上一段最后一帧。叶星辰盘膝坐在洞府内景中，洞府陈设简单，石床、石桌、清水池或修炼区域安静可见。清晨微光从门缝或石窗透入，落在他的衣袖和侧脸上。远处宗门钟声悠远响起，山间雾气未散。\n2-4秒：\n叶星辰缓缓睁开双眼。镜头给脸部近景，真实皮肤纹理、睫毛、眼神反光清晰。他呼吸平稳，肩颈放松，筑基后的灵力波动已经完全收敛，外表仍像炼气后期弟子。\n4-6秒：\n洞府外传来轻轻敲门声。叶星辰抬眼看向石门，起身整理衣袖和衣领。镜头给手部、袖口、腰间储物袋特写，表现他把异常气息都藏好，动作克制安静。\n6-8秒：\n镜头切到洞府门口。叶星辰打开石门，清晨山雾从门外缓缓流过。女内门弟子站在门外偏右，姿态恭敬。她拱手说道：\"叶师弟，苏师姐让你明日辰时去山门前集合。\"她的脸型柔和清秀，与叶星辰冷峻清瘦的脸完全不同。\n8-10秒：\n镜头切到叶星辰半身近景。他站在门内偏左，神色平静，没有露出太多情绪，只问：\"何事？\"晨风轻轻带动他的衣袖，洞府石门和山间薄雾在背景中保持清晰。\n10-12秒：\n镜头回到女内门弟子半身。她微微点头，继续说道：\"圣地中心三年一度的万宝交易会要开了。\"说话时嘴型自然，语速平稳，腰间小布袋轻轻晃动，衣袍和发丝被晨风微微吹动。\n12-14秒：\n镜头仍停留在女内门弟子半身和洞府门口环境。她站在门外偏右，晨风吹动衣服，继续补充：\"宗门这次带几名弟子过去见见世面，苏师姐点了你的名。\"背景保持洞府门口和山间薄雾，不要切到宗门山门，不要出现圣地中心画面，不要出现交易会场景。\n14-15秒：\n镜头回到洞府门口。叶星辰听完后微微点头，脸上仍平静，眼神深处有一瞬间变化。最后一帧固定为：叶星辰站在洞府门内偏左，女内门弟子站在门外偏右，清晨山雾流动，叶星辰神色平静但眼神微动。\n重要要求：\n叶星辰和女内门弟子必须是两个不同人物。叶星辰用图1；女内门弟子用图2。两人不能共用同一张脸，不能长得像双胞胎。不要出现宗门山门、圣地中心、交易会场景。不要字幕、屏幕文字、背景音乐。\n
+```
+
+</details>
+
+<a id="image-reference-24"></a>
+### 43. 주체 캐릭터와 콘텐츠 결합 영상
+
+`wan3.0-reference-video` · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-24#image-reference-24)** · [공식 출처](https://help.aliyun.com/zh/model-studio/wan3-video-generation-prompt-guide)
+
+이미지1을 주체 캐릭터로 삼아 이미지2의 콘텐츠에 맞춰 커머스 광고 영상을 생성합니다.
+
+<table>
+<tr><th>이미지1</th><th>이미지2</th><th>결과</th></tr>
+<tr><td align="center"><img src="https://media.apiko.app/prompts/wan-3-0/image-reference-24-in-img1.webp" width="220" alt="이미지1"></td><td align="center"><img src="https://media.apiko.app/prompts/wan-3-0/image-reference-24-in-img2.webp" width="220" alt="이미지2"></td><td align="center"><a href="https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-24#image-reference-24"><img src="https://media.apiko.app/prompts/wan-3-0/image-reference-24-out.webp" width="360" alt="주체 캐릭터와 콘텐츠 결합 영상"></a></td></tr>
+</table>
+
+**프롬프트:**
+
+```text
+이미지1을 주체 캐릭터로 삼아 이미지2의 내용에 따라 영상을 생성합니다.
+```
+
+<details>
+<summary>원문 프롬프트(중국어)</summary>
+
+```text
+图1为主体角色，根据图2内容生成视频
+```
+
+</details>
+
+<a id="image-reference-25"></a>
+### 44. 정글 트리하우스 4단 업그레이드 원테이크
+
+`wan3.0-reference-video` · 30초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-25#image-reference-25)** · [공식 출처](https://help.aliyun.com/zh/model-studio/wan3-video-generation-prompt-guide)
+
+30초 세로 9:16 픽사풍 상승 원테이크와 1인칭 내레이션으로 비행기 잔해가 거대 에너지 트리하우스로 진화합니다.
+
+<table>
+<tr><th>이미지1</th><th>결과</th></tr>
+<tr><td align="center"><img src="https://media.apiko.app/prompts/wan-3-0/image-reference-25-in-img1.webp" width="220" alt="이미지1"></td><td align="center"><a href="https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-25#image-reference-25"><img src="https://media.apiko.app/prompts/wan-3-0/image-reference-25-out.webp" width="360" alt="정글 트리하우스 4단 업그레이드 원테이크"></a></td></tr>
+</table>
+
+**프롬프트:**
+
+```text
+밝고 상쾌한 픽사 스타일 3D 애니메이션 영화 질감, 매끈하고 둥근 조형, 채도 높고 투명한 색감, 하이키 조명, 파란 하늘과 흰 구름, 정글 수관을 뚫고 떨어지는 햇살 반점, 무성한 초록 잎사귀, 따뜻한 노란 창문 불빛, 동화 그림책처럼 유쾌하고 밝은 분위기. 어둡거나 칙칙하거나 지저분하거나 공포스럽거나 실사 느낌을 금지합니다. 세로 9:16 화면.
+주인공은 생기 발랄한 카툰 소녀입니다: 짙은 갈색 하이 포니테일, 이마에 묶은 빨간 체크 무늬 두건, 크고 초롱초롱한 눈, 흰 반팔 티셔츠 위에 걸친 슬레이트 블루 멀티포켓 워크 베스트, 카키색 롤업 카고 반바지, 무릎 보호대, 반장갑, 허리에 두른 공구 벨트. 독안개는 부드럽게 빛나는 민트 그린 색상의 무거운 기체로 숲 바닥에 깔려 천천히 피어오르며 흐르고, 좀비는 둥근 얼굴에 통통하고 민트 그린 피부, 뻐드렁니에 짧은 팔을 뻗은 엉뚱하고 귀여운 카툰 캐릭터로 전혀 무섭지 않습니다.
+처음부터 끝까지 하나의 연속 샷으로 찍은 30초 롱테이크로, 하드 컷·점프 컷·편집·장면 전환·전환 효과를 절대 금지합니다. 카메라는 전 구간 오직 한 가지 움직임만 수행합니다: 바닥에서 하늘 400m 상공까지 멈추지 않고 카메라 위치 전환 없이 매끄럽게 상승하며 동시에 뒤로 풀백합니다. 모든 건설과 변형은 화면 위에서 구조물이 하나씩 물리적으로 자라나고, 끌어 올려지고, 깔리고, 미끄러져 나오고, 펼쳐지고, 조립되는 애니메이션 과정이 실제로 보여야 하며 완성된 모습으로 바로 점프해서는 안 됩니다.
+[사운드 총괄 요건] 전 편에 걸쳐 밝고 깨끗하며 약간의 허스키한 결단력이 느껴지는 젊은 여성 목소리의 중국어 1인칭 내레이션을 넣어 실제 경험담을 들려주듯 진행합니다. 앞 두 문장은 숨이 차고 긴박하게 빠른 속도로, 중간 문장은 따뜻하고 든든하게, 마지막 두 문장은 자신감 있게 고조됩니다. 내레이션 음량은 항상 환경음보다 큽니다. 동시에 트리하우스가 업그레이드될 때마다 강세가 떨어지는 점진적 어드벤처 관악+드럼 음악이 흐르고 마지막 4초에 정점까지 치솟은 채 유지됩니다. 화면에는 문자·자막·숫자·UI·워터마크를 일절 넣지 않습니다.
+0-3초: 울창한 숲 나뭇잎 사이로 파란 하늘을 올려다보자 손상된 흰 여객기가 짙은 흰 연기를 끌며 살짝 구르듯 화면을 비스듬히 가로지르고 파편이 수관을 뚫고 떨어지며 전경 나뭇잎이 떨립니다. 효과음은 날카로운 엔진 비명, 금속 찢어지는 소리, 나뭇잎 바스락거림. 0.3초부터 내레이션: "비행기 추락 사고로 나는 이 독안개 숲에 떨어졌다."
+3-6초: 카메라가 내려오며 소녀가 햇살 얼룩진 숲길을 전력 질주하며 놀라 뒤돌아보고 포니테일과 두건 끝이 휘날립니다. 뒤에서는 엉뚱한 민트 그린 좀비들이 짧은 팔을 뻗고 뒤뚱거리며 쫓아오다 한 마리가 걸려 넘어지고, 멀리 연기 나는 비행기 잔해가 보입니다. 효과음은 다급한 발소리, 거친 숨소리, 좀비 신음, 나뭇가지 부러지는 소리. 3.2초부터 내레이션: "독안개를 한 모금만 마셔도 좀비가 돼, 위로 도망칠 수밖에 없어."
+6-8.5초: 소녀가 늘어진 덩굴을 잡고 나무껍질 돌기를 밟아 이끼와 덩굴로 덮인 거대한 나무를 기어오릅니다. 덩굴이 당겨져 흔들리고 이끼 가루가 떨어지며 발아래 좀비 무리가 민트 그린 안개 속에서 허공을 향해 헛되이 손을 뻗다가 카메라 상승·후퇴와 함께 작아지며 안개 속으로 잠깁니다. 효과음은 등반 마찰음, 힘겹게 삐걱대는 덩굴 소리, 멀어지는 좀비 쉭 소리. 6.2초부터 내레이션: "이 큰 나무가 내 유일한 집이 되었다."
+8.5-13초, 1차 건설: 그녀가 빈 나뭇가지 틈에 앉아 숨을 고르자 흰 비행기 동체 잔해가 삐걱거리는 밧줄 도르래에 매달려 아래에서 끌어 올려져 흔들리다 나뭇가지 사이에 묵직하게 끼워지며 나뭇잎을 떨어뜨립니다. 나무판자가 하나씩 올라와 동체 앞 중앙에서 양옆으로 저절로 깔리며 데크를 이루고, 두 가지 사이에 해먹이 펼쳐지며 철제 화로에 모닥불이 탁 타오르고 첫 번째 랜턴이 데크 끝에 걸려 따뜻한 노란빛을 밝히며 나무 사다리가 줄기를 타고 아래로 펼쳐집니다. 복슬복슬한 강아지가 동체 구멍에서 머리를 내밀고 데크로 뛰어 나와 꼬리를 흔듭니다. 효과음은 윈치 삐걱임, 나무판 착지 쿵쿵 소리, 망치질, 모닥불 점화, 강아지 짖는 소리. 8.8초부터 내레이션: "비행기 동체 하나를 주워 만든, 내 첫 번째 집."
+13-17.5초, 1차 업그레이드 — 감싸기 성장: 그녀가 윈치를 당겨 통나무 묶음을 끌어올리자 통나무들이 가로로 스스로 쌓여 나무줄기와 옛 데크를 둘러싼 튼튼한 통나무 벽을 만들고 놓일 때마다 톱밥이 흩날립니다. 비행기 동체는 사라지지 않고 새 벽 안에 감싸여 오두막의 왼쪽 한 면 벽이 되며 둥근 객실 창이 그대로 보입니다. 지붕 나무 기와가 용마루에서 양쪽으로 한 장씩 펼쳐지고 돌 굴뚝이 지붕에서 솟아나 곧바로 흰 연기를 내뿜으며, 창틀이 끼워지고 실내에 따뜻한 노란 불빛이 켜지며 발코니 난간이 둘러지고 화분이 하나씩 놓이고 빨랫줄에 알록달록한 옷이 걸리며 나무 계단이 줄기를 감싸고 나선형으로 아래로 뻗습니다. 공기 중에 톱밥과 역광 먼지가 가득 흩날립니다. 효과음은 연속 통나무 착지음, 지붕 기와 펼쳐지는 소리, 석재 쌓는 소리, 창문 삐걱임. 13.2초부터 내레이션: "좀비를 물리치고 물자를 모아, 드디어 첫 번째 진짜 집을 얻었다."
+17.5-22초, 2차 업그레이드 — 콘크리트 타설: 나무 거푸집 판넬이 스스로 일어서 통나무 오두막을 감싸 높은 원통형 틀을 이루고, 위에서 회색 콘크리트가 부어져 액면이 눈에 띄게 차오르며 거푸집도 위로 2층 더 연장되어 탑이 높아집니다. 이어 거푸집이 쾅 하고 바깥으로 터져 나가듯 흩어지며 매끈한 연회색 콘크리트 원탑이 먼지 속에 드러납니다. 금속 배관이 벽을 뚫고 나와 탑을 감고 둥근 기밀 해치 문이 스스로 벽에 회전 결합해 휠 잠금이 꽉 잠기며, 탑 꼭대기에서 서치라이트가 뻗어 나와 아래 안개 위를 비추고 측면 콘크리트 계단이 한 단씩 펼쳐지며 초록 덩굴이 탑 밑동에서 빠르게 타고 오르고, 강아지가 해치에서 나와 계단에 엎드립니다. 효과음은 거푸집 조립음, 콘크리트 붓는 소리, 탈형 폭음, 배관 금속 마찰음, 휠 잠금 철컥 소리, 서치라이트 기동 윙 소리. 17.7초부터 내레이션: "콘크리트로 부어 만든 탑, 이제 독안개도 뚫지 못해."
+22-26초, 3차 업그레이드 — 강철 장갑 증축: 강철 빔이 콘크리트 탑 꼭대기에서 자동 조립 비계처럼 한 마디씩 위로 솟아오르며 볼트가 이음새마다 스스로 회전 체결되어 불꽃을 튑니다. 다층 강철 갑판이 중심축에서 층층이 바깥으로 펼쳐지고 난간이 둘러지며 장갑 철판이 바깥에서 미끄러져 들어와 탑을 감싸듯 부착되고 이음새를 따라 용접 아크가 튑니다. 태양광 패널 어레이가 펼쳐져 태양을 향하고 옥상 풍력 발전기 날개가 장착되어 천천히에서 빠르게 회전하며 화물 리프트 케이지가 강철 케이블을 타고 오르내립니다. 탑 기단 둘레에 전기 철조망 기둥이 솟아 밝은 청백색 전기 아크가 차례로 탁탁 점등해 파직거리는 빛의 고리를 이루며 아래 민트 그린 독안개에 선명한 홈을 파내고 귀여운 좀비 몇 마리가 무해하게 뒤로 나자빠집니다. 탑 전체 창문의 따뜻한 노란 불빛이 아래층부터 꼭대기까지 층별로 켜지고 소녀가 리프트를 타고 최상층에 올라 뒤돌아 손을 흔듭니다. 효과음은 강철 빔 결합 탕탕 소리, 공압 볼트 체결음, 용접 지직 소리, 풍차 가속 휙 소리, 전력망 통전 굉음, 전기 아크 파직 소리. 22.2초부터 내레이션: "전기도 연결하고 포탑도 세웠으니, 이 숲의 주인은 나야."
+26-30초, 최종 업그레이드 — 에너지 재구성: 푸른 홀로그램 레이저 격자가 탑 기단에서 꼭대기까지 강철 요새를 훑고 지나가며 스친 구조가 빛나는 파란 와이어프레임으로 변합니다. 와이어프레임이 해체되며 강철 부품이 수백 개의 정육면체 블록으로 부서져 공중에 떠올라 회전하며, 핵심에 여전히 서 있는 거대한 나무줄기가 잠시 드러납니다. 블록들이 제자리에 떨어져 매끈한 흰색·파란색 원반형 플랫폼으로 재조합되어 중심축에서 위로 갈수록 작아지는 5층으로 회전하며 펼쳐지고, 각 층이 펼쳐질 때마다 가장자리에서 푸른 빛 고리가 터져 나옵니다. 밝은 푸른 에너지 광기둥이 나무 뿌리에서 점화되어 첨탑 끝까지 관통하고, 투명한 돔이 가장자리에서 중심으로 닫혀 옥상 정원을 감싸며 플랫폼 끝에서 폭포수 커튼이 쏟아져 내립니다. 마지막으로 소형 드론 무리가 날아올라 탑 주위를 선회하고 돔 안에서 초록 식생과 따뜻한 불빛이 배어 나오며 아련한 황금빛 지평선 위로 똑같은 거대 구조물 두세 채가 불을 밝힌 가운데, 카메라는 크게 뒤로 빠져 웅장한 거대 건축물의 고공 파노라마를 담습니다. 효과음은 스캔 전자음, 구조 해체 윙 소리, 원반 전개 기계음, 에너지 주입 저주파 굉음, 드론 윙윙거림, 그리고 음악이 최고조로 치닫습니다. 26.2초부터 내레이션: "잔해 한 조각에서 하나의 도시까지, 넌 얼마나 높이 지을 수 있어?"
+전 편에 걸쳐 거대한 나무의 줄기와 덩굴이 항상 보여야 하며, 건축물은 그 위에 감겨 자라난 형태로서 어느 단계에서든 탑이 아니라 '트리하우스'임이 분명히 읽혀야 합니다.
+
+```
+
+<details>
+<summary>원문 프롬프트(중국어)</summary>
+
+```text
+明亮清新的皮克斯风格3D动画电影质感，光洁圆润的造型，饱和通透的色彩，高调打光，蓝天白云，阳光穿透丛林树冠洒下光斑，繁茂翠绿的树叶，暖黄色窗光，愉快明亮如童话绘本。不要阴暗、不要灰暗、不要脏旧、不要恐怖、不要写实风格。竖版9:16画面。\n主角是一个精神的卡通女孩：深棕色高马尾，红色格纹方巾绑在额头，大而明亮的眼睛，石板蓝色多口袋工装马甲配白色短T恤，卡其色卷边工装短裤，护膝，露指手套，腰间挂着工具腰带。毒雾是柔和发光的薄荷绿色重气体，沉在林地表面缓慢翻卷流动，丧尸是圆脸胖乎乎、薄荷绿皮肤、龅牙、伸着短手的呆萌卡通形象，一点也不恐怖。\n这是一个从头到尾一个连续镜头拍完的30秒长镜头，绝对不许硬切、不许跳切、不许剪辑、不许换场景、不许加转场特效。摄影机全程只做一件事：一路平滑地向上抬升并同时向后拉远，从地面一直升到四百米高空，运动永不停止、永不换机位。所有的建造和变形都必须在画面上真实演出可见的动画过程，结构要一件件地物理生长、吊起、铺开、滑出、展开、拼装，不许直接跳到完成后的样子。\n【声音总要求】全片配一段年轻女声的中文第一人称旁白解说，普通话标准清晰，声音明亮干净、略带一点沙哑的坚定感，像在讲自己的亲身经历。开头两句语速偏快、带喘息和紧张感，中间几句转为温暖踏实，最后两句自信上扬、越说越有底气。旁白音量始终压过环境音。同时配一段渐进推进的冒险感管乐加鼓点配乐，每一次树屋升级的瞬间落一个重音，最后四秒推到最高点不再回落。画面里不要出现任何文字、字幕、数字、界面元素、水印。\n第0到3秒：从密林树叶的缝隙向上仰望蓝天，一架受损的白色客机拖着滚滚白烟斜穿画面并轻微翻滚，碎片穿过树冠洒落，经过时前景叶片颤动。音效是引擎的尖锐哀鸣、金属撕裂声和树叶哗啦响。第0.3秒起旁白说：\"一场空难，把我丢进了这片毒雾森林。\"\n第3到6秒：镜头下移，女孩在阳光斑驳的林间小道上全力狂奔并惊慌回头，马尾和方巾尾端甩动，身后一群呆萌薄荷绿丧尸伸着短手踉跄追赶，其中一只绊倒扑地，远处是冒烟的飞机残骸。音效是急促的脚步、喘息、丧尸低吼和树枝断裂声。第3.2秒起旁白说：\"吸一口毒雾就会变丧尸，我只能往上跑。\"\n第6到8.5秒：女孩抓住垂落的藤蔓、蹬着树皮凸起，攀爬一棵布满苔藓藤蔓的巨树，藤蔓被拉动摆荡，苔藓碎屑飘落，脚下的丧尸群在薄荷绿毒雾里徒劳向上伸手，随着镜头上升后拉逐渐变小沉入雾中。音效是攀爬摩擦声、藤蔓吃力的吱呀声，下方丧尸的嘶声渐远。第6.2秒起旁白说：\"这棵大树，成了我唯一的家。\"\n第8.5到13秒，第一次建造：她坐上空荡的树叉喘气，随后一段白色飞机机身残骸被吱呀作响的绳索滑轮从下方吊起来、晃晃悠悠卡进树叉，落定的闷响震落一片树叶；木板一块块递上来在机身前方从中心向两侧自动铺开成平台；接着吊床在两枝间张开，篝火在铁盆里噗地点燃，第一盏灯笼挂上平台边缘亮起暖黄光，木梯沿树干向下展开；一只毛绒小狗从机身洞口探出头跑上平台摇尾巴。音效是绞盘吱呀、木板落位的咚咚声、钉锤敲击、篝火噗地点燃和小狗叫声。第8.8秒起旁白说：\"捡来一块机身残骸，这就是我的第一个家。\"\n第13到17.5秒，第一次升级，包裹式生长：她拉动绞盘吊上一捆原木，原木一根根横向自己码叠、绕着树干和旧平台垒成结实的原木墙，每根落位都震下木屑；飞机机身不消失，被新墙包进去成为小屋的一整面左墙，舷窗依然清晰可见；屋顶木瓦从屋脊向两侧一片片翻开铺展，石砌烟囱从屋顶长出并立刻冒出白烟；窗框卡入、暖黄灯光在屋内亮起、阳台栏杆围出来、盆栽一个个摆上、晒衣绳拉开挂上彩色衣物、木楼梯绕着树干螺旋向下延伸；空气里满是飞舞的木屑和逆光尘埃。音效是原木落位的连续闷响、木瓦翻铺的哗啦声、砌石声和窗扇吱呀。第13.2秒起旁白说：\"打丧尸、搜物资，换来第一间真正的房子。\"\n第17.5到22秒，第二次升级，浇筑成型：木板模板一块块自己竖起来合拢围住原木小屋形成高高的圆柱形模具，灰色混凝土从顶部灌入、浆液液面可见地一路往上爬满模具，模板同时又向上接高两层使塔身长高；随后模板砰地整体向外爆开哗啦散落，露出光洁的浅灰色混凝土圆塔，灰尘腾起；金属管道破墙而出盘绕塔身，圆形气密舱门自己旋进墙里，轮盘锁转紧，探照灯从塔顶伸出并点亮光柱扫过下方雾面，混凝土楼梯沿侧面一级级展开，绿色藤蔓从塔基迅速攀上塔身，小狗从舱门跑出趴在台阶上。音效是模板落位、混凝土灌注的哗哗声、脱模的爆响、管道钻出的金属摩擦、轮盘锁咔嗒锁死和探照灯启动的嗡鸣。第17.7秒起旁白说：\"混凝土浇出来的塔，毒雾再也钻不进来。\"\n第22到26秒，第三次升级，钢铁搭升穿甲：钢梁从混凝土塔顶一节节向上接高，像自动搭建的脚手架，螺栓在每个接头自旋而入并闪光；多层钢制甲板从中轴一层层向外展开、栏杆随之围起，钢板从外侧滑入贴附塔身如同穿甲，焊接弧光沿缝隙飞窜；太阳能板阵列展开转向太阳，屋顶风车叶片装上后由慢到快旋转，货运吊笼挂上钢索开始沿塔升降；塔基一圈电网桩升起，明亮的蓝白电弧一个接一个啪地点亮串成噼啪作响的光环，在下方薄荷绿毒雾上炸出一圈清晰的凹陷，几只呆萌丧尸无害地向后翻倒；全塔窗户的暖黄灯光由下至上逐层点亮，女孩乘吊笼升上顶层回头挥手。音效是钢梁接合的当当声、螺栓气动旋紧、焊接的嘶啦声、风车加速的呼呼声、电网通电的轰鸣和电弧噼啪炸响。第22.2秒起旁白说：\"通上电，架起炮，这片森林我说了算。\"\n第26到30秒，最终升级，能量重构：一道蓝色全息光栅从塔基向上扫过整座钢铁要塞，扫过之处结构化为发光的蓝色线框；线框解体，钢构件碎成数百个方块向上悬浮并在空中旋转，短暂露出仍矗立在核心的巨树树干；方块落定重组为流畅的白蓝色碟形平台，从中轴一层层旋转展开撑开，共五层、越往上越小，每层展开时边缘迸出一圈蓝光；一道明亮的蓝色能量光柱从树根点亮直贯塔尖，透明的穹顶从边缘向中心合拢封住屋顶花园，瀑布状水幕从平台边缘垂落；最后一群小型无人机升空环绕塔身，穹顶内绿意和暖光透出，朦胧金色的地平线上另有两三座同样的巨构亮着灯；镜头极大幅后拉成为整座辉煌巨构的高空全景。音效是扫描的电子音、结构解体的嗡鸣、碟层展开的机械音、能量灌注的低频轰鸣和无人机群的嗡嗡声，音乐推到最高点。第26.2秒起旁白说：\"从一块残骸，到一座城，你能盖到多高？\"\n全片始终能看见那棵巨树的树干和藤蔓，建筑只是缠绕生长在它身上，任何阶段都要读得出这是一座树屋而不是一座塔。\n
+```
+
+</details>
+
+<a id="image-reference-26"></a>
+### 45. 에메랄드 데이터 입자 로고 부팅 연출
+
+`wan3.0-reference-video` · 5초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-26#image-reference-26)** · [공식 출처](https://help.aliyun.com/zh/model-studio/wan3-video-generation-prompt-guide)
+
+5초 16:9 대칭 푸시인: 에메랄드 로우폴리 입자가 소용돌이쳐 QwenWork 로고를 형성하고 부팅 사운드로 마무리합니다.
+
+<table>
+<tr><th>이미지1</th><th>결과</th></tr>
+<tr><td align="center"><img src="https://media.apiko.app/prompts/wan-3-0/image-reference-26-in-img1.webp" width="220" alt="이미지1"></td><td align="center"><a href="https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-26#image-reference-26"><img src="https://media.apiko.app/prompts/wan-3-0/image-reference-26-out.webp" width="360" alt="에메랄드 데이터 입자 로고 부팅 연출"></a></td></tr>
+</table>
+
+**프롬프트:**
+
+```text
+이미지1을 핵심 시각 앵커이자 재질 참고로 사용합니다. 깊고 순수한 검은 배경 속에서 로고 색상과 유사한 에메랄드빛 디지털 빛 입자들이 화면 사방에서 중앙 영역으로 초고속으로 모여듭니다. 빛점들은 픽셀화 또는 로우폴리 스타일을 띠며 아주 가는 초록 형광 꼬리를 끌고 검은 공간에 테크 감성의 궤적을 그립니다.
+빛점들이 점점 촘촘해지며 화면 중앙에서 흐르는 에너지 소용돌이로 엮이고, 유리나 금속처럼 차가운 광택을 은은하게 굴절시킵니다. 공간에 떠다니는 미세한 초록 입자들이 천천히 부유하며 데이터 흐름의 시각 효과를 연출합니다.
+1단계(0-3초): 화면 중앙에서 약간 왼쪽으로 치우친 지점으로 흩어져 있던 청록색 빛점들이 사방에서 나선형으로 모여들며 속도가 느림에서 빠름으로 가속되고, 꼬리는 로고의 기하학에 호응하듯 꺾인 선 형태로 휘어지며 빛 잔상은 약 0.3초 머문 뒤 사라집니다.
+2단계(3-5초): 빛점 응집이 가속되어 화면 너비 약 3분의 1 크기의 고휘도 빛 덩어리를 이루고, 그 중심에 QwenWork 로고의 윤곽 실루엣이 서서히 드러나며 내부에 홀로그램 투영 같은 스캔 광택이 흐르고 가장자리에 강렬한 초록색 외부 발광이 퍼져 마치 시스템이 부팅되는 듯합니다.
+카메라 워크: 느린 전진 푸시인. 미디엄 샷에서 중앙 빛 덩어리를 향해 등속으로 전진하며 좌우 대칭 구도를 유지해 집중감을 강조합니다.
+사운드: 청량한 전자 부팅음 + 데이터 흐름의 미세한 전류음, 마지막에는 낮고 묵직한 강타음(Boom)으로 마무리.
+길이: 5초, 비율: 16:9.
+
+```
+
+<details>
+<summary>원문 프롬프트(중국어)</summary>
+
+```text
+图1作为核心视觉锚点与材质参考。深邃纯黑背景中，翠绿色（类似Logo色值）的数字化光粒从画面四周向中心区域极速汇聚。光点呈现像素化或低多边形风格，拖着极细的绿色荧光拖尾，在黑色空间中划出充满科技感的轨迹。\n光点逐渐密集，在画面中心交织成一股流动的能量旋涡，隐约折射出类似玻璃或金属的冷冽光泽。悬浮的绿色微粒在空间中缓慢浮动，模拟数据流动的视觉效果。\n阶段1（0-3秒）：画面中心偏左位置，零散的青绿色光点从四面八方呈螺旋状汇入，速度由慢转快，拖尾随光点移动方向呈现折线状弯曲（呼应Logo的几何感），光痕留存约0.3秒后消散。\n阶段2（3-5秒）：光点汇聚加速，密集形成直径约占画面三分之一的高亮光团，光团中心逐渐显现出QwenWork Logo的轮廓剪影，内部开始出现全息投影般的扫描光泽，边缘有强烈的绿色外发光，仿佛系统正在启动。\n运镜：缓慢前推，机位从中景向中心光团匀速推进，画面构图保持中心对称，强调聚焦感。\n音效：《清脆的电子启动音+数据流动的细微电流声，结尾伴随一声低沉有力的重音（Boom）》\n时长：5秒，比例：16:9\n
+```
+
+</details>
+
 <a id="video-reference"></a>
 ## 🎥 영상 참조
 
-> 참조 영상의 카메라 워크나 동작을 빌려 장면만 바꿉니다. · 3개
+> 참조 영상의 카메라 워크나 동작을 빌려 장면만 바꿉니다. · 10개
 
 <a id="video-reference-01"></a>
-### 33. 스케이트보드 동작, 새 주인공
+### 46. 스케이트보드 동작, 새 주인공
 
-`wan3.0-reference-video` · 5초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-reference-01#video-reference-01)** · [핸드북 원문](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-reference-video` · 5초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-reference-01#video-reference-01)** · [공식 출처](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 참고 영상의 스케이트보드 동작과 궤적은 그대로 두고, 탑승자만 이미지 1의 여성과 의상으로 바꿉니다.
 
@@ -3463,9 +4096,9 @@ MG动画不能使用光滑贝塞尔曲线、均匀描边、纯净矢量填色、
 </details>
 
 <a id="video-reference-02"></a>
-### 34. 옥상 커피, 참고 카메라 워크
+### 47. 옥상 커피, 참고 카메라 워크
 
-`wan3.0-reference-video` · 5초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-reference-02#video-reference-02)** · [핸드북 원문](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-reference-video` · 5초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-reference-02#video-reference-02)** · [공식 출처](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 참고 영상의 카메라 움직임을 빌려 옥상 카페 테이블 위의 커피 한 잔을 촬영합니다.
 
@@ -3490,9 +4123,9 @@ MG动画不能使用光滑贝塞尔曲线、均匀描边、纯净矢量填色、
 </details>
 
 <a id="video-reference-03"></a>
-### 35. 인물에게 에너지 이펙트 옮기기
+### 48. 인물에게 에너지 이펙트 옮기기
 
-`wan3.0-reference-video` · 5초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-reference-03#video-reference-03)** · [핸드북 원문](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-reference-video` · 5초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-reference-03#video-reference-03)** · [공식 출처](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 참고 영상의 에너지 이펙트와 동작을 이미지 1의 인물에게 그대로 옮깁니다.
 
@@ -3516,15 +4149,226 @@ MG动画不能使用光滑贝塞尔曲线、均匀描边、纯净矢量填色、
 
 </details>
 
+<a id="video-reference-04"></a>
+### 49. 클레이 백모의 실사 재렌더링
+
+`wan3.0-reference-video` · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-reference-04#video-reference-04)** · [공식 출처](https://help.aliyun.com/zh/model-studio/wan3-video-generation-prompt-guide)
+
+클레이 백모 영상의 카메라 워크와 동작을 100% 고정한 채 8K 영화급 실사 재질과 광영으로 재렌더링합니다.
+
+<table>
+<tr><th>영상1</th><th>결과</th></tr>
+<tr><td align="center"><a href="https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-reference-04#video-reference-04"><img src="https://media.apiko.app/prompts/wan-3-0/video-reference-04-in-vid1.webp" width="220" alt="영상1"></a></td><td align="center"><a href="https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-reference-04#video-reference-04"><img src="https://media.apiko.app/prompts/wan-3-0/video-reference-04-out.webp" width="360" alt="클레이 백모의 실사 재렌더링"></a></td></tr>
+</table>
+
+**프롬프트:**
+
+```text
+영상1(내가 업로드한 순백색 클레이 렌더 백모 애니메이션)을 유일한 청사진으로 삼아 실사화 재렌더링을 진행합니다. 화면 속 아직 순백 무광 백모 상태인 모든 사물과 캐릭터를 실제 세계의 재질과 색상으로 전면 교체하여 실사 영화 촬영 질감의 화면으로 렌더링하되, 재질과 색상 외에는 그 무엇도 바꾸지 마세요.
+[절대 불변·최우선 순위] 카메라 이동 궤적, 모든 줌·패닝·틸트·오빗의 속도와 방향, 샷 크기 전환 시점, 편집점, 화면 비율, 총 길이, 구도와 투시는 참고 영상과 프레임 단위로 100% 일치해야 하며 단 1프레임의 증감이나 1초의 어긋남도 허용되지 않습니다. 장면 속 모든 사물의 위치, 방향, 크기 비율, 수량 및 상호 가림 관계는 그대로 복제하며 추가·삭제·이동을 금지합니다. 캐릭터의 골격 윤곽, 헤어스타일 볼륨, 신체 비율, 의상 재단과 모든 동작, 걷는 리듬, 쪼그려 앉아 손을 뻗거나 문을 미는 타이밍까지 백모 영상과 완전히 일치해야 하며 동작 변경이나 인물 교체를 금지합니다. 햇빛 방향, 그림자 각도와 길이, 매 프레임의 명암 분포도 원작을 그대로 따릅니다. 변경이 허용되는 것은 오직 재질, 색상, 텍스처 및 그로 인한 실제 광학 표현뿐입니다.
+[실사화 변환] 원 백모의 둥글둥글한 카툰 조형 윤곽과 비율은 유지하되 표면을 모두 실제 물질로 바꿉니다. 회반죽 벽은 빗물 자국, 백화 현상, 벽 밑단 이끼가 낀 실제 시멘트 미장 벽면으로; 기와지붕은 색감 차이, 이 빠진 모서리, 먼지와 틈새 마른 풀·이끼가 있는 구운 점토 기와로; 문창은 나뭇결이 선명하고 페인트가 닳아 갈라진 오래된 원목과 하늘·나무 그림자가 비치고 실제 굴절·지문·얼룩이 있는 유리로; 계단은 발길에 모서리가 닳아 반질반질해진 둥근 화강암으로; 나무통과 상자는 거스러미와 못 자국이 남은 낡은 소나무와 붉은 녹·녹물이 흐른 철제 테두리로; 세발자전거는 칠이 벗겨져 하도가 드러난 낡은 파란 철판, 백화가 일어난 아연도금 부품, 트레드가 닳아 진흙이 낀 고무 타이어로; 우물은 줄눈이 고르지 않은 청석, 보풀과 끊어진 가닥이 있는 삼줄, 물에 젖어 어두워진 우물가로; 나무껍질은 갈라진 틈과 지의류 반점으로, 나뭇잎은 벌레 먹은 구멍과 빛이 투과하는 잎맥이 겹친 실물로; 바닥 판석은 균열과 얼룩, 틈새 흙으로; 풀숲은 끝이 누렇게 마른 실제 풀잎으로; 벽돌 벽은 가마 소성 색감 차이와 빈 줄눈으로 변환합니다.
+[인물 실사화] 어린 소녀는 실제 동아시아 아동으로 변환합니다: 실제 모공·솜털·서브서페이스 스캐터링이 있는 동아시아 아동의 얼굴과 피부, 뺨과 귓바퀴의 자연스러운 혈색, 실제 결이 살아 있고 촉촉한 빛 반사가 있는 짙은 갈색 홍채, 한 올 한 올 구분되는 자연스러운 짙은 갈색 속눈썹과 눈썹, 뭉쳐 있으면서 잔머리가 흩날리고 햇빛 아래 연갈색 림 라이트가 비치는 실제 머리카락, 직조감과 워싱감, 중력에 따른 자연스러운 주름이 있는 실제 면 의상, 마모와 밑창 흙이 묻은 실제 가죽 신발. 이목구비는 단정한 동아시아인 외모(가늘고 긴 눈매, 완만한 눈썹뼈, 뚜렷한 광대, 곧은 콧날)여야 하며, 서양 백인·혼혈·진한 화장을 금지합니다. 고양이는 크림 화이트 바탕에 주황빛 줄무늬가 있는 실제 단모 집고양이로, 털 한 올씩 선명하고 보송한 역광 윤곽과 분홍 코끝, 빛에 따라 수축하는 동공을 표현합니다.
+[조명] 백모 영상의 조명 방향과 그림자를 그대로 따릅니다: 따뜻한 햇빛이 좌측 후방 상단 약 45도에서 비스듬히 내려쬐며 그림자 경계는 약간 부드럽고 방향이 통일되어 있고, 빛줄기 속에 부유 먼지와 약한 공기 원근감이 보입니다. 채색 후 분명한 따뜻한 황금빛 색온도를 띠며 그림자는 맑은 하늘빛 차가운 청색으로 떨어져 자연스러운 온냉 대비를 이룹니다. 원 백모의 모든 AO 음영은 환경색이 번진 투명한 암부로 살려 색과 디테일을 유지하며 새까맣게 뭉개거나 하이라이트가 하얗게 날아가지 않게 합니다.
+[화질] 초고화질 8K 실사 영화 촬영 질감, 풀프레임 얕은~중간 심도, 자연스러운 보케와 미세한 색수차, 패스 트레이싱급 전역 조명과 실제 접촉 그림자, 반복감 없는 고해상도 텍스처, 자연스러운 모션 블러, 필름급 색 계조와 부드러운 하이라이트 롤오프.
+스타일: 실사 영화 촬영 질감, 자연광 휴먼 드라마, 실제 재질과 에이징 디테일. 화질: 8K 초고화질, 풀프레임 얕은 심도, 패스 트레이싱 GI, 필름 색 계조. 조명: 좌후방 상단 따스한 태양 주광 + 맑은 천공 보조광, 통일된 긴 그림자, 환경색이 담긴 투명한 암부.
+원 영상의 카메라 워크·편집점·화면 비율·길이·구도·배치 변경 금지; 사물 및 인물 추가·삭제 금지; 캐릭터 골격·헤어·의상 재단·체형 비율·동작 타이밍 변경 금지; 백모 잔류·미채색 순백 물체·재질 누락 회색 블록·텍스처 어긋남 금지; 카툰·애니메·일러스트·플라스틱 완구·가짜 CG 질감 금지; 백인·혼혈·진한 화장·얼굴 교체·나이 급변 금지; 와이어프레임·좌표축·조작 UI 금지; 문자·한자·영문자·숫자·라벨·자막·워터마크·로고·배지 금지; 플리커·재질 떨림·텍스처 흐름·관통·사지 기형·여분 손가락·노이즈·과다 노출 금지.
+
+```
+
+<details>
+<summary>원문 프롬프트(중국어)</summary>
+
+```text
+以视频1（我上传的纯白 clay render 白模动画）作为唯一蓝本，做一次写实化重渲染：把画面里所有还是纯白哑光素模的物体与角色，全部替换成真实世界的材质与颜色，渲染成写实电影实拍质感的画面，除了材质与颜色之外什么都不许改。\n【绝对保持不变·最高优先级】镜头运动轨迹、每一次推拉摇移与环绕的速度和方向、景别切换的时刻、剪辑点、画面比例、总时长、构图与透视，全部与参考视频逐帧一致，一帧不增删、一秒不错位。场景里每一件物体的位置、朝向、大小比例、数量与相互遮挡关系完全照搬，不许新增、不许删减、不许移动。角色的骨相轮廓、发型体块、身材比例、服装剪裁与全部动作、走路节奏、蹲下伸手与推门的时机，必须与白模视频完全一致，不许改动作、不许换人。阳光方向、投影角度与长度、每一帧的明暗分布照搬原片。唯一允许改变的只有材质、颜色、纹理，以及由此产生的真实光学表现。\n【写实化转换】原白模的卡通圆润造型在写实化后保留其体块轮廓与比例，但表面全部换成真实物质：抹灰墙是真实水泥拉毛墙面，带雨痕、返碱白霜与墙根苔迹；瓦顶是烧结陶土瓦，瓦面有色差、缺角与积灰，瓦缝里有干草与青苔；门窗是老实木，木纹清晰、漆面有磨损与裂纹，玻璃有真实折射、指纹与轻微污渍，反出天空与树影；台阶是磨圆的花岗岩，边角有踩踏磨光；木桶与木箱是有毛刺与钉孔的老松木，铁箍与钉头有真实红褐锈层与流锈痕；三轮车是掉漆见底漆的旧蓝铁皮、镀锌件泛白锈、橡胶轮胎有磨平的花纹与积泥；水井是砌缝不均的青石，麻绳有起毛与断股，井台被水浸出深色湿痕；树皮有真实开裂沟壑与地衣斑块，树叶是真实叶片层叠、有虫洞与透光的叶脉；地面石板有真实的碎裂、色斑与缝隙积土，草丛是真实草叶带枯黄尖端；砖墙有真实烧结色差与灰缝空鼓。\n【人物写实化】小女孩转为真实儿童：真实的东亚儿童面孔与皮肤，皮肤有真实毛孔、绒毛与次表面散射，脸颊与耳廓有自然血色，眼睛是深棕虹膜带真实纹理与湿润反光，睫毛与眉毛是根根可辨的自然深棕，头发是真实发丝，成束有毛躁与飞发，发梢在阳光下透出浅棕边缘光；衣物是真实棉布，有织纹、洗旧感与真实重力垂坠的褶皱，鞋子是真实软皮带磨损与鞋底粘土。五官必须是端正的东亚长相，眼型偏细长、眉骨平缓、颧骨清晰、鼻梁挺直，不允许画成欧美白人、混血或浓妆脸。小猫转为真实短毛家猫，奶油白配橘黄斑纹，毛发根根分明有蓬松边缘光，鼻尖粉、瞳孔随光收缩。\n【光影】完全沿用白模视频的灯光方向与投影：温暖阳光从左后上方约四十五度斜射，投影边缘略柔、方向统一，光柱里有真实浮尘与轻微空气透视；上色后带明确的暖金色温，阴影落在清透的天光冷蓝里，形成自然的暖冷对比；原白模的所有 AO 暗角保留为带环境色溢色的通透暗部，暗部有颜色与细节，不许压成死黑，高光不许过曝成白斑。\n【画质】超高清 8K 写实电影摄影质感，全画幅浅到中等景深、自然的镜头虚化与轻微色散，路径追踪级全局光照与真实接触阴影，纹理分辨率高、无拉伸无重复感，运动模糊自然，胶片级色彩层次与柔和高光滚降。\n风格：写实电影实拍质感、自然光生活片、真实材质与旧化细节。画质：8K 超高清、全画幅浅景深、路径追踪全局光照、胶片色彩层次。光影：左后上方暖阳主光配清透天光辅光，长投影方向统一，暗部通透带环境色。\n禁止改变原视频的任何镜头运动、剪辑点、画面比例、时长、构图与物体摆放；禁止新增或删减任何物体与角色；禁止改变角色骨相、发型、服装剪裁、身材比例与全部动作时机；禁止出现残留的白模区域、局部未上色的纯白物体、材质丢失的灰模块与贴图错位；禁止出现卡通、动漫、插画、塑料玩具与 CG 假质感；禁止出现欧美白人脸、混血脸、浓妆脸、换脸与年龄突变；禁止出现线框网格线、坐标轴、操作界面与任何 UI 元素；禁止出现文字、汉字、英文字母、数字、标注、字幕、水印、Logo 与平台角标；禁止画面闪烁、材质抖动、贴图流动、穿模、肢体畸变、多余手指、噪点与过曝丢结构。\n
+```
+
+</details>
+
+<a id="video-reference-05"></a>
+### 50. 비 오는 창가 통화 음색·립싱크
+
+`wan3.0-reference-video` · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-reference-05#video-reference-05)** · [공식 출처](https://help.aliyun.com/zh/model-studio/wan3-video-generation-prompt-guide)
+
+15초 완만한 푸시인으로 이미지1 남성 캐릭터를 교체하고 오디오1 음색으로 립싱크와 비 내리는 창가 광영을 구현합니다.
+
+<table>
+<tr><th>이미지1</th><th>영상1</th><th>오디오1</th><th>결과</th></tr>
+<tr><td align="center"><img src="https://media.apiko.app/prompts/wan-3-0/video-reference-05-in-img1.webp" width="220" alt="이미지1"></td><td align="center"><a href="https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-reference-05#video-reference-05"><img src="https://media.apiko.app/prompts/wan-3-0/video-reference-05-in-vid1.webp" width="220" alt="영상1"></a></td><td align="center"><a href="https://media.apiko.app/prompts/wan-3-0/video-reference-05-in-aud1.m4a">🎵 오디오1</a></td><td align="center"><a href="https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-reference-05#video-reference-05"><img src="https://media.apiko.app/prompts/wan-3-0/video-reference-05-out.webp" width="360" alt="비 오는 창가 통화 음색·립싱크"></a></td></tr>
+</table>
+
+**프롬프트:**
+
+```text
+이미지1의 남성 캐릭터를 영상1의 여성 자리에 자연스럽게 교체합니다. 캐릭터는 창가에 앉아 휴대폰을 귀에 대고 통화하고 있습니다.
+[음색 및 대사] 오디오1의 음색 특징을 추출해 캐릭터가 다음 대사를 말하게 합니다: "정말이야? 정말 좋겠다! 언제 돌아와? 너무 보고 싶어."
+[립싱크 및 표정] 생성된 음성이 캐릭터의 입 모양을 자연스럽고 정교하게 구동해야 합니다. 말할 때 자연스러운 눈 깜빡임, 가벼운 고개 움직임, 호흡감이 동반되며, 얼굴의 미세한 표정이 대사 속 다정함과 그리움의 감정에 완벽히 어우러집니다.
+[조명 및 장면] 인물 얼굴에 실내의 따뜻한 빛과 창밖 네온의 차가운 빛이 자연스럽게 섞여 비춥니다. 배경 창밖으로 빗방울이 꾸준히 천천히 흘러내리고, 탁자 위 커피에서 은은한 김이 피어오르며, 인물과 배경 경계가 누끼 자국 없이 자연스럽게 어우러집니다.
+[카메라 및 화질] 15초 롱테이크, 카메라가 아주 천천히 앞으로 푸시인, 극도로 안정적인 화면, 시네마틱 라이팅, 8K 해상도, 실사 수준의 리얼함.
+```
+
+<details>
+<summary>원문 프롬프트(중국어)</summary>
+
+```text
+将图1的男性角色无缝替换至视频1的女生。角色坐在窗边，手持手机贴耳说话。
+【音色与台词】提取音频1中的音色特征，并让角色说出以下台词：\"真的吗？听起来很棒！你什么时候回来啊。我好想你啊。\"
+【口型与神态】生成的语音需精准驱动角色的口型自然开合。说话时伴随自然的眨眼、轻微的头部点动和呼吸感，面部微表情需与台词中的关怀、回忆情绪完美契合。
+【光影与场景】人物面部需自然接收室内暖光与窗外霓虹冷光的混合照明。背景窗外雨滴持续缓慢滑落，桌上咖啡有轻微热气升腾，人物与场景边缘融合自然，无抠图痕迹。
+【镜头与画质】15 秒长镜头，镜头极缓慢向前推进，画面极度稳定，电影级光影，8K 分辨率，照片级真实感。
+```
+
+</details>
+
+<a id="video-reference-06"></a>
+### 51. 사이버펑크 차이나타운 액션 모방 결투
+
+`wan3.0-reference-video` · 14초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-reference-06#video-reference-06)** · [공식 출처](https://help.aliyun.com/zh/model-studio/wan3-video-generation-prompt-guide)
+
+14초 동작 복제 격투: 이미지1과 이미지2 두 캐릭터가 이미지3 사이버펑크 차이나타운에서 영상1의 안무를 재현합니다.
+
+<table>
+<tr><th>이미지1</th><th>이미지2</th><th>이미지3</th><th>영상1</th><th>결과</th></tr>
+<tr><td align="center"><img src="https://media.apiko.app/prompts/wan-3-0/video-reference-06-in-img1.webp" width="150" alt="이미지1"></td><td align="center"><img src="https://media.apiko.app/prompts/wan-3-0/video-reference-06-in-img2.webp" width="150" alt="이미지2"></td><td align="center"><img src="https://media.apiko.app/prompts/wan-3-0/video-reference-06-in-img3.webp" width="150" alt="이미지3"></td><td align="center"><a href="https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-reference-06#video-reference-06"><img src="https://media.apiko.app/prompts/wan-3-0/video-reference-06-in-vid1.webp" width="150" alt="영상1"></a></td><td align="center"><a href="https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-reference-06#video-reference-06"><img src="https://media.apiko.app/prompts/wan-3-0/video-reference-06-out.webp" width="360" alt="사이버펑크 차이나타운 액션 모방 결투"></a></td></tr>
+</table>
+
+**프롬프트:**
+
+```text
+이미지1과 이미지2의 캐릭터를 참조하고, 동작만 영상1에서 참고하여 14초짜리 격투 영상을 생성합니다. 인물의 얼굴, 헤어스타일, 체형, 의상은 제공된 이미지를 따르며 전 구간 일관되게 유지합니다. 캐릭터들은 참고 영상의 모든 동작, 자세, 리듬, 멈춤을 그대로 복제하여 동작 순서, 크기, 속도, 타이밍을 일치시키고 원 영상의 음악을 그대로 유지하며, 표정은 동작 리듬에 맞춰 자연스럽게 변합니다. 참고 영상은 오직 동작 제어에만 사용하며 인물 외형은 가져오지 않습니다. 최종 화면은 정상 컬러로 인물이 안정적이고 동작이 유려하며 자막과 워터마크가 없어야 합니다. 인물 얼굴이 안정적이고 신체 구조가 정확하며 손가락과 사지가 자연스럽고 관통, 자세 꼬임, 기형적 손 모양이 없어야 합니다. 원 영상에서 특히 회전하는 동안 손이나 사지 구조에 명백한 기형이나 부자연스러움이 있다면 동작을 살짝 보정할 수 있습니다.
+배경은 이미지3의 환경을 사용합니다: 사이버펑크 스타일의 미래형 차이나타운 거리, 중식 패루와 네온 간판, 붉은 홍등, 홀로그램 광고판, 돌사자상, 젖어 반짝이는 아스팔트 도로, 멀리 솟은 미래 도시 빌딩군과 공중 비행체. 두 사람이 이 거리에서 정면으로 맞붙으며, 건물의 구조, 간판 배치, 조명 분위기, 색조는 전 구간 이미지3 그대로 유지하고 다른 장소로 바꾸지 않습니다. 이미지1 캐릭터(짙은 색 금꽃 자수 치파오 조끼, 흰 셔츠, 긴 땋은 머리의 흑발 소녀)와 이미지2 캐릭터(긴 백발, 붉은 무술복에 은색 갑옷을 입은 소녀)가 대결의 양측이며, 각자의 외형은 해당 참고 이미지에 고정해 의상이나 머리색이 섞이거나 바뀌지 않도록 합니다.
+```
+
+<details>
+<summary>원문 프롬프트(중국어)</summary>
+
+```text
+参考图1、图2的人物角色，仅参考视频1的视频动作，生成14s的打斗视频。人物的长相、发型、体型和服装参考提供的图片，全程保持一致。人物复刻参考视频中的全部动作、姿态、节奏和停顿，动作顺序、幅度、速度和发生时机保持一致，保留原视频的音乐不变；表情跟随动作节奏自然变化。参考视频只用于动作控制，不继承其人物外观。最终画面正常彩色，人物稳定，动作流畅，无字幕、无水印。人物面部稳定，身体结构正确，手指和四肢自然，无肢体穿插，无姿态错乱，无畸形手势，如果原视频手部肢体结构有明显畸形，尤其是转身的过程中，手部如果有畸形、不协调的问题，可以轻微调整动作。
+场景使用图3的环境：赛博朋克风格的未来唐人街街道，中式牌楼与霓虹招牌、红灯笼、全息广告牌、石狮子、湿润反光的柏油路面，远处高耸的未来都市建筑群与空中飞行器。两人在这条街道上正面交手，环境的建筑结构、招牌布局、光照气氛和色调全程保持图3的样子，不要替换成其它场景。图1角色（深色金花刺绣旗袍马甲、白衬衫、长麻花辫的黑发少女）与图2角色（白色长发、红色劲装配银色护甲的少女）为打斗双方，两人各自的外观锁定各自的参考图，不要混淆、不要互换服装发色。
+```
+
+</details>
+
+<a id="video-reference-07"></a>
+### 52. 헤어드라이어 내부 분해도 모션 그래픽
+
+`wan3.0-reference-video` · 4초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-reference-07#video-reference-07)** · [공식 출처](https://help.aliyun.com/zh/model-studio/wan3-video-generation-prompt-guide)
+
+영상1을 4K 일러스트 스타일의 헤어드라이어 분해도로 바꿔 원형 칩과 내부 모터 모듈을 모션 그래픽으로 보여 줍니다.
+
+<table>
+<tr><th>이미지1</th><th>이미지2</th><th>영상1</th><th>결과</th></tr>
+<tr><td align="center"><img src="https://media.apiko.app/prompts/wan-3-0/video-reference-07-in-img1.webp" width="220" alt="이미지1"></td><td align="center"><img src="https://media.apiko.app/prompts/wan-3-0/video-reference-07-in-img2.webp" width="220" alt="이미지2"></td><td align="center"><a href="https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-reference-07#video-reference-07"><img src="https://media.apiko.app/prompts/wan-3-0/video-reference-07-in-vid1.webp" width="220" alt="영상1"></a></td><td align="center"><a href="https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-reference-07#video-reference-07"><img src="https://media.apiko.app/prompts/wan-3-0/video-reference-07-out.webp" width="360" alt="헤어드라이어 내부 분해도 모션 그래픽"></a></td></tr>
+</table>
+
+**프롬프트:**
+
+```text
+영상1을 일러스트 그래픽 스타일로 변경합니다: 헤어드라이어 분해도, 정교한 내부 부품, 원형 칩, 내부 원형 모터 모듈, 모션 그래픽, 4K 초고화질.
+```
+
+<details>
+<summary>원문 프롬프트(중국어)</summary>
+
+```text
+把视频1改为图片风格，吹风机拆解图，细致的内部零件，环形芯片，内部环形电机模块，动态图形，4K高清
+```
+
+</details>
+
+<a id="video-reference-08"></a>
+### 53. MG 스타일 로고 등장 모션 복제
+
+`wan3.0-reference-video` · 3초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-reference-08#video-reference-08)** · [공식 출처](https://help.aliyun.com/zh/model-studio/wan3-video-generation-prompt-guide)
+
+이미지1 첫 프레임과 이미지2 끝 프레임을 바탕으로 영상1의 로고·텍스트 MG 모션 효과를 재현합니다.
+
+<table>
+<tr><th>이미지1</th><th>이미지2</th><th>영상1</th><th>결과</th></tr>
+<tr><td align="center"><img src="https://media.apiko.app/prompts/wan-3-0/video-reference-08-in-img1.webp" width="220" alt="이미지1"></td><td align="center"><img src="https://media.apiko.app/prompts/wan-3-0/video-reference-08-in-img2.webp" width="220" alt="이미지2"></td><td align="center"><a href="https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-reference-08#video-reference-08"><img src="https://media.apiko.app/prompts/wan-3-0/video-reference-08-in-vid1.webp" width="220" alt="영상1"></a></td><td align="center"><a href="https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-reference-08#video-reference-08"><img src="https://media.apiko.app/prompts/wan-3-0/video-reference-08-out.webp" width="360" alt="MG 스타일 로고 등장 모션 복제"></a></td></tr>
+</table>
+
+**프롬프트:**
+
+```text
+첫 프레임: 이미지1을 영상의 시작 첫 프레임으로 사용합니다.
+끝 프레임: 이미지2를 영상의 마지막 끝 프레임으로 사용합니다.
+영상1의 로고 등장 애니메이션 특수효과와 텍스트 등장 모션 효과를 그대로 복제하여 전문적인 MG(모션 그래픽) 애니메이션 스타일로 생성하며, 전체 비주얼은 "테크 감성, 비트에 딱 떨어지는 리듬, 깔끔하고 군더더기 없는" 톤을 구현합니다.
+```
+
+<details>
+<summary>원문 프롬프트(중국어)</summary>
+
+```text
+首帧：使用图1作为视频开头第一帧。
+尾帧：使用图2作为视频结尾最后一帧。
+需复刻视频1中 logo出现的动画特效 和 文字出现的动态效果，并生成专业的 MG动画风格（Motion Graphics，动态图形设计），整体视觉呈现\"科技感、卡点节奏、干净利落\"的调性。
+```
+
+</details>
+
+<a id="video-reference-09"></a>
+### 54. 할리우드 뮤지컬 군무 센터·백댄서 교체
+
+`wan3.0-reference-video` · 13초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-reference-09#video-reference-09)** · [공식 출처](https://help.aliyun.com/zh/model-studio/wan3-video-generation-prompt-guide)
+
+영상1의 남성 센터를 이미지1 여성으로, 백댄서를 이미지2로 교체해 동선·대형·카메라 리듬을 재현합니다.
+
+<table>
+<tr><th>이미지1</th><th>이미지2</th><th>영상1</th><th>결과</th></tr>
+<tr><td align="center"><img src="https://media.apiko.app/prompts/wan-3-0/video-reference-09-in-img1.webp" width="220" alt="이미지1"></td><td align="center"><img src="https://media.apiko.app/prompts/wan-3-0/video-reference-09-in-img2.webp" width="220" alt="이미지2"></td><td align="center"><a href="https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-reference-09#video-reference-09"><img src="https://media.apiko.app/prompts/wan-3-0/video-reference-09-in-vid1.webp" width="220" alt="영상1"></a></td><td align="center"><a href="https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-reference-09#video-reference-09"><img src="https://media.apiko.app/prompts/wan-3-0/video-reference-09-out.webp" width="360" alt="할리우드 뮤지컬 군무 센터·백댄서 교체"></a></td></tr>
+</table>
+
+**프롬프트:**
+
+```text
+영상1의 카메라 워크, 샷 크기, 컷 리듬, 안무 구성을 참고하여, 이미지1을 센터 여성 주인공으로 사용해 원 영상의 남성 주인공을 교체하며 원 영상 그대로 인물이 화면 오른쪽에서 등장합니다. 인물의 외모, 헤어스타일, 체형, 분위기를 높은 일관성으로 유지하고 원 영상 남성 주인공의 모든 춤 동작과 리듬을 충실히 재현하며, 이미지2를 주변 백댄서로 사용해 원 영상 백댄서들의 위치, 대형 변화, 동기화된 동작을 맞춥니다. 전체적으로 할리우드 뮤지컬 액션 블록버스터의 카메라 언어를 결합한 초실사 영상미로, 동작이 매끄럽고 카메라 워크가 안정적이며 리듬에 정확히 맞물립니다.
+```
+
+<details>
+<summary>원문 프롬프트(중국어)</summary>
+
+```text
+参考视频1的运镜、景别、镜头节奏和舞蹈编排，使用图1作为C位女主，替换原视频中的男主，完全参考原视频，人物从画面右侧进入。保持人物外貌、发型、身材和气质高度一致，高度还原原视频中男主的全部舞蹈动作与节奏；使用图2作为周边伴舞，匹配原视频伴舞的站位、队形变化和同步动作。整体为超写实影视质感，融合好莱坞歌舞动作大片的镜头语言，动作丝滑流畅，运镜稳定顺滑，节奏精准卡点。
+```
+
+</details>
+
+<a id="video-reference-10"></a>
+### 55. 화이트 호리존 폰캠 질감 댄스 복제
+
+`wan3.0-reference-video` · 7초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-reference-10#video-reference-10)** · [공식 출처](https://help.aliyun.com/zh/model-studio/wan3-video-generation-prompt-guide)
+
+이미지1 인물과 영상1 동작을 결합해 밝은 화이트 호리존 스튜디오에서 폰캠 질감 원테이크 댄스를 생성합니다.
+
+<table>
+<tr><th>이미지1</th><th>영상1</th><th>결과</th></tr>
+<tr><td align="center"><img src="https://media.apiko.app/prompts/wan-3-0/video-reference-10-in-img1.webp" width="220" alt="이미지1"></td><td align="center"><a href="https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-reference-10#video-reference-10"><img src="https://media.apiko.app/prompts/wan-3-0/video-reference-10-in-vid1.webp" width="220" alt="영상1"></a></td><td align="center"><a href="https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-reference-10#video-reference-10"><img src="https://media.apiko.app/prompts/wan-3-0/video-reference-10-out.webp" width="360" alt="화이트 호리존 폰캠 질감 댄스 복제"></a></td></tr>
+</table>
+
+**프롬프트:**
+
+```text
+이미지1의 인물을 참고하고 동작만 영상1에서 참고하여, 밝고 균일한 소프트 조명과 깨끗한 배경의 순백색 호리존 스튜디오에서 카메라를 거의 고정한 채 전환이나 컷 없이 원테이크, 실제 스마트폰 촬영 질감의 댄스 영상을 생성합니다. 인물의 외모, 헤어스타일, 체형, 의상은 제공된 이미지를 따르며 전 구간 일관되게 유지합니다. 인물은 참고 영상의 모든 동작, 자세, 리듬, 멈춤을 그대로 복제해 동작 순서, 크기, 속도, 타이밍을 일치시키고 원 영상의 음악을 유지하며 표정은 동작 리듬에 맞춰 자연스럽게 변합니다. 참고 영상은 동작 제어용으로만 사용하며 인물 외형은 가져오지 않습니다. 최종 화면은 정상 컬러로 인물이 안정적이고 동작이 유려하며 자막·워터마크가 없어야 합니다. 얼굴이 안정적이고 신체 구조가 정확하며 손가락과 사지가 자연스럽고 관통, 자세 꼬임, 기형적 손 모양이 없어야 하며, 원 영상 특히 회전 과정에서 손이나 사지에 뚜렷한 기형이나 어색함이 보이면 동작을 살짝 조정할 수 있습니다.
+```
+
+<details>
+<summary>원문 프롬프트(중국어)</summary>
+
+```text
+参考图1的人物角色，仅参考视频1的视频动作，生成一段一镜到底、真实手机拍摄质感的纯白无影棚舞蹈视频，明亮均匀柔光，背景干净，镜头基本固定，无转场、无切镜。人物的长相、发型、体型和服装参考提供的图片，全程保持一致。人物复刻参考视频中的全部动作、姿态、节奏和停顿，动作顺序、幅度、速度和发生时机保持一致，保留原视频的音乐不变；表情跟随动作节奏自然变化。参考视频只用于动作控制，不继承其人物外观。最终画面正常彩色，人物稳定，动作流畅，无字幕、无水印。人物面部稳定，身体结构正确，手指和四肢自然，无肢体穿插，无姿态错乱，无畸形手势，如果原视频手部肢体结构有明显畸形，尤其是转身的过程中，手部如果有畸形、不协调的问题，可以轻微调整动作。
+```
+
+</details>
+
 <a id="audio-reference"></a>
 ## 🎵 오디오 참조
 
 > 업로드한 오디오로 목소리, 박자, 분위기를 정합니다. · 3개
 
 <a id="audio-reference-01"></a>
-### 36. 헬스장 운동 약속 대화
+### 56. 헬스장 운동 약속 대화
 
-`wan3.0-reference-video` · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=audio-reference-01#audio-reference-01)** · [핸드북 원문](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-reference-video` · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=audio-reference-01#audio-reference-01)** · [공식 출처](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 두 여성이 러닝머신 옆에 나란히 서서 참고 음색으로 대사를 주고받는, 사실적이고 밝은 헬스장 장면입니다.
 
@@ -3549,9 +4393,9 @@ MG动画不能使用光滑贝塞尔曲线、均匀描边、纯净矢量填色、
 </details>
 
 <a id="audio-reference-02"></a>
-### 37. 오디오 비트에 맞춘 아이돌 댄스
+### 57. 오디오 비트에 맞춘 아이돌 댄스
 
-`wan3.0-reference-video` · 15초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=audio-reference-02#audio-reference-02)** · [핸드북 원문](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-reference-video` · 15초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=audio-reference-02#audio-reference-02)** · [공식 출처](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 세로 고정 화면 속 젊은 여성이 주방에서 참고 오디오의 비트에 맞춰 아이돌풍 안무를 추는 장면입니다.
 
@@ -3580,9 +4424,9 @@ MG动画不能使用光滑贝塞尔曲线、均匀描边、纯净矢量填色、
 </details>
 
 <a id="audio-reference-03"></a>
-### 38. 창가에서 통화하는 남자
+### 58. 창가에서 통화하는 남자
 
-`wan3.0-reference-video` · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=audio-reference-03#audio-reference-03)** · [핸드북 원문](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-reference-video` · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=audio-reference-03#audio-reference-03)** · [공식 출처](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 이미지 1의 남성을 영상 속 여성의 자리에 합성하고, 참고 음색으로 대사를 말하는 15초 창가 통화 장면입니다.
 
@@ -3621,12 +4465,12 @@ MG动画不能使用光滑贝塞尔曲线、均匀描边、纯净矢量填色、
 <a id="video-edit"></a>
 ## ✂️ 영상 편집
 
-> 기존 영상에서 한 가지만 바꾸고 나머지는 그대로 둡니다. · 15개
+> 기존 영상에서 한 가지만 바꾸고 나머지는 그대로 둡니다. · 18개
 
 <a id="video-edit-01"></a>
-### 39. 수영장 잡동사니 제거
+### 59. 수영장 잡동사니 제거
 
-`wan3.0-reference-video` · 5초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-edit-01#video-edit-01)** · [핸드북 원문](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-reference-video` · 5초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-edit-01#video-edit-01)** · [공식 출처](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 수면의 튜브와 바닥의 잡동사니를 주변 물과 바닥 질감으로 채워 지우고, 떠 있는 여성의 자세와 배경은 그대로 둡니다.
 
@@ -3651,9 +4495,9 @@ MG动画不能使用光滑贝塞尔曲线、均匀描边、纯净矢量填色、
 </details>
 
 <a id="video-edit-02"></a>
-### 40. 나무 테이블에 꽃병 추가
+### 60. 나무 테이블에 꽃병 추가
 
-`wan3.0-reference-video` · 5초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-edit-02#video-edit-02)** · [핸드북 원문](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-reference-video` · 5초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-edit-02#video-edit-02)** · [공식 출처](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 이미지 1의 꽃병을 테이블의 빈자리에 넣으며 창가 빛의 방향에 맞추고, 여성의 동작은 그대로 둡니다.
 
@@ -3678,9 +4522,9 @@ MG动画不能使用光滑贝塞尔曲线、均匀描边、纯净矢量填色、
 </details>
 
 <a id="video-edit-03"></a>
-### 41. 왼쪽 남자 제거
+### 61. 왼쪽 남자 제거
 
-`wan3.0-reference-video` · 5초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-edit-03#video-edit-03)** · [핸드북 원문](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-reference-video` · 5초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-edit-03#video-edit-03)** · [공식 출처](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 왼쪽의 남성을 지우고 배경으로 자연스럽게 메우며, 나머지 인물과 동작은 그대로 둡니다.
 
@@ -3705,9 +4549,9 @@ MG动画不能使用光滑贝塞尔曲线、均匀描边、纯净矢量填色、
 </details>
 
 <a id="video-edit-04"></a>
-### 42. 소녀를 젊은 여성으로 변경
+### 62. 소녀를 젊은 여성으로 변경
 
-`wan3.0-reference-video` · 5초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-edit-04#video-edit-04)** · [핸드북 원문](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-reference-video` · 5초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-edit-04#video-edit-04)** · [공식 출처](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 위를 올려다보는 동작과 거리 배경은 유지하고, 인물을 이십 대 초반의 성인 여성과 슬림한 롱드레스로 바꿉니다.
 
@@ -3732,9 +4576,9 @@ MG动画不能使用光滑贝塞尔曲线、均匀描边、纯净矢量填色、
 </details>
 
 <a id="video-edit-05"></a>
-### 43. 확대된 범선
+### 63. 확대된 범선
 
-`wan3.0-reference-video` · 5초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-edit-05#video-edit-05)** · [핸드북 원문](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-reference-video` · 5초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-edit-05#video-edit-05)** · [공식 출처](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 왼쪽 범선을 비율에 맞춰 키우고, 돛대와 돛의 디테일을 살리며 수면 반사도 맞춥니다.
 
@@ -3759,9 +4603,9 @@ MG动画不能使用光滑贝塞尔曲线、均匀描边、纯净矢量填色、
 </details>
 
 <a id="video-edit-06"></a>
-### 44. 모자 제거, 자연스러운 헤어
+### 64. 모자 제거, 자연스러운 헤어
 
-`wan3.0-reference-video` · 5초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-edit-06#video-edit-06)** · [핸드북 원문](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-reference-video` · 5초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-edit-06#video-edit-06)** · [공식 출처](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 여성의 머리에서 모자를 지워 자연스러운 헤어를 드러내며, 동작과 나머지 화면은 그대로 둡니다.
 
@@ -3786,9 +4630,9 @@ MG动画不能使用光滑贝塞尔曲线、均匀描边、纯净矢量填色、
 </details>
 
 <a id="video-edit-07"></a>
-### 45. 해변에 반쯤 묻힌 바위
+### 65. 해변에 반쯤 묻힌 바위
 
-`wan3.0-reference-video` · 10초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-edit-07#video-edit-07)** · [핸드북 원문](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-reference-video` · 10초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-edit-07#video-edit-07)** · [공식 출처](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 젖은 모래에 반쯤 파묻힌 바위를 추가하고, 파도가 빠질 때 바위 밑동을 살짝 덮게 합니다.
 
@@ -3813,9 +4657,9 @@ MG动画不能使用光滑贝塞尔曲线、均匀描边、纯净矢量填色、
 </details>
 
 <a id="video-edit-08"></a>
-### 46. 스케이터를 단발 여성으로 교체
+### 66. 스케이터를 단발 여성으로 교체
 
-`wan3.0-reference-video` · 5초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-edit-08#video-edit-08)** · [핸드북 원문](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-reference-video` · 5초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-edit-08#video-edit-08)** · [공식 출처](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 스케이트 동작과 스케이트장은 그대로 두고, 탑승자를 운동 민소매와 카고 팬츠를 입은 단발 여성으로 바꿉니다.
 
@@ -3840,9 +4684,9 @@ MG动画不能使用光滑贝塞尔曲线、均匀描边、纯净矢量填色、
 </details>
 
 <a id="video-edit-09"></a>
-### 47. 선글라스 제거, 아이 메이크업 노출
+### 67. 선글라스 제거, 아이 메이크업 노출
 
-`wan3.0-reference-video` · 5초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-edit-09#video-edit-09)** · [핸드북 원문](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-reference-video` · 5초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-edit-09#video-edit-09)** · [공식 출처](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 여성의 선글라스를 지워 자연스러운 아이 메이크업과 눈빛을 드러내며, 나머지 장면은 그대로 둡니다.
 
@@ -3867,9 +4711,9 @@ MG动画不能使用光滑贝塞尔曲线、均匀描边、纯净矢量填色、
 </details>
 
 <a id="video-edit-10"></a>
-### 48. 미드풍 3점 조명으로 밝히기
+### 68. 미드풍 3점 조명으로 밝히기
 
-`wan3.0-reference-video` · 5초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-edit-10#video-edit-10)** · [핸드북 원문](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-reference-video` · 5초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-edit-10#video-edit-10)** · [공식 출처](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 전체 화면을 밝히고 미드풍의 부드러운 3점 조명으로 바꾸어, 남성 얼굴 오른쪽의 강한 그림자를 없앱니다.
 
@@ -3894,9 +4738,9 @@ MG动画不能使用光滑贝塞尔曲线、均匀描边、纯净矢量填色、
 </details>
 
 <a id="video-edit-11"></a>
-### 49. 정장 남성과 타조의 위치 교환
+### 69. 정장 남성과 타조의 위치 교환
 
-`wan3.0-reference-video` · 5초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-edit-11#video-edit-11)** · [핸드북 원문](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-reference-video` · 5초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-edit-11#video-edit-11)** · [공식 출처](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 정장 남성과 타조가 자리를 맞바꾸며, 걸음 리듬을 맞추고, 거리 배경은 그대로 둡니다.
 
@@ -3921,9 +4765,9 @@ MG动画不能使用光滑贝塞尔曲线、均匀描边、纯净矢量填色、
 </details>
 
 <a id="video-edit-12"></a>
-### 50. 전체 클립을 클레이 애니메이션으로
+### 70. 전체 클립을 클레이 애니메이션으로
 
-`wan3.0-reference-video` · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-edit-12#video-edit-12)** · [핸드북 원문](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-reference-video` · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-edit-12#video-edit-12)** · [공식 출처](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 영상 전체를 클레이 애니메이션 스타일로 바꾸되, 원래의 화면 내용은 그대로 유지합니다.
 
@@ -3948,9 +4792,9 @@ MG动画不能使用光滑贝塞尔曲线、均匀描边、纯净矢量填色、
 </details>
 
 <a id="video-edit-13"></a>
-### 51. 대사를 영어로 바꾸기
+### 71. 대사를 영어로 바꾸기
 
-`wan3.0-reference-video` · 5초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-edit-13#video-edit-13)** · [핸드북 원문](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-reference-video` · 5초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-edit-13#video-edit-13)** · [공식 출처](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 화면과 동작은 그대로 두고, 남성의 대사를 거래 성사 후 사라지자는 짧은 영어 문장으로 바꿉니다.
 
@@ -3975,9 +4819,9 @@ MG动画不能使用光滑贝塞尔曲线、均匀描边、纯净矢量填色、
 </details>
 
 <a id="video-edit-14"></a>
-### 52. 참고 모자와 데님 셔츠로 착장 교체
+### 72. 참고 모자와 데님 셔츠로 착장 교체
 
-`wan3.0-reference-video` · 5초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-edit-14#video-edit-14)** · [핸드북 원문](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-reference-video` · 5초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-edit-14#video-edit-14)** · [공식 출처](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 영상 속 두 사람에게 참고 이미지의 모자를 씌우고, 남성의 셔츠는 워싱 블루 데님 셔츠로 바꾸며, 동작은 그대로 둡니다.
 
@@ -4002,9 +4846,9 @@ MG动画不能使用光滑贝塞尔曲线、均匀描边、纯净矢量填色、
 </details>
 
 <a id="video-edit-15"></a>
-### 53. 남자가 기타를 들고 연주
+### 73. 남자가 기타를 들고 연주
 
-`wan3.0-reference-video` · 15초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-edit-15#video-edit-15)** · [핸드북 원문](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-reference-video` · 15초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-edit-15#video-edit-15)** · [공식 출처](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 줄거리를 바꿔, 남성이 곧바로 기타를 집어 들고 한 곡을 연주하기 시작합니다.
 
@@ -4028,15 +4872,96 @@ MG动画不能使用光滑贝塞尔曲线、均匀描边、纯净矢量填色、
 
 </details>
 
+<a id="video-edit-16"></a>
+### 74. 스케이트보더 인물·의상 교체
+
+`wan3.0-reference-video` · 5초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-edit-16#video-edit-16)** · [공식 출처](https://help.aliyun.com/zh/model-studio/wan3-video-generation-prompt-guide)
+
+영상1의 스케이트보더를 이미지1의 여성과 의상으로만 교체하고 동작·궤적·배경은 유지합니다.
+
+<table>
+<tr><th>이미지1</th><th>편집 전 영상</th><th>결과</th></tr>
+<tr><td align="center"><img src="https://media.apiko.app/prompts/wan-3-0/video-edit-16-in-img1.webp" width="220" alt="이미지1"></td><td align="center"><a href="https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-edit-16#video-edit-16"><img src="https://media.apiko.app/prompts/wan-3-0/video-edit-16-in-vid1.webp" width="220" alt="편집 전 영상"></a></td><td align="center"><a href="https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-edit-16#video-edit-16"><img src="https://media.apiko.app/prompts/wan-3-0/video-edit-16-out.webp" width="360" alt="스케이트보더 인물·의상 교체"></a></td></tr>
+</table>
+
+**프롬프트:**
+
+```text
+참고 영상입니다. 영상1에서 스케이트보드를 타는 남성을 이미지1의 여성과 의상으로 교체합니다. 주의: 인물만 교체하고, 원 영상의 스케이트보드 동작, 이동 궤적, 스케이트장 배경은 완전히 그대로 유지합니다.
+```
+
+<details>
+<summary>원문 프롬프트(중국어)</summary>
+
+```text
+参考视频，视频1中的滑板男人替换为图片1中的女人和衣服，注意：只替换人物，保留原视频中滑板动作、运动轨迹和滑板场背景完全保持不变。
+```
+
+</details>
+
+<a id="video-edit-17"></a>
+### 75. 영상을 클레이 애니메이션 스타일로 변환
+
+`wan3.0-reference-video` · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-edit-17#video-edit-17)** · [공식 출처](https://help.aliyun.com/zh/model-studio/wan3-video-generation-prompt-guide)
+
+원본 영상을 편집해 전체 화면 스타일을 클레이 애니메이션 질감으로 변환합니다.
+
+<table>
+<tr><th>편집 전 영상</th><th>결과</th></tr>
+<tr><td align="center"><a href="https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-edit-17#video-edit-17"><img src="https://media.apiko.app/prompts/wan-3-0/video-edit-17-in-vid1.webp" width="220" alt="편집 전 영상"></a></td><td align="center"><a href="https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-edit-17#video-edit-17"><img src="https://media.apiko.app/prompts/wan-3-0/video-edit-17-out.webp" width="360" alt="영상을 클레이 애니메이션 스타일로 변환"></a></td></tr>
+</table>
+
+**프롬프트:**
+
+```text
+영상을 편집하여 전체 영상 스타일을 클레이 애니메이션 스타일로 변환합니다.
+```
+
+<details>
+<summary>원문 프롬프트(중국어)</summary>
+
+```text
+编辑视频，将视频风格变为粘土动画风格。
+```
+
+</details>
+
+<a id="video-edit-18"></a>
+### 76. 스토리 재구성: 남자가 기타를 연주하다
+
+`wan3.0-reference-video` · 15초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-edit-18#video-edit-18)** · [공식 출처](https://help.aliyun.com/zh/model-studio/wan3-video-generation-prompt-guide)
+
+영상1의 전개를 재구성해 남성이 바로 기타를 집어 들고 한 곡 연주하게 합니다.
+
+<table>
+<tr><th>편집 전 영상</th><th>결과</th></tr>
+<tr><td align="center"><a href="https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-edit-18#video-edit-18"><img src="https://media.apiko.app/prompts/wan-3-0/video-edit-18-in-vid1.webp" width="220" alt="편집 전 영상"></a></td><td align="center"><a href="https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-edit-18#video-edit-18"><img src="https://media.apiko.app/prompts/wan-3-0/video-edit-18-out.webp" width="360" alt="스토리 재구성: 남자가 기타를 연주하다"></a></td></tr>
+</table>
+
+**프롬프트:**
+
+```text
+영상1의 줄거리를 재구성해 남자가 곧장 기타를 집어 들고 한 곡의 음악을 연주하기 시작하게 합니다.
+```
+
+<details>
+<summary>원문 프롬프트(중국어)</summary>
+
+```text
+重塑视频1的剧情，让男人直接拿起吉他开始演奏一段音乐。
+```
+
+</details>
+
 <a id="video-extend"></a>
 ## ⏩ 영상 연장
 
 > 영상 뒤에 새로운 동작, 대사, 소리를 이어 붙입니다. · 3개
 
 <a id="video-extend-01"></a>
-### 54. 찻집의 납기 협상
+### 77. 찻집의 납기 협상
 
-`wan3.0-reference-video` · 20초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-extend-01#video-extend-01)** · [핸드북 원문](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-reference-video` · 20초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-extend-01#video-extend-01)** · [공식 출처](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 뒤로 15초 이어 붙여, 찻집에서 긴 옷을 입은 두 남자가 탁자를 두드리고 찻잔을 들어 월말 납기를 합의합니다.
 
@@ -4061,9 +4986,9 @@ MG动画不能使用光滑贝塞尔曲线、均匀描边、纯净矢量填色、
 </details>
 
 <a id="video-extend-02"></a>
-### 55. 무도회장의 왈츠 초대
+### 78. 무도회장의 왈츠 초대
 
-`wan3.0-reference-video` · 20초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-extend-02#video-extend-02)** · [핸드북 원문](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-reference-video` · 20초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-extend-02#video-extend-02)** · [공식 출처](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 앞으로 15초 이어 붙여, 무도회장에서 신사가 손을 내밀고 두 사람이 무대 중앙으로 나가 왈츠를 시작하는 장면입니다.
 
@@ -4088,9 +5013,9 @@ MG动画不能使用光滑贝塞尔曲线、均匀描边、纯净矢量填色、
 </details>
 
 <a id="video-extend-03"></a>
-### 56. 눈 덮인 숲길의 미소
+### 79. 눈 덮인 숲길의 미소
 
-`wan3.0-reference-video` · 10초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-extend-03#video-extend-03)** · [핸드북 원문](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-reference-video` · 10초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-extend-03#video-extend-03)** · [공식 출처](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 앞에 2초, 뒤에 3초를 덧붙입니다. 소녀가 카메라 쪽으로 걸어와 찬 공기를 들이쉬고, 떨어지는 눈송이를 받으며 환하게 웃습니다.
 
@@ -4117,12 +5042,12 @@ MG动画不能使用光滑贝塞尔曲线、均匀描边、纯净矢量填色、
 <a id="first-last-frame"></a>
 ## 🎞️ 첫·끝 프레임
 
-> 첫 프레임 또는 양 끝 프레임을 고정하고 그 사이에 일어나는 일만 적습니다. · 3개
+> 첫 프레임 또는 양 끝 프레임을 고정하고 그 사이에 일어나는 일만 적습니다. · 6개
 
 <a id="first-last-frame-01"></a>
-### 57. 대나무 숲의 먹그림 검객
+### 80. 대나무 숲의 먹그림 검객
 
-`wan3.0-image-to-video` · 20초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=first-last-frame-01#first-last-frame-01)** · [핸드북 원문](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-image-to-video` · 20초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=first-last-frame-01#first-last-frame-01)** · [공식 출처](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 먹그림 대나무 숲에서 검객이 다섯 구간의 리듬으로 두 자객과 맞서고, 칼끝이 멈춘 장면으로 끝납니다.
 
@@ -4212,9 +5137,9 @@ MG动画不能使用光滑贝塞尔曲线、均匀描边、纯净矢量填色、
 </details>
 
 <a id="first-last-frame-02"></a>
-### 58. 밀짚모자 여인의 회상
+### 81. 밀짚모자 여인의 회상
 
-`wan3.0-image-to-video` · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=first-last-frame-02#first-last-frame-02)** · [핸드북 원문](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-image-to-video` · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=first-last-frame-02#first-last-frame-02)** · [공식 출처](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 첫 프레임과 마지막 프레임 두 장을 잇고 35mm 필름 느낌의 네 샷으로 장미 정원에서 빗물 맺힌 차창까지 이어지며 검은 화면으로 페이드아웃합니다.
 
@@ -4259,9 +5184,9 @@ MG动画不能使用光滑贝塞尔曲线、均匀描边、纯净矢量填色、
 </details>
 
 <a id="first-last-frame-03"></a>
-### 59. 서호의 물의 여신
+### 82. 서호의 물의 여신
 
-`wan3.0-image-to-video` · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=first-last-frame-03#first-last-frame-03)** · [핸드북 원문](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-image-to-video` · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=first-last-frame-03#first-last-frame-03)** · [공식 출처](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 두 장의 기준 프레임 사이에서 서호의 물방울 하나가 물의 여신으로 변하며, 한 번의 끊김 없는 촬영으로 청록과 금색이 맞부딪칩니다.
 
@@ -4305,6 +5230,128 @@ MG动画不能使用光滑贝塞尔曲线、均匀描边、纯净矢量填色、
 
 </details>
 
+<a id="first-last-frame-04"></a>
+### 83. 수묵 대나무숲 검객 결투
+
+`wan3.0-image-to-video` · 20초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=first-last-frame-04#first-last-frame-04)** · [공식 출처](https://help.aliyun.com/zh/model-studio/wan3-video-generation-prompt-guide)
+
+20초 첫 프레임 기반 수묵 무협 액션으로 삿갓 쓴 검객이 대나무숲에서 두 자객을 제압합니다.
+
+<table>
+<tr><th>첫 프레임</th><th>결과</th></tr>
+<tr><td align="center"><img src="https://media.apiko.app/prompts/wan-3-0/first-last-frame-04-in-img1.webp" width="220" alt="첫 프레임"></td><td align="center"><a href="https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=first-last-frame-04#first-last-frame-04"><img src="https://media.apiko.app/prompts/wan-3-0/first-last-frame-04-out.webp" width="360" alt="수묵 대나무숲 검객 결투"></a></td></tr>
+</table>
+
+**프롬프트:**
+
+```text
+(0:00-0:03) 카메라 워크: 미디엄 샷.
+화면: 이미지1의 수묵 대나무숲 배경을 그대로 이어갑니다. 삿갓을 쓰고 먹빛 장포를 걸친 도객의 실루엣이 짙은 안개와 일렁이는 대나무 그림자 한가운데 우뚝 서 있습니다.
+동작: 도객은 왼손을 칼자루에 가볍게 얹고 있고, 대나무 잎이 바람에 흩날립니다.
+분위기: 고요하고 짓누르는 긴장감 속에 수묵 번짐의 입자감이 선명히 보입니다.
+(0:03-0:08) 서사 도입, 카메라 워크: 클로즈업.
+전개: 도객이 살기를 감지합니다.
+화면: 카메라가 도객의 삿갓 아래를 향해 빠르게 푸시인 클로즈업합니다.
+디테일: 삿갓 가장자리 아래로 칼날처럼 날카롭고 결연한 두 눈이 드러나고, 수묵으로 번진 땀방울이 이마를 타고 흘러내립니다.
+동작: 도객의 오른손이 칼자루를 천천히 꽉 쥐자 손가락 마디가 하얗게 질리고, 대나무 잎이 떨어지는 속도가 빨라집니다.
+(0:08-0:13) 카메라 워크: 빠른 선회.
+화면: 카메라가 도객을 중심으로 빠르게 선회합니다.
+전개: 역시 수묵 실루엣으로 이루어진 두 명의 자객이 쌍갈고리와 단검을 쥔 채 대나무숲 깊은 곳에서 기습합니다.
+디테일: 자객의 움직임마저 먹물이 흐르듯 수묵 붓터치로 구성되며, 카메라가 자객의 그림자를 빠르게 스쳐 지나가며 속도감을 강조합니다.
+(0:13-0:18) 카메라 워크: 핸드헬드 느낌, 고속 포착.
+격투: 도객이 번개처럼 칼을 뽑자 검광이 순백의 수묵 균열처럼 갈라지고, 자객이 쌍갈고리로 덤벼듭니다.
+디테일: 일격—도객이 몸을 돌려 베자 칼날과 쌍갈고리가 부딪치며 서예 필치의 흑백 불꽃과 먹물 방울이 사방으로 튑니다. 이격—도객이 헛공격을 던진 뒤 대나무 줄기를 차고 도약해 위에서 내리찍자 자객이 굴러 피하고, 부러진 대나무가 흩날리는 먹흔으로 변합니다. 삼격—도객의 칼끝이 다른 자객의 목울대를 겨누자 자객이 단검으로 막아 내고, 칼날과 단검이 갈리는 찰나의 미세한 먹흔 균열 디테일을 포착합니다.
+(0:18-0:20) 카메라 워크: 슬로모션에서 정지.
+화면: 도객의 칼이 자객의 목 옆에 멈추고 자객이 그대로 굳어 버립니다.
+디테일: 격투 끝에 도객의 삿갓이 살짝 기울어져 있습니다. 대나무숲이 고요를 되찾고 더 많은 대나무 잎이 흩날립니다.
+분위기: 카메라가 천천히 뒤로 빠지며 미디엄 샷으로 돌아가 도객이 칼을 거두고 자객들이 쓰러진 장면에서 정지합니다.
+문구(선택): 화면 하단에 수묵풍 글씨 「강호란, 결국 한 획으로 지워지는 것.」이 떠오릅니다.
+스타일 설명: 전 과정 동안 이미지1의 강렬한 흑백 수묵화 스타일을 유지하며, 모든 동작에 모필의 터치감과 빠른 속도감, 풍성한 디테일(먹물 방울, 불꽃, 먹흔 갈라짐)이 살아 있어야 합니다.
+
+```
+
+<details>
+<summary>원문 프롬프트(중국어)</summary>
+
+```text
+（0:00-0:03）运镜：中景。\n画面：沿用图1的水墨竹林场景。头戴斗笠、身着墨色长袍的刀客，其剪影伫立在浓雾环绕、竹影婆娑的中心。\n动作：刀客左手轻按刀柄，竹叶随风飘落。\n氛围：寂静，压抑，水墨晕染的颗粒感清晰可见。\n（0:03-0:08）剧情引入，运镜：特写。\n剧情：刀客察觉杀气。\n画面：镜头快速推进到刀客斗笠下的特写。\n细节：斗笠边缘露出一双凌厉、决绝的眼睛，眼神如刀。水墨晕染的汗珠从额头滑落。\n动作：刀客右手缓缓握紧刀柄，指关节泛白。竹叶飘落的速度加快。\n（0:08-0:13）运镜：快速环绕。\n画面：镜头以刀客为中心快速环绕。\n剧情：两名同样是水墨剪影的刺客从竹林深处杀出，手持双钩和短刃。\n细节：刺客的动作也是水墨笔触构成的，如墨迹流动。镜头快速掠过刺客的身影，强调速度感。\n（0:13-0:18）运镜：手持感，高速捕捉。\n打斗：刀客猛然拔刀，刀光是一道纯白色的水墨裂痕。刺客双钩攻来。\n细节：一击，刀客回身一斩，刀刃与刺客双钩碰撞，迸发出无数黑白相间、带有书法感的火花和墨点；二击，刀客虚晃一枪，利用竹竿弹射，从高处劈下，刺客翻滚躲避，竹竿被打断，化作飞散的墨痕；三击，刀客刀尖直指另一刺客咽喉，刺客以短刃格挡，镜头捕捉刀刃与短刃摩擦时细微的墨迹崩裂细节。\n（0:18-0:20）运镜：慢镜头至定格。\n画面：刀客的刀停在刺客颈侧，刺客凝固。\n细节：刀客的斗笠在打斗中略微倾斜。竹林归于平静，更多竹叶飞舞。\n氛围：镜头慢慢拉远，回到中景，定格在刀客收刀、刺客倒地的画面。\n文字（可选）：画面下方显现水墨风文字「江湖，不过一笔勾销。」\n风格说明：整个过程保持图1的高度黑白、水墨画风格，动作必须有毛笔触感，速度要快，细节要足（墨滴、火花、墨痕裂口）。\n
+```
+
+</details>
+
+<a id="first-last-frame-05"></a>
+### 84. 35mm 필름 장미 정원에서 빗속 차창으로
+
+`wan3.0-image-to-video` · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=first-last-frame-05#first-last-frame-05)** · [공식 출처](https://help.aliyun.com/zh/model-studio/wan3-video-generation-prompt-guide)
+
+30초 첫·끝 프레임 영상으로, 햇살 비치는 장미 정원에서 빗방울 맺힌 차창까지 4개 왕가위풍 샷으로 이어집니다.
+
+<table>
+<tr><th>첫 프레임</th><th>끝 프레임</th><th>결과</th></tr>
+<tr><td align="center"><img src="https://media.apiko.app/prompts/wan-3-0/first-last-frame-05-in-img1.webp" width="220" alt="첫 프레임"></td><td align="center"><img src="https://media.apiko.app/prompts/wan-3-0/first-last-frame-05-in-img2.webp" width="220" alt="끝 프레임"></td><td align="center"><a href="https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=first-last-frame-05#first-last-frame-05"><img src="https://media.apiko.app/prompts/wan-3-0/first-last-frame-05-out.webp" width="360" alt="35mm 필름 장미 정원에서 빗속 차창으로"></a></td></tr>
+</table>
+
+**프롬프트:**
+
+```text
+샷 1(00:00-00:08) 아름다운 과거:
+35mm 영화 필름 질감의 빈티지 햇살 정원. 밀짚모자와 검은 목걸이, 하얀 원피스를 입은 우아한 여성이 만개한 장미 꽃담 앞에 서 있습니다. 바람이 그녀의 머리카락을 스치고, 그녀는 모자 챙을 가볍게 만지며 부드럽고도 깊은 생각에 잠긴 눈빛을 보입니다. 카메라가 천천히 다가가며 자연스러운 빛망울, 부드러운 따뜻한 색감, 얕은 심도, 지극히 섬세한 움직임, 4K 고화질로 담깁니다.
+샷 2(00:08-00:15) 감정의 전환:
+영화적 클로즈업 샷. 여성이 머리에 쓴 밀짚모자를 천천히 벗어 내리고 고개를 숙이며, 표정에는 옅은 아쉬움과 미련이 스칩니다. 부드러운 바람이 스쳐 가며 화면의 빛과 그림자가 미세하게 변해 서사적인 이야기를 품어 냅니다. 35mm 필름 질감, 깊고 우아한 시네마틱 조명.
+샷 3(00:15-00:23) 현실로의 귀환·차 안:
+달리는 차 안 뒷좌석 시점. 같은 여성의 옆모습이 차 문에 팔을 기댄 채 빗방울이 맺힌 차창 밖을 응시하고 있습니다. 창밖의 흐릿한 녹음과 불빛이 빠르게 뒤로 스쳐 지나가고, 차 안은 어두우면서도 따스한 빛이 감돌아 섬세한 옆선과 짙은 영화적 정서를 살립니다. 실제 필름 그레인, 슬로 셔터 느낌, 우아한 우울감.
+샷 4(00:23-00:30) 마지막 응시:
+초근접 얼굴 클로즈업. 여성이 차창 옆에서 천천히 두 눈을 감으며 차분하고 후련한 표정을 짓습니다. 빗방울이 차창 유리를 타고 천천히 흘러내리고, 초점이 점차 유리 위 빗방울로 옮겨 가며 배경 인물은 흐려지고, 화면이 서서히 암전됩니다. 왕가위 스타일의 영화적 감성, 깊고 유려한 흐름.
+
+```
+
+<details>
+<summary>원문 프롬프트(중국어)</summary>
+
+```text
+镜头1（00:00-00:08）美好的过往：\n35mm 电影胶片，复古阳光花园，一位戴草帽、黑色项链和白色衣裙的优雅女子，站在盛开的玫瑰花墙前。风吹拂着她的发丝，她轻触帽檐，眼神温柔而带有一丝沉思。镜头缓慢拉近，自然光斑，柔和暖色调，浅景深，极其细腻的动态，4K 高画质。\n镜头2（00:08-00:15）情绪的转折：\n电影特写镜头，女子缓缓摘下头上的草帽，低下头，表情带有淡淡的怅惘与眷恋。柔和的风掠过，画面光影微变化，呈现出故事感与叙事氛围，35mm 胶片质感，深沉优雅，电影感光线。\n镜头3（00:15-00:23）回归现实·车内：\n行驶的车内后座视角，同一个女子侧颜，手枕在车门上，凝视着挂满雨滴的车窗外。窗外模糊的绿植与光影迅速退后，车内光线阴沉而温暖，侧面轮廓精致，极具电影情绪感，真实胶片颗粒，慢速摄影，优雅忧郁。\n镜头4（00:23-00:30）最后的凝望：\n极近面部特写，女子在车窗旁缓缓闭上双眼，流露出沉静而释怀的表情。雨滴在车窗玻璃上缓缓滑落，焦距逐渐转移到玻璃雨滴上，背景人物虚化，画面逐渐淡出黑屏，王家卫风格电影感，深情且流畅。\n
+```
+
+</details>
+
+<a id="first-last-frame-06"></a>
+### 85. 설원 스팀펑크 마을 건설 애니메이션
+
+`wan3.0-image-to-video` · 13초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=first-last-frame-06#first-last-frame-06)** · [공식 출처](https://help.aliyun.com/zh/model-studio/wan3-video-generation-prompt-guide)
+
+고정 탑다운 쿼터뷰 게임 컷신: 설원 중앙 용광로에서 시작해 스팀펑크 마을이 질서 있게 건설되고 증기기관차가 진입합니다.
+
+<table>
+<tr><th>첫 프레임</th><th>끝 프레임</th><th>결과</th></tr>
+<tr><td align="center"><img src="https://media.apiko.app/prompts/wan-3-0/first-last-frame-06-in-img1.webp" width="220" alt="첫 프레임"></td><td align="center"><img src="https://media.apiko.app/prompts/wan-3-0/first-last-frame-06-in-img2.webp" width="220" alt="끝 프레임"></td><td align="center"><a href="https://apiko.app/ko/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=first-last-frame-06#first-last-frame-06"><img src="https://media.apiko.app/prompts/wan-3-0/first-last-frame-06-out.webp" width="360" alt="설원 스팀펑크 마을 건설 애니메이션"></a></td></tr>
+</table>
+
+**프롬프트:**
+
+```text
+눈과 얼음 속 스팀펑크 건설 애니메이션, 고정 사선 탑다운 앵글로 참고 이미지1(첫 프레임)과 이미지2(끝 프레임)의 구도, 시점, 카메라 높이, 지형 범위를 동일하게 유지합니다. 화면은 극한의 설원으로, 사방에 흩어진 눈소나무, 바위, 먼 설원 질감은 흔들림 없이 고정됩니다. 빈 설원 한가운데 홀로 선 용광로에서 시작해 완전한 스팀펑크 마을이 지어지고 기차가 역에 들어오는 것으로 마무리됩니다. 정교한 게임 컷신 스타일로, 설원의 차가운 푸른 환경광과 용광로의 주황빛 열기가 강렬한 한난 대비를 이룹니다. 전체 움직임은 무에서 유가 탄생하는 깔끔하고 질서 있고 기계적인 건축 과정이며 혼란스럽게 폭발하듯 자라지 않습니다. 배경은 극한 설원의 평탄한 공터입니다.
+오프닝에는 용광로만 화면 중앙에 서 있으며, 어두운 금속 원통 구조에 꼭대기 굴뚝에서 흰 증기가 피어오르고 화구 안에 주황빛 불꽃이 타오릅니다. 용광로의 열기가 눈 위에 따뜻한 원형 빛무리를 만들고 그 가장자리가 서서히 차가운 푸른 설원으로 이어집니다. 멀리와 가장자리의 눈소나무와 바위는 위치가 변하지 않습니다. 이후 모든 건물은 용광로를 중심으로 바깥쪽으로 생성되어 최종적으로 직사각형 스팀펑크 마을을 이룹니다.
+샷 01, 고정 부감 설정. 카메라는 높은 사선 부감 광각 구도로 용광로를 중앙에 둡니다. 시작 시 다른 건물, 성벽, 철길, 승강장, 기차가 전혀 없고 오직 용광로만 타오르며 주위 눈을 주황빛으로 비춥니다. 굴뚝에서 흰 증기가 꾸준히 피어오르고, 불빛이 닿은 눈은 부드러운 난색을 띠며 먼 설원은 여전히 차가운 청색입니다. 바닥음은 찬 바람, 용광로의 낮은 연소음, 금속 노체의 미세 진동음, 증기 배기음입니다. 이 샷은 짧게 머물며 용광로가 마을 생성의 핵심임을 보여 줍니다.
+샷 02, 1차 외곽 건물 생성. 카메라는 고정된 채 시점이 변하지 않습니다. 용광로 주변 눈 위에 옅은 금빛 시공 광선이 기계 설계도처럼 바닥에서 바깥으로 퍼집니다. 용광로에 가까운 목조 오두막이 먼저 생겨 눈 밑에서 기초가 솟아오르고 벽체가 빠르게 조립되며 지붕이 내려앉고 굴뚝이 세워집니다. 반대편 공방은 더 느리게 지어져 먼저 금속 프레임이 서고 벽돌 벽, 톱니바퀴, 배관, 작은 굴뚝이 붙습니다. 창고는 빠르게 지어져 목재 들보, 측벽, 경사 지붕이 연속 조립됩니다. 각 건물의 생성 속도는 서로 달라 어떤 것은 톡 튀어나오고 어떤 것은 층층이 쌓이며 어떤 것은 뼈대 후 디테일이 채워집니다. 모든 건물이 복사 붙여넣기처럼 동시에 솟아나지 않도록 분명한 선후 관계와 위계를 유지합니다.
+샷 03, 2차 외곽 확장. 용광로를 중심으로 더 많은 스팀펑크 건물이 바깥 고리로 순차 생성됩니다. 한쪽에서는 발전탑이 천천히 솟아올라 금속 트러스가 한 마디씩 위로 잠기고 꼭대기 파란 에너지 코어가 마지막에 점등됩니다. 여러 작은 공방과 주거 목조 오두막이 각 자리에 차례로 들어서며 지붕, 창틀, 현관, 굴뚝이 이어집니다. 증기 파이프가 용광로 바닥에서 사방으로 뻗어 금속 혈관처럼 각 건물에 연결되며, 일부 파이프는 절반쯤 깔리다 잠시 멈춘 뒤 해당 건물로 이어집니다. 건물이 솟으며 땅 위의 눈이 밀려나 목재 데크, 판석 길, 금속 기초가 드러납니다. 건설 중 자잘한 금속 조립음, 나무판 착지음, 톱니 맞물림 소리, 증기 분출음이 납니다. 마을은 점점 분주해지지만 화면 질서는 또렷합니다.
+샷 04, 내부 마을 완성. 동일한 부감 각도를 유지하며 직사각형 마을 윤곽이 보이도록 극히 미세하게만 뒤로 물러납니다. 용광로는 여전히 중심이자 가장 밝은 열원입니다. 오두막, 공방, 창고, 발전탑, 증기 파이프, 도로 등 내부 건물이 용광로를 둘러싸고 조밀하게 완성됩니다. 창문마다 따뜻한 불빛이 차례로 켜지고 굴뚝에 연기가 나며 기계가 돌아갑니다. 눈 위에는 다져진 길과 목재 플랫폼 가장자리가 나타납니다. 눈소나무와 바위의 위치를 바꾸거나 건물이 자연물을 삼키지 않게 합니다. 이때 마을 내부는 완성되었으나 외곽 성벽은 아직 없습니다.
+샷 05, 성벽 생성. 직사각형 마을 가장자리에 성벽이 생깁니다. 한 번에 나타나지 않고 네 모서리와 성문 위치에서 구간별로 빠르게 세워집니다. 망루 기초가 먼저 나오고 목재·금속 혼합 벽체가 오른 뒤 난간, 지지 기둥, 증기등이 채워집니다. 성벽이 직사각형 경계를 따라 양옆으로 뻗어 정면 대문과 양쪽 모서리 망루에서 닫힙니다. 성벽은 내부 건물보다 빠르게 지어지되 각 벽체 구간이 차례로 자리 잡는 모습이 보입니다. 성벽이 닫히면 성문 위 등불이 하나씩 켜지고 마을 경계가 선명해집니다. 묵직한 나무 기둥 낙하음, 금속 리벳 잠금음, 성문 기계 닫힘음이 더해집니다. 성벽이 내부 건물보다 먼저 나타나서는 안 됩니다.
+샷 06, 철길과 승강장 생성. 성벽이 완성된 뒤 화면 위쪽 바깥 설원에 두 줄기 평행한 어두운 궤적이 나타납니다. 화면 위쪽 먼 곳에서 마을 측면으로 철길이 뻗어 오며 침목이 하나씩 눈 위에 떨어지고 강철 레일이 밀착 잠깁니다. 철길 옆 승강장이 생성되어 목재 플랫폼 기초, 승강장 가장자리, 지붕 골조, 가로등, 작은 증기 신호등이 차례로 세워져 마을 입구와 이어집니다. 눈 위에 철길과 승강장이 누른 자국과 밀려난 눈더미가 생깁니다. 철길은 건물보다 선형적으로 멀리서 마을로 깔립니다. 철길과 승강장이 완전히 지어지기 전에 기차가 미리 나와서는 안 됩니다.
+샷 07, 기차 진입. 철길과 승강장이 완전히 형성된 후 화면 위쪽 먼 곳에서 증기기관차가 등장해 철길을 따라 역을 향해 뚜렷하게 다가옵니다. 기관차 굴뚝에서 짙은 흰 증기가 뿜어져 나오고 바퀴와 연결봉의 기계 운동이 선명하며 어두운 금속과 목재 객차가 어우러진 스팀펑크 스타일입니다. 속도를 서서히 줄이며 승강장에 다가서다 큰 증기 뭉치를 뿜습니다. 승강장 조명이 켜지고 신호등이 한색에서 난색으로 바뀝니다. 기차가 승강장 옆에 안정적으로 정차하고 바퀴가 멈추며 증기가 양옆으로 퍼집니다. 마을 중심의 용광로는 여전히 타오르고, 모든 건물·성벽·철길·승강장·기차가 완전한 끝 프레임을 이룹니다.
+완성된 마을과 정차한 기차가 담긴 안정적인 부감 구도로 마무리됩니다.
+전 구간 물리 효과가 선명히 보여야 합니다: 용광로 주황 열기의 눈 반사, 상승하는 흰 증기, 눈밭의 온냉광 전환, 눈 속에서 솟는 건물 기초, 나무판·금속 프레임 결합, 차례로 서는 굴뚝, 구간별 연장되는 증기 파이프, 하나씩 켜지는 창문 불빛, 구간별 폐합되는 성벽, 하나씩 내려앉는 침목, 밀려난 눈 둑, 회전하는 기차 바퀴, 차가운 공기 속에 퍼지는 증기. 조명은 초반 용광로만 유일한 난색 광원이고 주변은 청색 환경광을 유지하다가 건물 완성 후 창문·증기등·신호등이 난색 점광원을 더하며, 기차 진입 시 헤드라이트가 눈 위에 따뜻한 빛을 비추고 증기를 밝힙니다. 선명한 탑다운 게임 질감과 고디테일, 예리한 건물 윤곽, 깨끗한 설원 질감을 유지하세요. 카메라 각도·구도 변경 금지, 소나무·바위·지형 표류 금지, 모든 건물 동시 생성 금지, 순서 역전(내부 건물 전 성벽, 성벽 전 철길·승강장, 철길·승강장 전 기차) 금지, 건물 관통·겹침·부유 금지, 생성 후 소멸·위치 튐 금지, 기차 탈선·관통·역 외 정차 금지, 깜빡임·프레임 튐·흔들림·각도 전환 금지, 인물 클로즈업 금지, 문자·워터마크·UI 버튼·게임 UI 금지.
+
+```
+
+<details>
+<summary>원문 프롬프트(중국어)</summary>
+
+```text
+冰雪蒸汽朋克建造动画，固定俯视斜角镜头，保持参考图1（首帧）与图2（尾帧）的构图、视角、镜头高度和地形范围一致。 画面是一片极寒雪原，四周散落的雪松、岩石和远处雪地纹理保持稳定不变。 全片从空旷雪原中央的一座熔炉开始，到完整蒸汽朋克村庄建成并有火车进站结束。 画面风格为精致游戏过场动画，雪地冷蓝色环境光与熔炉橙红色热光形成强烈冷暖对比。 整体运动是建筑从无到有的生成过程，干净、有秩序、有机械感，不要混乱爆炸式生长。 场景位于极寒雪原中的一片平整空地。\n 开场只有熔炉立在画面中央，熔炉是深色金属圆柱结构，顶部烟囱冒出白色蒸汽，炉口内部有橙红色火光。 熔炉的热量在雪地上形成一圈温暖的圆形光晕，光晕边缘逐渐过渡到冷蓝色雪原。 雪松和岩石分布在远处与画面边缘，位置始终保持不变。 后续所有建筑都以熔炉为中心向外生成，最终形成一个矩形蒸汽朋克村庄。\n 镜头01，固定俯视建立。 摄影机保持高位斜俯视，广角构图，熔炉位于画面中心。 画面开始时没有其他建筑，没有围墙，没有铁轨，没有站台，没有火车。 只有熔炉独自燃烧，橙红色热光照亮周围雪面。 熔炉顶部持续冒出白色蒸汽，蒸汽缓慢向上飘散。 雪面被火光照亮的区域呈现柔和暖色，远处雪原仍是冷蓝色。 底层声音是寒风、熔炉低沉燃烧声、金属炉体轻微震动声和蒸汽泄压声。 本镜停留时间较短，只交代熔炉是整个村庄生成的核心。\n镜头02，第一圈建筑生成。 摄影机仍然固定不动，视角不变。 熔炉周围的雪地开始出现一圈淡淡的金色施工光纹，像机械蓝图一样从熔炉底部向外扩散。 靠近熔炉的木屋最先生成，地基先从雪地下浮现，随后墙体快速拼接，屋顶落下，烟囱竖起。 另一侧的工坊以更慢的速度生成，先出现金属框架，再出现砖墙、齿轮、管线和小型烟囱。 仓库生成速度较快，木梁、侧墙和斜屋顶几乎连续拼合完成。 每个独立建筑的生成速度都不同，有的快速弹出成型，有的逐层搭建，有的先出框架再补细节。 不要让所有建筑同步生成，不要像复制粘贴一样同时冒出来。 生成过程要有清晰的先后关系和层次感。\n镜头03，第二圈建筑扩展。 以熔炉为中心，更多蒸汽朋克建筑向外圈逐步生成。 发电塔在一侧缓慢升起，金属支架一节一节向上锁定，顶部蓝色能量核心最后亮起。 多个小型工坊与居住木屋在不同位置陆续出现，屋顶、窗框、门廊和烟囱依次补齐。 蒸汽管道从熔炉底部向四周延伸，像金属血管一样连接到各个建筑。 有些管道先铺到一半停顿片刻，再继续接入对应建筑。 地面上的雪被生成中的建筑挤开，露出木质平台、石板路和金属地基。 建筑生成时伴随细小的金属拼接声、木板落位声、齿轮咬合声和蒸汽喷气声。 整个村庄逐渐变得繁忙，但画面仍然秩序清晰。\n镜头04，完整内部村庄成型。 摄影机保持同一俯视角度，可以做极其轻微的缓慢拉远，让整个矩形村庄轮廓逐渐被看见。 熔炉仍然是画面中心和最亮的热源。 所有内部建筑基本生成完成，木屋、工坊、仓库、发电塔、蒸汽管道和道路围绕熔炉形成紧凑布局。 不同建筑的窗户陆续亮起暖光，有的烟囱开始冒烟，有的机器开始转动。 雪地上出现被踩实的道路纹理和木制平台边缘。 不要改变雪松和岩石的位置，不要让自然景物被建筑吞掉。 此时村庄内部已经完整，但外围还没有围墙。\n镜头05，围墙生成。 矩形村庄边缘开始生成围墙。 围墙不是一次性出现，而是从四个角落和几个门楼位置分段快速搭建。 先出现角楼地基，再升起木质与金属混合的墙体，随后补上护栏、支撑柱和蒸汽灯。 围墙沿着矩形边界向两侧延伸，最后在正面大门和两侧角楼处闭合。 围墙生成速度比内部建筑更快，但仍能看出每一段墙体依次落位。 围墙闭合时，门楼上的灯一盏盏亮起，整个村庄的边界变得清晰。 底层声音加入沉重木桩落地声、金属铆钉锁紧声和门楼机械合拢声。 不要让围墙先于内部建筑出现，必须是所有主要建筑完成后再生成围墙。\n镜头06，铁轨与站台生成。 围墙完成后，画面上方外侧的雪地开始出现两条平行的暗色轨迹。 铁轨从画面上方远处向村庄侧边延伸，枕木一根一根落入雪地，钢轨随后贴合锁紧。 铁轨旁边的站台开始生成，先出现木质平台地基，再出现站台边缘、棚架、灯柱和小型蒸汽信号灯。 站台与村庄入口形成清晰连接。 雪地被铁轨和站台压出真实凹痕，旁边堆起少量被推开的积雪。 铁轨生成的速度比建筑更线性，像一条路线从远处铺向村庄。 不要让火车提前出现，必须等铁轨和站台完整生成后再出现火车。\n镜头07，火车驶入。 铁轨和站台完全成型后，画面上方远处出现一列蒸汽火车。 火车沿铁轨从画面上方驶来，方向明确，逐渐靠近站台。 车头冒出浓白蒸汽，车轮与连杆机械运动清晰，车身是深色金属与木质车厢结合的蒸汽朋克风格。 火车速度逐渐减慢，接近站台时喷出一大团蒸汽。 站台灯光亮起，信号灯从冷色转为暖色。 火车最终平稳停靠在站台旁，车轮停止转动，蒸汽向两侧扩散。 熔炉仍在村庄中心燃烧，所有建筑、围墙、铁轨、站台和火车构成完整尾帧。\n 画面结束在完整村庄与停靠火车的稳定俯视构图里。\n全片物理效果需要清晰可见：熔炉橙红热光照亮雪面、白色蒸汽上升、雪地冷暖光过渡、建筑地基从雪中浮现、木板与金属框架拼接、烟囱逐个竖起、蒸汽管道逐段延伸、窗户暖光逐个点亮、围墙分段闭合、铁轨枕木逐根落位、积雪被挤开形成边缘堆雪、火车车轮转动、蒸汽喷出并在冷空气中扩散。 光线前段以熔炉作为唯一暖色光源，周围雪原保持冷蓝色环境光。 建筑生成后，窗户、蒸汽灯、信号灯逐步加入新的暖色点光源。 村庄完成后，中央熔炉光、建筑窗光、围墙灯光和站台灯光共同形成温暖核心。 火车进站时，车头灯在雪地上扫出一道暖光，蒸汽被灯光照亮。 整体保持清晰俯视游戏质感，高细节，建筑边缘锐利，雪地纹理干净。 不要改变镜头视角和构图。 不要让雪松、岩石和远处自然地形漂移。 不要让所有建筑同时生成。 不要让围墙早于内部建筑出现。 不要让铁轨和站台早于围墙出现。 不要让火车早于铁轨和站台出现。 不要建筑互相穿模、重叠或漂浮。 不要建筑生成后又消失或位置跳动。 不要火车脱轨、穿过建筑或停在站台外。 不要画面闪烁、跳帧、抖动或中途切换视角。 不要出现人物近景。 不要出现文字、水印、界面按钮或游戏UI。\n
+```
+
+</details>
+
 <a id="faq"></a>
 ## ❓ 자주 묻는 질문
 
@@ -4318,7 +5365,7 @@ MG动画不能使用光滑贝塞尔曲线、均匀描边、纯净矢量填色、
 <details>
 <summary><b>프롬프트를 꼭 중국어로 써야 하나요?</b></summary>
 
-아니요. Wan 3.0은 중국어와 영어 프롬프트를 최대 20,000자까지 받습니다. 공식 원문은 중국어이고 영어, 번체 중국어, 한국어는 번역본이며, 복사하면 현재 사이트 언어 버전이 복사됩니다.
+아니요. Wan 3.0은 중국어와 영어 프롬프트를 최대 20,000자까지 받습니다. 공식 원문은 중국어이고 영어, 번체 중국어, 한국어, 일본어는 번역본이며, 복사하면 현재 사이트 언어 버전이 복사됩니다.
 
 </details>
 
@@ -4363,6 +5410,6 @@ Wan 3.0 Reference-to-Video에서 HTTPS URL을 reference_image_urls(최대 10개)
 <a id="license"></a>
 ## 📄 라이선스와 출처
 
-프롬프트와 예시 영상의 출처는 알리바바의 [Wan 3.0 크리에이터 핸드북](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)이며 저작권은 알리바바에 있습니다. 출처를 밝히고 참고용으로 공유합니다. 번역, 설명, 빌드 스크립트는 [CC BY 4.0](LICENSE)으로 배포합니다.
+프롬프트와 예시 영상의 출처는 알리바바의 [Wan 3.0 크리에이터 핸드북](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)과 [Model Studio 프롬프트 가이드](https://help.aliyun.com/zh/model-studio/wan3-video-generation-prompt-guide)이며 저작권은 알리바바에 있습니다. 출처를 밝히고 참고용으로 공유합니다. 번역, 설명, 빌드 스크립트는 [CC BY 4.0](LICENSE)으로 배포합니다.
 
 이 목록이 도움이 됐다면 ⭐ 를 눌러 다른 사람도 찾을 수 있게 해 주세요.

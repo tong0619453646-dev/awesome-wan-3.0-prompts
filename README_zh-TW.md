@@ -3,7 +3,7 @@
 <a href="https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-wan-3.0-prompts"><img src="assets/banner.jpg" alt="Awesome Wan 3.0 提示詞" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-59_official_cases-111111)](#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-85_official_cases-111111)](#menu)
 [![Try Wan 3.0 on APIKO](https://img.shields.io/badge/Try_Wan_3.0-on_APIKO-4F46E5)](https://apiko.app/zh-tw/models/wan3.0-text-to-video?utm_source=github&utm_medium=badge&utm_campaign=awesome-wan-3.0-prompts&utm_content=model_try)
 [![Wan 3.0 API docs](https://img.shields.io/badge/Wan_3.0-API_docs-111111)](https://apiko.app/zh-tw/docs/api-manual/video-series/wan3.0/wan3.0-overview?utm_source=github&utm_medium=badge&utm_campaign=awesome-wan-3.0-prompts&utm_content=docs)
 
@@ -11,6 +11,7 @@
 [![🇨🇳 简体中文](https://img.shields.io/badge/%F0%9F%87%A8%F0%9F%87%B3_%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-%E6%9F%A5%E7%9C%8B-4F46E5)](README_zh-CN.md)
 [![🇹🇼 繁體中文](https://img.shields.io/badge/%F0%9F%87%B9%F0%9F%87%BC_%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87-Current-111111)](README_zh-TW.md)
 [![🇰🇷 한국어](https://img.shields.io/badge/%F0%9F%87%B0%F0%9F%87%B7_%ED%95%9C%EA%B5%AD%EC%96%B4-%EB%B3%B4%EA%B8%B0-4F46E5)](README_ko.md)
+[![🇯🇵 日本語](https://img.shields.io/badge/%F0%9F%87%AF%F0%9F%87%B5_%E6%97%A5%E6%9C%AC%E8%AA%9E-%E8%A6%8B%E3%82%8B-4F46E5)](README_ja.md)
 
 </div>
 
@@ -19,14 +20,14 @@
 <a id="introduction"></a>
 ## 🌟 簡介
 
-**59 則提示詞，全部來自阿里通義萬相官方《Wan3.0 影片創作者手冊》，每則附成品影片。**
+**85 則提示詞，全部來自阿里通義萬相官方《Wan3.0 影片創作者手冊》與阿里雲官方提示詞指南，每則附成品影片。**
 
-依用途分類：從純文字生成影片，到圖片、影片、音訊參考，再到編輯與延長既有影片。找一則接近你想要的鏡頭，複製後只改需要改的部分。所有成品與原始影片都能在 GitHub 頁面上直接播放。
+依用途分類：從純文字生成影片，到圖片、影片、音訊參考，再到編輯與延長既有影片。找一則接近你想要的鏡頭，複製後只改需要改的部分。
 
 線上搜尋與篩選： [apiko.app/wan-3-0-prompts](https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-wan-3.0-prompts&utm_content=intro).
 
 > [!NOTE]
-> 繁體中文提示詞由手冊的簡體原文轉換而來，英文與韓文版本是翻譯。
+> 繁體中文提示詞由官方簡體原文轉換而來，英文、韓文與日文版本是翻譯。
 
 <a id="quick-start"></a>
 ## 🚀 快速開始
@@ -81,7 +82,7 @@ done
 <a id="menu"></a>
 ## 📑 目錄
 
-- [🎬 文生影片](#text-to-video) (17)
+- [🎬 文生影片](#text-to-video) (19)
   - [畢業袍下的沉默](#text-to-video-01)
   - [空蕩醫院的求救](#text-to-video-02)
   - [一鏡到底的爆料喜劇](#text-to-video-03)
@@ -99,7 +100,9 @@ done
   - [石窟裡的飛天與金剛](#text-to-video-15)
   - [哈瓦那街頭的巨型骰子](#text-to-video-16)
   - [夜宅裡的塗鴉怪物](#text-to-video-17)
-- [🖼️ 圖片參考](#image-reference) (15)
+  - [軟萌柯基追逐彩色毛線球](#text-to-video-18)
+  - [第一人稱樂高積木家居冒險](#text-to-video-19)
+- [🖼️ 圖片參考](#image-reference) (26)
   - [雨夜站臺的告別](#image-reference-01)
   - [五位人物的頭飾翻牌](#image-reference-02)
   - [蜻蜓式彈射的微型飛行者](#image-reference-03)
@@ -115,15 +118,33 @@ done
   - [雙女主硬切時裝大片](#image-reference-13)
   - [霓虹都市光球追逐](#image-reference-14)
   - [黑松露堅果脆的產品展示](#image-reference-15)
-- [🎥 影片參考](#video-reference) (3)
+  - [唐人街巷戰變身對決](#image-reference-16)
+  - [三幹員遊戲角色買量PV](#image-reference-17)
+  - [微縮少女與小白虎食人花逃亡](#image-reference-18)
+  - [卡通小河馬廚房洗碗歌舞](#image-reference-19)
+  - [古典油畫木馬線控穿越](#image-reference-20)
+  - [東方仙俠山水線控穿越](#image-reference-21)
+  - [廢廠近身纏鬥無縫循環格鬥](#image-reference-22)
+  - [仙俠洞府傳信對話短劇](#image-reference-23)
+  - [主體角色結合內容生成影片](#image-reference-24)
+  - [叢林樹屋四次升級一鏡到底](#image-reference-25)
+  - [翠綠光粒匯聚Logo啟動動效](#image-reference-26)
+- [🎥 影片參考](#video-reference) (10)
   - [滑板動作，換上新人物](#video-reference-01)
   - [天台咖啡，借用參考運鏡](#video-reference-02)
   - [能量特效套到人物身上](#video-reference-03)
+  - [純白白模寫實化重算圖](#video-reference-04)
+  - [雨夜窗邊電話音色口型驅動](#video-reference-05)
+  - [賽博唐人街動作復刻雙姝對戰](#video-reference-06)
+  - [吹風機內部拆解動態圖形](#video-reference-07)
+  - [MG風格LOGO生長動畫複刻](#video-reference-08)
+  - [好萊塢歌舞大片群舞動作複刻](#video-reference-09)
+  - [純白無影棚手機質感舞蹈複刻](#video-reference-10)
 - [🎵 音訊參考](#audio-reference) (3)
   - [健身房裡的約練對話](#audio-reference-01)
   - [按音訊節拍跳偶像舞](#audio-reference-02)
   - [窗邊打電話的男人](#audio-reference-03)
-- [✂️ 影片編輯](#video-edit) (15)
+- [✂️ 影片編輯](#video-edit) (18)
   - [泳池雜物清除](#video-edit-01)
   - [木桌上添一隻花瓶](#video-edit-02)
   - [去掉左側的男人](#video-edit-03)
@@ -139,26 +160,32 @@ done
   - [臺詞改成英文](#video-edit-13)
   - [參考帽子與牛仔襯衫換裝](#video-edit-14)
   - [男人拿起吉他演奏](#video-edit-15)
+  - [滑板人物與服裝替換](#video-edit-16)
+  - [影片轉黏土動畫風格](#video-edit-17)
+  - [劇情重塑：男子拿起吉他演奏](#video-edit-18)
 - [⏩ 影片延長](#video-extend) (3)
   - [茶館裡的貨期談判](#video-extend-01)
   - [舞廳裡的華爾茲邀約](#video-extend-02)
   - [雪林小徑的回眸笑](#video-extend-03)
-- [🎞️ 首尾幀](#first-last-frame) (3)
+- [🎞️ 首尾幀](#first-last-frame) (6)
   - [水墨竹林裡的刀客](#first-last-frame-01)
   - [草帽女子的回憶](#first-last-frame-02)
   - [西湖水神西子](#first-last-frame-03)
+  - [水墨竹林刀客決鬥](#first-last-frame-04)
+  - [35mm底片玫瑰花園與雨夜車窗](#first-last-frame-05)
+  - [冰雪蒸氣龐克村莊建造動畫](#first-last-frame-06)
 - [❓ 常見問題](#faq)
 - [🔗 相關連結](#related)
 
 <a id="text-to-video"></a>
 ## 🎬 文生影片
 
-> 只靠文字寫出整支影片，最長 30 秒，可含多個鏡頭。 · 17 則
+> 只靠文字寫出整支影片，最長 30 秒，可含多個鏡頭。 · 19 則
 
 <a id="text-to-video-01"></a>
 ### 1. 畢業袍下的沉默
 
-`wan3.0-text-to-video` · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=text-to-video-01#text-to-video-01)** · [手冊原文](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-text-to-video` · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=text-to-video-01#text-to-video-01)** · [官方原文](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 單人近景帶手持呼吸感，視線從鏡頭轉向手中，靠自然光塑造質感
 
@@ -176,7 +203,7 @@ done
 <a id="text-to-video-02"></a>
 ### 2. 空蕩醫院的求救
 
-`wan3.0-text-to-video` · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=text-to-video-02#text-to-video-02)** · [手冊原文](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-text-to-video` · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=text-to-video-02#text-to-video-02)** · [官方原文](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 攝影機後退跟拍，腳步與呼喊音效加強緊張，淡綠冷調壓住畫面
 
@@ -194,7 +221,7 @@ done
 <a id="text-to-video-03"></a>
 ### 3. 一鏡到底的爆料喜劇
 
-`wan3.0-text-to-video` · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=text-to-video-03#text-to-video-03)** · [手冊原文](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-text-to-video` · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=text-to-video-03#text-to-video-03)** · [官方原文](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 一鏡到底快速搖鏡切換導演與藝人，表情反轉配合臺詞節奏
 
@@ -216,7 +243,7 @@ done
 <a id="text-to-video-04"></a>
 ### 4. 購物車衝進廣告牌
 
-`wan3.0-text-to-video` · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=text-to-video-04#text-to-video-04)** · [手冊原文](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-text-to-video` · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=text-to-video-04#text-to-video-04)** · [官方原文](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 四段時間軸連續推進，少年乘購物車衝入廣告牌的平面世界
 
@@ -248,7 +275,7 @@ done
 <a id="text-to-video-05"></a>
 ### 5. 骨骼戰兵與花
 
-`wan3.0-text-to-video` · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=text-to-video-05#text-to-video-05)** · [手冊原文](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-text-to-video` · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=text-to-video-05#text-to-video-05)** · [官方原文](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 七段時間軸講述骨骼戰兵違抗指令、護住一朵花的逃亡過程
 
@@ -421,7 +448,7 @@ GERMINATION COMPLETE
 <a id="text-to-video-06"></a>
 ### 6. 暴雨海面的巨獸
 
-`wan3.0-text-to-video` · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=text-to-video-06#text-to-video-06)** · [手冊原文](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-text-to-video` · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=text-to-video-06#text-to-video-06)** · [官方原文](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 十個分鏡講述暴雨中漁船遇險，巨獸破浪而出的過程
 
@@ -450,7 +477,7 @@ GERMINATION COMPLETE
 <a id="text-to-video-07"></a>
 ### 7. 女牛仔給馬加油
 
-`wan3.0-text-to-video` · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=text-to-video-07#text-to-video-07)** · [手冊原文](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-text-to-video` · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=text-to-video-07#text-to-video-07)** · [官方原文](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 固定中景與突然的極端特寫對照，油槍噴出青草製造荒誕反差
 
@@ -504,7 +531,7 @@ GERMINATION COMPLETE
 <a id="text-to-video-08"></a>
 ### 8. 湖心發光的巨型植物
 
-`wan3.0-text-to-video` · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=text-to-video-08#text-to-video-08)** · [手冊原文](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-text-to-video` · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=text-to-video-08#text-to-video-08)** · [官方原文](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 四鏡頭從謹慎靠近到驚歎凝視，湖面波紋與發光透明植物層層推進
 
@@ -522,7 +549,7 @@ GERMINATION COMPLETE
 <a id="text-to-video-09"></a>
 ### 9. 懸崖邊的白裙少女
 
-`wan3.0-text-to-video` · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=text-to-video-09#text-to-video-09)** · [手冊原文](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-text-to-video` · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=text-to-video-09#text-to-video-09)** · [官方原文](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 逆光漸變天空配合慢鏡頭，少女躍下時裙襬綻放如花
 
@@ -542,7 +569,7 @@ GERMINATION COMPLETE
 <a id="text-to-video-10"></a>
 ### 10. 拳擊場上的疲憊出拳
 
-`wan3.0-text-to-video` · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=text-to-video-10#text-to-video-10)** · [手冊原文](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-text-to-video` · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=text-to-video-10#text-to-video-10)** · [官方原文](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 沙袋連續受擊回彈，汗水與痛苦表情暗示運動員正陷入困境
 
@@ -560,7 +587,7 @@ GERMINATION COMPLETE
 <a id="text-to-video-11"></a>
 ### 11. 虛空前的冷笑
 
-`wan3.0-text-to-video` · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=text-to-video-11#text-to-video-11)** · [手冊原文](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-text-to-video` · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=text-to-video-11#text-to-video-11)** · [官方原文](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 單鏡頭緩推上搖，人物以英文獨白，掌心星雲爆裂消散
 
@@ -582,7 +609,7 @@ GERMINATION COMPLETE
 <a id="text-to-video-12"></a>
 ### 12. 飛碟帶走的奶牛
 
-`wan3.0-text-to-video` · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=text-to-video-12#text-to-video-12)** · [手冊原文](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-text-to-video` · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=text-to-video-12#text-to-video-12)** · [官方原文](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 冷色油畫質感的農場畫面，飛碟綠色光柱吸走奶牛，二樓男孩目睹全程
 
@@ -600,7 +627,7 @@ GERMINATION COMPLETE
 <a id="text-to-video-13"></a>
 ### 13. 黑白棚拍的五人舞段
 
-`wan3.0-text-to-video` · 25 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=text-to-video-13#text-to-video-13)** · [手冊原文](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-text-to-video` · 25 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=text-to-video-13#text-to-video-13)** · [官方原文](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 黑白硬光影棚中五人定格式站位，隨鼓點與人音效卡點，鏡頭在廣角與升格特寫間切換
 
@@ -618,7 +645,7 @@ MV概念風的五人韓國女團硬核大片舞段，純黑與純白無縫影棚
 <a id="text-to-video-14"></a>
 ### 14. 毛絨宇宙逃亡記
 
-`wan3.0-text-to-video` · 20 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=text-to-video-14#text-to-video-14)** · [手冊原文](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-text-to-video` · 20 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=text-to-video-14#text-to-video-14)** · [官方原文](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 三隻毛絨動物駕駛毛絨飛船，穿過紐扣小行星帶逃離巨鯨，共八段時間軸
 
@@ -714,7 +741,7 @@ MV概念風的五人韓國女團硬核大片舞段，純黑與純白無縫影棚
 <a id="text-to-video-15"></a>
 ### 15. 石窟裡的飛天與金剛
 
-`wan3.0-text-to-video` · 18 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=text-to-video-15#text-to-video-15)** · [手冊原文](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-text-to-video` · 18 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=text-to-video-15#text-to-video-15)** · [官方原文](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 一鏡到底的敦煌風對決，飛天與金剛在暖金光柱中交手，分四段推進
 
@@ -740,7 +767,7 @@ MV概念風的五人韓國女團硬核大片舞段，純黑與純白無縫影棚
 <a id="text-to-video-16"></a>
 ### 16. 哈瓦那街頭的巨型骰子
 
-`wan3.0-text-to-video` · 25 秒 · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=text-to-video-16#text-to-video-16)** · [手冊原文](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-text-to-video` · 25 秒 · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=text-to-video-16#text-to-video-16)** · [官方原文](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 25秒豎屏時裝片：黑白街道漸次上色，主角踢動大骰子，魚眼群舞后以手繪黃線收束
 
@@ -1077,7 +1104,7 @@ summer fashion film in colorful Havana streets, Caribbean old town editorial, yo
 <a id="text-to-video-17"></a>
 ### 17. 夜宅裡的塗鴉怪物
 
-`wan3.0-text-to-video` · 15 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=text-to-video-17#text-to-video-17)** · [手冊原文](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-text-to-video` · 15 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=text-to-video-17#text-to-video-17)** · [官方原文](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 第一人稱夜間室內實拍中，粗糙蠟筆塗鴉依次出現：星星、蝴蝶、章魚與漢堡怪
 
@@ -1218,15 +1245,68 @@ POV鏡頭與真實手持抖動
 MG動畫不能使用光滑貝塞爾曲線、均勻描邊、純淨向量填色、漸變塑膠、3D厚度、鏡面高光、柔軟投影、高畫質商業卡通或表情包風格。不要讓蝴蝶和章魚變得過大、過度精緻、始終面對鏡頭。不要人物面部、字幕、Logo、水印、閃白轉場或普通硬切。
 ```
 
+<a id="text-to-video-18"></a>
+### 18. 軟萌柯基追逐彩色毛線球
+
+`wan3.0-text-to-video` · 15 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=text-to-video-18#text-to-video-18)** · [官方原文](https://help.aliyun.com/zh/model-studio/wan3-video-generation-prompt-guide)
+
+15秒皮克斯風3D萌寵短片，短腿柯基追逐調皮毛線球從興奮到委屈崩潰
+
+<table>
+<tr><th>成品</th></tr>
+<tr><td align="center"><a href="https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=text-to-video-18#text-to-video-18"><img src="https://media.apiko.app/prompts/wan-3-0/text-to-video-18-out.webp" width="640" alt="軟萌柯基追逐彩色毛線球"></a></td></tr>
+</table>
+
+**提示詞:**
+
+```text
+【風格/光影/氛圍】3D皮克斯/迪士尼動畫電影質感，超寫實毛絨材質算圖，蓬鬆柔軟的毛髮細節，柔和暖調主光+輕微側逆光，細膩高光與陰影過渡，乾淨通透的畫面，極簡黑背景突出主體，高飽和度暖色調，治癒溫馨氛圍，搞笑反差萌，可愛軟萌的角色表情，情緒遞進自然，8K超清，電影級細節，卡通算圖，《寵物當家》《動物方城市》風格，無文字浮水印，純畫面
+【00:00-00:02 中近景】短腿柯基蹲坐在木質地板上，屁股圓滾滾，尾巴瘋狂搖擺，咧嘴開心，滿臉興奮期待，緊盯前方滾動的彩色毛線球，暖光打在牠蓬鬆的橙白毛髮上，絨毛邊緣有柔和的高光。
+【00:02-00:04 特寫】柯基嘴巴湊近想要叼住毛線球，球突然轉向滑開，柯基歪頭瞇眼，滿臉不解疑惑，黑亮的眼睛裡映出毛線球的影子，光影在毛線球表面形成柔和的反光。
+【00:04-00:07 快剪】柯基反覆撲咬、扒拉接連失敗，毛線球滾來滾去不停躲閃，柯基從疑惑變得焦躁惱火，尾巴從搖擺變成僵硬地晃，暖調光影隨撲咬動作輕微晃動，強化搞笑節奏
+【00:07-00:10 節奏加快】柯基踮腳猛撲、來回追擊，小短腿跑起來一顛一顛，屁股跟著晃動，毛線球彈性十足不斷變向誇張逃脫，光影勾勒出柯基圓滾滾的身體輪廓。
+【00:10-00:12 慢動作】柯基前爪穩穩按住毛線球，轉瞬球體掙脫溜走，柯基撲空，趴在地上，腦袋耷拉在爪子上，滿臉挫敗失望，慢鏡頭下毛髮的蓬鬆質感和光影的柔化效果更顯溫馨。
+【00:12-00:15 高潮】柯基原地蹦跳扒地，毛線球彈起糊在牠臉上再滑落，柯基先是一臉呆滯震驚，眼睛瞪得大大的，隨即垮下臉，耳朵耷拉下來，最終崩潰定格暖調高光打在牠委屈的小臉上，搞笑又治癒。
+
+```
+
+<a id="text-to-video-19"></a>
+### 19. 第一人稱樂高積木家居冒險
+
+`wan3.0-text-to-video` · 15 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=text-to-video-19#text-to-video-19)** · [官方原文](https://help.aliyun.com/zh/model-studio/wan3-video-generation-prompt-guide)
+
+15秒第一人稱樂高視角一鏡穿梭巨型家居，無配樂純高保真環境音
+
+<table>
+<tr><th>成品</th></tr>
+<tr><td align="center"><a href="https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=text-to-video-19#text-to-video-19"><img src="https://media.apiko.app/prompts/wan-3-0/text-to-video-19-out.webp" width="640" alt="第一人稱樂高積木家居冒險"></a></td></tr>
+</table>
+
+**提示詞:**
+
+```text
+核心：電影級超寫實，第一人稱樂高積木視角，一鏡到底絲滑穿梭，硬核冒險、冷峻質感，無臺詞無 BGM，僅高保真環境音，15 秒全程高速驚險避險，放大樂高塑膠質感與尺度反差。
+畫面：樂高積木視角闖入巨型人類家居場景，地板 = 荒野、桌面 = 荒原、書本 = 山崖、水杯 = 摩天塔、鍵盤 = 機械群，手掌 / 腳步帶來強壓迫感，無卡通感，貼合家居邏輯。
+分鏡（15 秒）
+0-2s：微縮低空視角，從地板 / 桌面邊緣彈射衝出，貼地狂飆，超廣角強化尺度反差，快速代入微型冒險。
+2-5s：高速穿越，擦過樂高零件、書本、筆、鍵盤、水杯，躲避手掌陰影，貼地 / 俯衝 / 鑽縫，極限避障。
+5-8s：高風險穿梭，滑向沙發、穿椅腿、衝書頁斷崖、躲水杯 / 人類腳步，節奏加快，險境拉滿。
+8-11s：闖入人類活動區，躲避打字、翻書、飲水動作，鍵盤轟鳴、翻書如狂風，極限避險穿梭。
+11-13s：衝出險境，進入樂高半成品 / 零件區，氛圍短暫舒緩，明確樂高視角。
+13-15s：急速拉升定格樂高成品，背景留巨型家居殘影，收尾犀利有記憶點。
+音效：無 BGM，開場風切 / 塑膠摩擦聲；中段鍵盤 / 紙張 / 腳步 / 震動聲；後半段塑膠卡扣 / 微弱風聲，放大尺度反差。
+
+```
+
 <a id="image-reference"></a>
 ## 🖼️ 圖片參考
 
-> 最多十張圖，在提示詞裡稱為「圖1」「圖2」，讓人物、商品或風格保持一致。 · 15 則
+> 最多十張圖，在提示詞裡稱為「圖1」「圖2」，讓人物、商品或風格保持一致。 · 26 則
 
 <a id="image-reference-01"></a>
-### 18. 雨夜站臺的告別
+### 20. 雨夜站臺的告別
 
-`wan3.0-reference-video` · 20 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-01#image-reference-01)** · [手冊原文](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-reference-video` · 20 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-01#image-reference-01)** · [官方原文](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 參考一張分鏡圖，六個鏡頭串起雨夜站臺上的離別，以紙條和車燈收尾
 
@@ -1242,9 +1322,9 @@ MG動畫不能使用光滑貝塞爾曲線、均勻描邊、純淨向量填色、
 ```
 
 <a id="image-reference-02"></a>
-### 19. 五位人物的頭飾翻牌
+### 21. 五位人物的頭飾翻牌
 
-`wan3.0-reference-video` · 10 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-02#image-reference-02)** · [手冊原文](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-reference-video` · 10 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-02#image-reference-02)** · [官方原文](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 五張人物參考圖在固定畫面中如卡牌翻轉，逐一停留展示國風頭飾細節
 
@@ -1318,9 +1398,9 @@ MG動畫不能使用光滑貝塞爾曲線、均勻描邊、純淨向量填色、
 ```
 
 <a id="image-reference-03"></a>
-### 20. 蜻蜓式彈射的微型飛行者
+### 22. 蜻蜓式彈射的微型飛行者
 
-`wan3.0-reference-video` · 10 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-03#image-reference-03)** · [手冊原文](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-reference-video` · 10 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-03#image-reference-03)** · [官方原文](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 單鏡頭玩具房追逐，小精靈以蜻蜓式懸停、彈射、急停穿越房間直至水下
 
@@ -1549,9 +1629,9 @@ MG動畫不能使用光滑貝塞爾曲線、均勻描邊、純淨向量填色、
 ```
 
 <a id="image-reference-04"></a>
-### 21. 兩隻貓的對稱荒誕冒險
+### 23. 兩隻貓的對稱荒誕冒險
 
-`wan3.0-reference-video` · 20 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-04#image-reference-04)** · [手冊原文](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-reference-video` · 20 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-04#image-reference-04)** · [官方原文](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 兩隻貓依次穿過酒店長廊、洗衣機、傳送帶與電話亭，對稱構圖逐段推進荒誕劇情
 
@@ -1581,9 +1661,9 @@ MG動畫不能使用光滑貝塞爾曲線、均勻描邊、純淨向量填色、
 ```
 
 <a id="image-reference-05"></a>
-### 22. 蘆葦灘上的雙人對決
+### 24. 蘆葦灘上的雙人對決
 
-`wan3.0-reference-video` · 16 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-05#image-reference-05)** · [手冊原文](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-reference-video` · 16 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-05#image-reference-05)** · [官方原文](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 兩張角色卡與湖畔蘆葦場景，對白後徒手近戰，全片慢鏡僅兩次
 
@@ -1636,9 +1716,9 @@ MG動畫不能使用光滑貝塞爾曲線、均勻描邊、純淨向量填色、
 ```
 
 <a id="image-reference-06"></a>
-### 23. 從紙張到介面的釋出動效
+### 25. 從紙張到介面的釋出動效
 
-`wan3.0-reference-video` · 9 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-06#image-reference-06)** · [手冊原文](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-reference-video` · 9 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-06#image-reference-06)** · [官方原文](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 五張參考圖依次分鏡，彩紙遮罩翻出介面面板與卡片，9秒完成釋出
 
@@ -1661,9 +1741,9 @@ MG動畫不能使用光滑貝塞爾曲線、均勻描邊、純淨向量填色、
 ```
 
 <a id="image-reference-07"></a>
-### 24. 唇釉模特試色影片
+### 26. 唇釉模特試色影片
 
-`wan3.0-reference-video` · 15 秒 · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-07#image-reference-07)** · [手冊原文](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-reference-video` · 15 秒 · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-07#image-reference-07)** · [官方原文](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 僅憑一張唇釉產品圖，生成15秒豎屏模特試色，突出唇色效果
 
@@ -1679,9 +1759,9 @@ MG動畫不能使用光滑貝塞爾曲線、均勻描邊、純淨向量填色、
 ```
 
 <a id="image-reference-08"></a>
-### 25. 打烊後的善意
+### 27. 打烊後的善意
 
-`wan3.0-reference-video` · 20 秒 · 4:3 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-08#image-reference-08)** · [手冊原文](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-reference-video` · 20 秒 · 4:3 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-08#image-reference-08)** · [官方原文](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 單張參考圖驅動賽璐珞風場景，拉麵店老闆聽見貓叫開門，蹲下身來
 
@@ -1700,9 +1780,9 @@ MG動畫不能使用光滑貝塞爾曲線、均勻描邊、純淨向量填色、
 ```
 
 <a id="image-reference-09"></a>
-### 26. 黏土小狐狸的蘋果之旅
+### 28. 黏土小狐狸的蘋果之旅
 
-`wan3.0-reference-video` · 15 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-09#image-reference-09)** · [手冊原文](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-reference-video` · 15 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-09#image-reference-09)** · [官方原文](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 黏土質感小狐狸穿過微縮小鎮，拿起蘋果邊跑邊啃，夕陽下收尾
 
@@ -1718,9 +1798,9 @@ MG動畫不能使用光滑貝塞爾曲線、均勻描邊、純淨向量填色、
 ```
 
 <a id="image-reference-10"></a>
-### 27. 蕾絲襯衫的午後咖啡館
+### 29. 蕾絲襯衫的午後咖啡館
 
-`wan3.0-reference-video` · 8 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-10#image-reference-10)** · [手冊原文](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-reference-video` · 8 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-10#image-reference-10)** · [官方原文](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 兩張參考圖驅動，女孩在復古咖啡館門前依次展示蕾絲襯衫細節，午後柔光
 
@@ -1736,9 +1816,9 @@ MG動畫不能使用光滑貝塞爾曲線、均勻描邊、純淨向量填色、
 ```
 
 <a id="image-reference-11"></a>
-### 28. 通向魔法街巷的門
+### 30. 通向魔法街巷的門
 
-`wan3.0-reference-video` · 15 秒 · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-11#image-reference-11)** · [手冊原文](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-reference-video` · 15 秒 · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-11#image-reference-11)** · [官方原文](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 三段連續鏡頭：小孩在公寓玄關開門，踏入溼潤哥特窄巷，全程無硬切
 
@@ -1758,9 +1838,9 @@ MG動畫不能使用光滑貝塞爾曲線、均勻描邊、純淨向量填色、
 ```
 
 <a id="image-reference-12"></a>
-### 29. 三位角色的遊戲PV
+### 31. 三位角色的遊戲PV
 
-`wan3.0-reference-video` · 15 秒 · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-12#image-reference-12)** · [手冊原文](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-reference-video` · 15 秒 · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-12#image-reference-12)** · [官方原文](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 三張角色立繪驅動15秒買量PV，三段節奏展示技能，結尾三元素粒子交匯
 
@@ -1812,9 +1892,9 @@ MG動畫不能使用光滑貝塞爾曲線、均勻描邊、純淨向量填色、
 ```
 
 <a id="image-reference-13"></a>
-### 30. 雙女主硬切時裝大片
+### 32. 雙女主硬切時裝大片
 
-`wan3.0-reference-video` · 15 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-13#image-reference-13)** · [手冊原文](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-reference-video` · 15 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-13#image-reference-13)** · [官方原文](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 兩位女主在純白空間中硬切交錯，慢動作擦肩與背靠背定格，結尾緩慢拉遠
 
@@ -1843,9 +1923,9 @@ MG動畫不能使用光滑貝塞爾曲線、均勻描邊、純淨向量填色、
 ```
 
 <a id="image-reference-14"></a>
-### 31. 霓虹都市光球追逐
+### 33. 霓虹都市光球追逐
 
-`wan3.0-reference-video` · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-14#image-reference-14)** · [手冊原文](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-reference-video` · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-14#image-reference-14)** · [官方原文](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 兩名武術高手爭奪一顆光球，穿梭街區、人群與車流，結尾借公交車遮擋脫身
 
@@ -1897,9 +1977,9 @@ MG動畫不能使用光滑貝塞爾曲線、均勻描邊、純淨向量填色、
 ```
 
 <a id="image-reference-15"></a>
-### 32. 黑松露堅果脆的產品展示
+### 34. 黑松露堅果脆的產品展示
 
-`wan3.0-reference-video` · 15 秒 · 2:3 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-15#image-reference-15)** · [手冊原文](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-reference-video` · 15 秒 · 2:3 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-15#image-reference-15)** · [官方原文](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 兩張參考圖驅動電商展示：從遠景推至包裝特寫，再翻到背面看配料表
 
@@ -1914,15 +1994,449 @@ MG動畫不能使用光滑貝塞爾曲線、均勻描邊、純淨向量填色、
 鏡頭1：遠景，廚房木桌場景中 圖1 的脆研社黑松露海鹽混合堅果脆包裝居中陳列，旁邊散落幾顆巴旦木、腰果、核桃仁和黑松露薄片作為氛圍道具，鏡頭緩推靠近；鏡頭2：特寫，包裝正面佔滿畫面，清晰展示頂部燙金麥穗堅果圓形徽章Logo、"脆研社"燙金書法字、"黑松露海鹽混合堅果脆"品名、三枚膠囊標籤"精選6種進口堅果""0反式脂肪酸""非油炸·低溫輕烘焙"及深森林綠底色燙金配色，文字銳利可辨；鏡頭3：一隻手從上方拿起包裝翻轉至 圖2 的背面，展示密排的配料表、營養成分表格、生產商資訊及底部條形碼，奶白色小字在深綠底色上清晰可讀，隨後翻回正面；全程產品包裝的燙金Logo、文字、深森林綠配色與印刷花紋保持高度統一不變形。電商產品展示風格，暖調生活感
 ```
 
+<a id="image-reference-16"></a>
+### 35. 唐人街巷戰變身對決
+
+`wan3.0-reference-video` · 28 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-16#image-reference-16)** · [官方原文](https://help.aliyun.com/zh/model-studio/wan3-video-generation-prompt-guide)
+
+25秒8鏡頭港風奇幻動作戲，旗袍女子化虎擊敗變色龍混混
+
+<table>
+<tr><th>圖1</th><th>圖2</th><th>圖3</th><th>圖4</th><th>圖5</th><th>圖6</th><th>圖7</th><th>成品</th></tr>
+<tr><td align="center"><img src="https://media.apiko.app/prompts/wan-3-0/image-reference-16-in-img1.webp" width="150" alt="圖1"></td><td align="center"><img src="https://media.apiko.app/prompts/wan-3-0/image-reference-16-in-img2.webp" width="150" alt="圖2"></td><td align="center"><img src="https://media.apiko.app/prompts/wan-3-0/image-reference-16-in-img3.webp" width="150" alt="圖3"></td><td align="center"><img src="https://media.apiko.app/prompts/wan-3-0/image-reference-16-in-img4.webp" width="150" alt="圖4"></td><td align="center"><img src="https://media.apiko.app/prompts/wan-3-0/image-reference-16-in-img5.webp" width="150" alt="圖5"></td><td align="center"><img src="https://media.apiko.app/prompts/wan-3-0/image-reference-16-in-img6.webp" width="150" alt="圖6"></td><td align="center"><img src="https://media.apiko.app/prompts/wan-3-0/image-reference-16-in-img7.webp" width="150" alt="圖7"></td><td align="center"><a href="https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-16#image-reference-16"><img src="https://media.apiko.app/prompts/wan-3-0/image-reference-16-out.webp" width="360" alt="唐人街巷戰變身對決"></a></td></tr>
+</table>
+
+**提示詞:**
+
+```text
+都市奇幻功夫動作片場景，傍晚時分的唐人街小巷。港味寫實電影風格，高飽和暖黃燈籠光配霓虹招牌的紅綠點綴，高對比，輕微底片顆粒，真實攝影質感，情緒由輕快轉為緊張、再落回溫暖。全片二十五秒，八個鏡頭，節奏為輕快鋪陳、突發衝突、短促爆發、溫暖收尾。整體表演與打鬥必須真實有重量感，像真實大製作的港片動作場面，不要遊戲 CG 感，不要 MV 式炫技，不要英雄式誇張慢動作亮相。
+主體鎖定：小女孩圖6、棒棒糖圖7、小流氓圖4、變色龍人圖5、旗袍姑娘圖2、老虎人圖3、唐人街小巷圖1。
+場景位於唐人街小巷圖1，巷道狹窄，兩側掛中文直式招牌與鐵窗花，頭頂橫拉紅燈籠與曬衣繩，牆根堆紙箱塑膠籃，地面濕潤有積水反光。小女孩約六歲，粉色連身裙、兩條小辮，手舉彩色棒棒糖。小流氓瘦高青年，綠色短髮、花襯衫、紅色短褲，走路帶痞氣。旗袍姑娘二十餘歲，深藍色暗紋旗袍，身形挺拔神情沉靜。巷子深處光線漸暗，巷口方向透進傍晚橙金色天光。
+鏡頭 01，全景建立跟拍。24mm 廣角低機位貼近地面，攝影機在小女孩身後緩慢推軌。小女孩邊走邊舔棒棒糖，腳步輕快，頭頂紅燈籠在風裡輕搖，曬衣繩衣物飄動。底層是遠處主街市聲、炒鍋聲、粵語人聲與自行車鈴，被巷子隔得發悶。
+鏡頭 02，中景巷深現身。50mm 靜止機位，構圖略帶荷蘭角製造不安。小流氓從陰影裡走出，先是逆光剪影，走近兩步露出臉，嘴角壞笑視線鎖在棒棒糖上。小流氓：「糖，給我。」市聲壓低，只剩他的腳步和拖鞋擦地聲。
+鏡頭 03，近景反應鏡頭。85mm 長焦淺景深，背景虛化成燈籠光斑。小女孩停下把棒棒糖往懷裡收，往後退半步，表情是錯愕與警惕，不要驚恐哭喊。
+鏡頭 04，旗袍姑娘出場。框中框構圖，攝影機從側面拱形門洞向巷內拍。旗袍姑娘從畫面側方走進，步子不快旗袍下襬輕擺，停在小女孩身前半步把孩子擋在身後。旗袍姑娘：「不許欺負小孩。」動作要像隨手插進來的日常，不要慢動作亮相、不要擺造型。
+鏡頭 05，一腳踢牆。手持跟拍快速甩鏡允許短暫動態模糊。姑娘一腳正踢小流氓胸口，旗袍開衩處被腿風揚起。攝影機隨小流氓被踢飛方向甩鏡跟隨，他重重撞上磚牆，牆灰剝落，紙箱嘩啦塌下，頭頂燈籠劇烈搖晃。小女孩驚得後退，棒棒糖脫手落地滾了兩圈。
+鏡頭 06，變身與舌擊。近景特寫小流氓的臉，皮膚自頸部向上泛起一層波紋，顏色由膚色轉為墨綠與青灰，眼球分別向兩側轉動，瞳孔豎裂，變成變色龍人圖5。攝影機極速推進。他張口一條極長的舌頭猛地彈出直射旗袍姑娘。變身過程要是清晰可見的逐層皮膚變色波紋，不要糊成一團光斑。
+鏡頭 07，變身與纏鬥。姑娘側身避過舌頭，舌尖擦過耳側牆面磚屑飛散。她低吼一聲，橙黑虎紋自頸側與手背浮現，指甲變利爪，眼瞳轉為琥珀色，變成老虎人圖3。攝影機沿兩人緩慢環繞保持手持呼吸抖動，兩人在狹窄巷內快速交手，爪影與舌鞭在燈籠光下交錯，招式短促實在。曬衣繩被扯斷衣物飄落，一隻燈籠被打碎火光濺地。
+鏡頭 08，一掌打飛與收尾。極低角度仰拍。老虎人一掌拍在變色龍人胸口，掌風激起一圈可見氣浪與塵土，變色龍人向後倒飛出去撞進巷尾陰影裡不見蹤影。老虎人收勢站定，虎紋與利爪緩緩褪去恢復旗袍姑娘的模樣。她轉身蹲下拾起地上的棒棒糖，吹了吹遞還給小女孩。小女孩笑起來接過糖牽住她的手。攝影機緩慢拉遠並輕微升高，兩人背影沿小巷走向巷口暖光，紅燈籠在頭頂重新安靜地搖晃。
+全片物理效果需清晰可見：裙襬與旗袍下襬隨動作擺動、棒棒糖糖紙反光、紅燈籠搖晃與碎裂、曬衣繩衣物飄落、巷內蒸氣與浮塵、牆灰剝落、紙箱塌落、傳單紙片被氣浪掀飛、變色龍人皮膚變色波紋與舌面濕潤反光、老虎人虎紋浮現與頸側毛髮豎起、掌風氣浪與地面塵土揚起、濕地面上的霓虹倒影。光線以頭頂紅燈籠與兩側招牌作實景光源，巷口傍晚天光作逆光輪廓，招牌霓虹的紅綠光斑點綴在濕牆與地面積水上，硬光與暖光混合，高飽和高對比。打鬥段落可讓燈籠碎裂造成短暫光線跳變，但不要頻閃。
+不要小女孩受傷、流血或過度驚恐哭喊；不要血腥殘暴打鬥細節；不要畫面閃爍抖動跳影格或中途自行插入剪輯點；不要人臉扭曲變形或身分漂移；不要變身過程糊成一團光斑；不要變色龍人舌頭斷裂沾黏或形變失控；不要老虎人變成全身四足獸形，須保持人形加虎化特徵；不要多餘手指與肢體錯位；不要文字與浮水印。
+
+```
+
+<a id="image-reference-17"></a>
+### 36. 三幹員遊戲角色買量PV
+
+`wan3.0-reference-video` · 15 秒 · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-17#image-reference-17)** · [官方原文](https://help.aliyun.com/zh/model-studio/wan3-video-generation-prompt-guide)
+
+15秒三幹員角色PV，涵蓋登場特寫、元素技能連切與口型臺詞群像
+
+<table>
+<tr><th>圖1</th><th>圖2</th><th>圖3</th><th>成品</th></tr>
+<tr><td align="center"><img src="https://media.apiko.app/prompts/wan-3-0/image-reference-17-in-img1.webp" width="220" alt="圖1"></td><td align="center"><img src="https://media.apiko.app/prompts/wan-3-0/image-reference-17-in-img2.webp" width="220" alt="圖2"></td><td align="center"><img src="https://media.apiko.app/prompts/wan-3-0/image-reference-17-in-img3.webp" width="220" alt="圖3"></td><td align="center"><a href="https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-17#image-reference-17"><img src="https://media.apiko.app/prompts/wan-3-0/image-reference-17-out.webp" width="360" alt="三幹員遊戲角色買量PV"></a></td></tr>
+</table>
+
+**提示詞:**
+
+```text
+【影片類型】遊戲買量角色 PV 展示影片
+【影片時長】15 秒
+【參考素材】三張幹員角色立繪圖：赤狐雙槍槍手·緋狩圖1、人類煉金學者·紫珞圖2、虎紋獸人法師·霆岳圖3
+【鏡頭結構】
+第 1 段（0-3 秒）：三人依序登場特寫鏡頭，從暗影中顯現，專屬元素粒子環繞（緋狩圖1狐火幻焰、霆岳圖3雷雕術法、紫珞圖2煉金精華），鏡頭緩緩推進聚焦面部，表情展現角色特質（緋狩圖1機敏回眸、霆岳圖3沉穩凝視、紫珞圖2知性微笑）
+第 2 段（3-10 秒）：技能展示動態鏡頭，快速轉場切換
+- 緋狩圖1：側身低伏、雙手燧發長槍連射，薄荷金色狐火自槍口迸發凝成三道狐影分身穿梭突襲，槍鳴音效 + 狐火粒子特效
+- 霆岳圖3：斜舉魔法長杖引金雕振翅騰空，墨綠古銅色雷霆自杖端爆發席捲震懾敵方，雷鳴音效 + 雷光粒子特效
+- 紫珞圖2：單手高舉黃銅天平、指尖湧出紫羅蘭色精華液流，凝成流形複製體環繞，精華湧動音效 + 紫光透明粒子特效
+鏡頭跟隨元素軌跡搖動，角色動作姿勢動態展現，表情專注戰鬥狀態
+第 3 段（10-15 秒）：三人並肩站立群像鏡頭，從全景緩慢拉近至中景，三人專屬元素在身後交會融合（狐火 + 雷雕 + 精華混合粒子雲），色調漸變（薄荷金 + 墨綠古銅 + 紫羅蘭），三人各自展現角色特質表情，三人名稱依序閃現
+【表情與臺詞】
+- 緋狩圖1：機敏回眸，略帶鋒銳，眼神輕佻而篤定，臺詞「扳機之下，無人能逃」口型同步
+- 霆岳圖3：沉穩凝視，略帶威嚴，眼神銳利如鷹，臺詞「蒼鷹所至，即是雷霆」口型同步
+- 紫珞圖2：知性微笑，略帶神秘，眼神親切沉靜，臺詞「萬物皆可等價，包括命運」口型同步
+【視覺風格】暗色調 + 高對比，緋狩薄荷金、霆岳墨綠古銅、紫珞紫羅蘭；狐火粒子、雷雕粒子、精華粒子交會融合；遊戲 Logo 浮現、角色名稱閃現、技能名稱標註；暗影背景 → 戰鬥場景 → 高空雷雲背景漸變。
+
+```
+
+<a id="image-reference-18"></a>
+### 37. 微縮少女與小白虎食人花逃亡
+
+`wan3.0-reference-video` · 19 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-18#image-reference-18)** · [官方原文](https://help.aliyun.com/zh/model-studio/wan3-video-generation-prompt-guide)
+
+15秒皮克斯風3D微距冒險，拇指少女與小白虎逃離食人花藤蔓
+
+<table>
+<tr><th>圖1</th><th>成品</th></tr>
+<tr><td align="center"><img src="https://media.apiko.app/prompts/wan-3-0/image-reference-18-in-img1.webp" width="220" alt="圖1"></td><td align="center"><a href="https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-18#image-reference-18"><img src="https://media.apiko.app/prompts/wan-3-0/image-reference-18-out.webp" width="360" alt="微縮少女與小白虎食人花逃亡"></a></td></tr>
+</table>
+
+**提示詞:**
+
+```text
+0s-2s：搖臂俯拍緩緩下降，巨大蘑菇森林全景——紅色波點蘑菇傘高聳如大樹、地面鋪滿發光苔蘚與露珠，一個縮小到拇指大小的人類小女孩（約8歲，棕色雙馬尾、穿綠色連帽斗篷）正攀上一朵蘑菇傘頂，她的夥伴——一隻同樣迷你的白色幼虎（藍色眼睛、圓潤皮克斯造型）在蘑菇根部好奇嗅聞金色發光苔蘚，氛圍溫暖治癒。
+2s-4.5s：中景跟拍，女孩站在蘑菇傘頂遠眺，發現遠處一片閃爍紫色螢光的花叢格外美麗，興奮地朝白虎招手，白虎跳上她肩頭，兩人沿著彎曲的蘑菇莖滑下，奔向花叢，鏡頭帶輕微動態模糊。
+4.5s-7s：低角度仰拍推進，兩人走到紫色花叢正前方，女孩伸手想摸花瓣——花瓣猛然張開露出滿嘴尖齒與紫紅色內壁，變異成巨大食人花朝她撲咬，女孩驚叫後仰閃避，白虎弓背怒吼。
+7s-9.5s：航拍急速拉升，食人花根莖在地面炸裂、化為無數帶紫色螢光尖刺的荊棘藤蔓，沿地面高速蔓延追趕女孩和白虎，藤蔓所過之處苔蘚枯萎變黑。
+9.5s-12s：史坦尼康側向跟拍，白虎馱著女孩在倒塌的巨型蘑菇間穿梭跳躍，藤蔓纏上蘑菇桿猛拉、蘑菇轟然倒塌碎片飛濺，兩人閃身穿過狹窄縫隙，藤蔓從四面八方包圍收緊。
+12s-14s：特寫急推，女孩低頭發現腳下苔蘚岩石縫隙中有一個暗色小山洞入口，她拽住白虎縱身跳入，洞口瞬間被紫色藤蔓封堵。
+14s-15s：洞內靜止長鏡，漆黑一片，只有白虎一雙藍色眼睛在黑暗中發出柔和微光，女孩抱緊白虎蜷縮在洞穴深處安靜喘息，外面藤蔓摩擦聲漸遠，畫面定格。
+全程無字幕、無人物對白，僅搭配環境音效、動作音效。配樂節奏貼合劇情，開篇輕鬆溫暖舒緩，異變階段驟然轉為緊張不安的弦樂，逃亡階段緊張急促打擊樂，結尾回歸安靜僅剩呼吸聲與遠處藤蔓消退的摩擦聲。皮克斯3D動畫電影質感，全部角色與場景為三維CG算圖——角色有圓潤柔和的三維體積、風格化次表面散射皮膚、大而靈動的皮克斯式眼睛、頭髮為三維模型、服裝布料有厚度與自然垂墜；微縮蘑菇森林場景中苔蘚露珠孢子粒子豐富、景深虛化強烈突出微距感，體積光穿透蘑菇傘灑下光斑。8K超高畫質，16:9橫屏，搖臂+航拍+史坦尼康+特寫急推複合運鏡。禁止真人實拍、禁止寫實皮膚紋理、禁止2D手繪平塗、禁止日式動漫風、禁止任何可讀文字字幕浮水印。
+
+```
+
+<a id="image-reference-19"></a>
+### 38. 卡通小河馬廚房洗碗歌舞
+
+`wan3.0-reference-video` · 15 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-19#image-reference-19)** · [官方原文](https://help.aliyun.com/zh/model-studio/wan3-video-generation-prompt-guide)
+
+依據故事板與角色圖，3D軟萌小河馬邊洗碗邊唱歌跳舞
+
+<table>
+<tr><th>圖1</th><th>圖2</th><th>成品</th></tr>
+<tr><td align="center"><img src="https://media.apiko.app/prompts/wan-3-0/image-reference-19-in-img1.webp" width="220" alt="圖1"></td><td align="center"><img src="https://media.apiko.app/prompts/wan-3-0/image-reference-19-in-img2.webp" width="220" alt="圖2"></td><td align="center"><a href="https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-19#image-reference-19"><img src="https://media.apiko.app/prompts/wan-3-0/image-reference-19-out.webp" width="360" alt="卡通小河馬廚房洗碗歌舞"></a></td></tr>
+</table>
+
+**提示詞:**
+
+```text
+使用圖1作為廣告故事板進行指導拍攝，禁止將圖1故事板作為單張圖片生成影片，將圖2作為角色，拍攝一隻戴蕾絲軟帽、穿吊帶褲繫小圍裙的黃色卡通小河馬「嚕妹」在廚房裡一邊洗碗一邊跳舞的全過程（她的表演非常歡快軟萌，一邊洗碗一邊扭胯旋轉跳舞，把洗碗刷舉起來當麥克風唱歌，四肢動作誇張靈動，參考迪士尼角色動畫表演方式）；動作、運鏡自然流暢
+【畫面質感】電影感鏡頭，3D 算圖質感畫面，C4D 算圖質感，Octane 算圖器算圖質感，皮克斯／吉卜力式軟萌卡通，柔和電影打光，電影級調色，底片顆粒，景深；
+【音樂音效】【俏皮童聲哼唱】同時生成輕鬆歡快的背景音樂以及音效，配合鏡頭以及角色表演：輕快的鋼片琴與馬林巴主旋律、洗碗的嘩嘩流水聲、泡泡破裂的輕響、旋轉帶起的音符叮咚、收尾一聲軟萌的「呼～」。
+```
+
+<a id="image-reference-20"></a>
+### 39. 古典油畫木馬線控穿越
+
+`wan3.0-reference-video` · 20 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-20#image-reference-20)** · [官方原文](https://help.aliyun.com/zh/model-studio/wan3-video-generation-prompt-guide)
+
+古典油畫風格一鏡到底FPV，依紅線1至5穿梭特洛伊木馬腹下與馬首
+
+<table>
+<tr><th>圖1</th><th>成品</th></tr>
+<tr><td align="center"><img src="https://media.apiko.app/prompts/wan-3-0/image-reference-20-in-img1.webp" width="220" alt="圖1"></td><td align="center"><a href="https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-20#image-reference-20"><img src="https://media.apiko.app/prompts/wan-3-0/image-reference-20-out.webp" width="360" alt="古典油畫木馬線控穿越"></a></td></tr>
+</table>
+
+**提示詞:**
+
+```text
+【基礎畫面硬性要求】
+成片完整清除所有紅線、數字標號、箭頭、輔助標記，畫面無文字、無浮水印；超現實寫實 8K 古典油畫質感，厚塗筆觸與顏料肌理清晰可辨，UE5 電影級光影算圖，古希臘午後的暖調側逆光，金褐色塵土在光柱中翻騰瀰漫；巨型白色木馬、木質拖車與滾輪、繃緊的粗麻繩索、左側特洛伊石砌城牆與圓形箭塔、遠景山城建築群全部保持原圖形制、比例與位置不變；人體比例自然無畸變，只保留原生拉繩的眾人與城牆上的守軍，不新增多餘人物，衣袍為原圖的赭紅、靛藍、土黃與米白。
+【核心運鏡規則】
+第一人稱 FPV 穿越機視角，一鏡到底，全程不間斷單次連續運動，貼合圖1紅線 1→2→3→4→5 的完整路徑飛行，不跳段、不簡化軌跡、不改變先後順序；起手段不是直線平飛，而是先向左上方揚起越過牽引繩區、再俯衝下壓的一道大波浪弧線；點位 2 必須真實從木馬腹部下方的空間穿過，不可繞開馬身、不可從馬側掠過；整段速度分層節奏為 快 → 慢 → 快。
+【按點位分段】
+第 1 段（點位 1 → 點位 2）：高速切入突進，先揚後壓的俯衝。
+鏡頭自畫面右側邊緣、舉矛歡呼者的矛尖旁低空起飛，以極高速度向左上方猛然揚起，越過一排排繃緊的牽引麻繩，拉高到遠景山城建築群的上方掠過，隨後在木馬前胸右側的位置急轉向下壓機頭，貼著人群頭頂與高舉的矛尖一路俯衝下墜，人群的手臂與旗幟在兩側飛速刷過，揚起的塵土被氣流撕成長條，機頭直取木馬腹下的陰影。
+第 2 段（點位 2，穿腹而過）：鑽入馬腹下方，速度驟然收慢。
+鏡頭壓到極低，從木馬四條巨柱般的腿之間鑽入，穿過馬腹正下方的陰影空間——頭頂是木馬腹部的木紋拼板與鑿痕，兩側是粗大的繩索、拖車的木板與鐵箍滾輪，下方是被無數隻腳踩踏的塵土地面，光線驟暗只剩縫隙之間漏下的金色光條，尺度壓迫感拉到最大。
+第 3 段（點位 2 → 點位 3）：升格慢動作，仰頭急轉。
+鏡頭從馬腹另一側鑽出，在木馬後方、臨近左側城牆的位置以升格慢速拉出一道大 U 形上揚弧線，掠過馬尾與後腿的雕刻紋理，機身緩緩仰起，背景中石砌城牆與圓形箭塔的巨大體量隨鏡頭抬升逐漸充滿畫面。
+第 4 段（點位 3 → 點位 4）：維持升格慢速，沿背脊爬升環繞。
+鏡頭貼著木馬的背脊線由後向前緩慢爬升，逐一掠過馬背的木縫、捲曲的鬃毛雕刻與頸部肌肉的起伏，天空中盤旋的飛鳥在鏡頭前散開，城牆上密布的守軍與遠景山城在下方緩慢平移退去。
+第 5 段（點位 4 → 點位 5）：驟然加速，繞頭迴旋收尾。
+鏡頭越過馬鬃頂端後猛然提速，向右甩出一個繞過馬頭的完整閉合迴旋——先衝到馬頭右前方的開闊天空，再急轉回身反向壓回，最後正對著木馬的頭部急速逼近，速度在最後一瞬驟停。
+【最終定格畫面】
+鏡頭最終定格在木馬頭部正前方的近距離特寫機位，馬的眼睛、鼻孔與鑿刻的鬃毛佔據畫面主體，逆光勾出頭部輪廓的金邊，背景是被虛化的藍天、流雲與遠處山城。
+【光影畫質補充】
+全程無剪輯、無鏡頭拆分、無轉場斷點，保持單條連續鏡頭的原生 FPV 廣角輕微畸變質感；午後金光始終來自畫面右側偏上方，穿腹而過時經歷一次由明到暗再回明的自然曝光過渡；塵土顆粒與空氣中的微塵密度隨速度變化而增強，油畫筆觸與顏料肌理在全片保持一致，不出現照片寫實化的塑膠質感。
+
+```
+
+<a id="image-reference-21"></a>
+### 40. 東方仙俠山水線控穿越
+
+`wan3.0-reference-video` · 20 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-21#image-reference-21)** · [官方原文](https://help.aliyun.com/zh/model-studio/wan3-video-generation-prompt-guide)
+
+東方仙俠山水FPV一鏡到底，按紅線1至6穿大殿、掠碧潭、衝瀑布山門
+
+<table>
+<tr><th>圖1</th><th>成品</th></tr>
+<tr><td align="center"><img src="https://media.apiko.app/prompts/wan-3-0/image-reference-21-in-img1.webp" width="220" alt="圖1"></td><td align="center"><a href="https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-21#image-reference-21"><img src="https://media.apiko.app/prompts/wan-3-0/image-reference-21-out.webp" width="360" alt="東方仙俠山水線控穿越"></a></td></tr>
+</table>
+
+**提示詞:**
+
+```text
+【基礎畫面硬性要求】
+圖1成片完整清除所有紅線、數字標號、箭頭、輔助標記，畫面無文字、無浮水印；超現實寫實 8K 東方仙俠山水質感，UE5 電影級光影算圖，金色晨曦漫射的暖調側逆光，雲海翻湧、丁達爾光柱穿透雨林與飛瀑水霧，空氣中懸浮金色微塵與水汽粒子；青瓦飛簷、朱漆廊柱、白石欄板、懸空浮島、圓形祭壇法陣紋樣全部保持原圖形制與位置不變；人物比例自然無畸變，只保留原生行走的修士身影，不新增多餘人物。
+【核心運鏡規則】
+第一人稱 FPV 穿越機視角，一鏡到底，全程不間斷單次連續運動，貼合紅線 1→2→3→4→5→6 的完整路徑飛行，不跳段、不簡化軌跡、不改變先後順序；點位 2 必須真實穿過殿宇內部再穿出，不可繞行、不可只掠過外簷；整段速度分層節奏為 快 → 慢 → 快。
+【按點位分段】
+第 1 段（點位 1 → 點位 2）：高速切入突進。
+鏡頭自畫面左上方的懸崖峰頂起飛，貼著左側層疊的青瓦閣樓群外簷急速俯衝下壓，從飛簷與古松枝葉的縫隙之間穿過，機身左右快速擺動躲避檁枋與松枝，雲霧被高速氣流撕開，直取下方第二重殿宇的簷下門洞。
+第 2 段（點位 2，穿殿而過）：貼地鑽入，速度開始收慢。
+鏡頭從第二重殿宇正面的敞開門洞直接鑽入殿內，穿過殿宇內部空間——朱漆廊柱、幽暗藻井、懸垂帷幔與地面反光的青磚依序貼著鏡頭兩側飛掠，殿內光線驟暗、只有側窗漏進的金色光條切過畫面，隨後從殿宇另一側的窗欞門洞穿出，重新回到明亮的天光之中。
+第 3 段（點位 2 → 點位 3）：升格慢動作轉場。
+出殿後速度進一步放緩，鏡頭向下沉降切到長廊橋的下沿，以慢速平移貼著廊橋底部橫樑向右滑行，畫面上方可見廊橋上行走的修士與飄動的衣袂，橋體木構紋理逐一掠過，隨後掠出畫面底部中央的前景崖體邊緣。
+第 4 段（點位 3 → 點位 4）：低位大弧線掠行，維持升格慢速。
+鏡頭沿崖體拉出一道向右的大弧線，緊貼草木低飛，掠過右下方那片綠松石色的深潭水面，水面被氣流壓出漣漪並映出崖壁倒影，水霧撲上鏡頭，隨後擦著潭邊那座臨水殿宇的簷角與欄板通過。
+第 5 段（點位 4 → 點位 5）：由慢轉快，橫向貼壁突進。
+鏡頭壓低沿潭面向右加速，做一個 S 形迴轉甩身，衝向右側巨大瀑布崖壁底部的那座殿宇，穿過飛瀑砸落激起的濃密水霧與彩虹光暈，貼著殿宇的飛簷與崖壁岩體高速通過，速度層層加碼。
+第 6 段（點位 5 → 點位 6）：驟然加速，垂直爬升衝門收尾。
+鏡頭在崖壁底部殿宇處猛然仰頭拉起，沿右側瀑布的崖壁與層層懸空樓閣筆直向上攀升，兩側岩體與亭臺向下急速退去，脫出水霧後繼續向右上方全速衝向那座逆光的金色山門牌樓，金色光柱從門洞中噴湧而出正面直貫鏡頭，光比迅速拉爆。
+【最終定格畫面】
+鏡頭最終定格在山門牌樓正前方仰視機位，畫面被門洞中溢出的金色強光充滿，牌樓的斗拱飛簷與兩側山體剪影完整收入畫框，雲海在下方鋪展至無盡遠處。
+【光影畫質補充】
+全程無剪輯、無鏡頭拆分、無轉場斷點，保持單條連續鏡頭的原生 FPV 廣角輕微畸變質感；晨曦金光始終來自畫面右上方山門方向，飛行過程中光線由背光逐漸轉為迎光直射，穿殿而過時經歷一次由明到暗再回明的自然曝光過渡；水霧、雲氣、金塵的粒子密度隨速度變化而增強。
+
+```
+
+<a id="image-reference-22"></a>
+### 41. 廢廠近身纏鬥無縫循環格鬥
+
+`wan3.0-reference-video` · 15 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-22#image-reference-22)** · [官方原文](https://help.aliyun.com/zh/model-studio/wan3-video-generation-prompt-guide)
+
+8鏡頭廢廠寫實格鬥鏈，瘦小女主借槓桿與反光智取鐵管大漢並閉環
+
+<table>
+<tr><th>圖1</th><th>圖2</th><th>圖3</th><th>成品</th></tr>
+<tr><td align="center"><img src="https://media.apiko.app/prompts/wan-3-0/image-reference-22-in-img1.webp" width="220" alt="圖1"></td><td align="center"><img src="https://media.apiko.app/prompts/wan-3-0/image-reference-22-in-img2.webp" width="220" alt="圖2"></td><td align="center"><img src="https://media.apiko.app/prompts/wan-3-0/image-reference-22-in-img3.webp" width="220" alt="圖3"></td><td align="center"><a href="https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-22#image-reference-22"><img src="https://media.apiko.app/prompts/wan-3-0/image-reference-22-out.webp" width="360" alt="廢廠近身纏鬥無縫循環格鬥"></a></td></tr>
+</table>
+
+**提示詞:**
+
+```text
+主角 圖1
+反派 圖2
+場景 圖3：廢棄工廠內部，午後，高窗射入的側逆光，空氣中飄浮塵埃，地面有水漬和碎玻璃，中景有兩根生鏽鐵柱，右後方堆放木箱與空玻璃瓶，左側有橫躺的鏽蝕鐵桶，房樑垂下幾條鐵鍊
+風格：寫實格鬥
+角色關係：主角為中國女性沈硯，二十八歲，精瘦有力，束低馬尾，灰藍速乾長袖加深灰工裝褲，雙手纏白色拳繃帶，擅長貼身纏鬥、擒抱摔投與關節技，靠角度、槓桿與體重轉移彌補力量劣勢；反派為中國男性陸豐，四十歲，高大厚重，黑背心加沙褐工裝褲加高幫皮靴，右手持一截六十公分生鏽鋼管，力量與體重佔絕對優勢，靠鋼管長兵與蠻力壓制。全片體格差必須一眼可辨，主角絕不以硬碰硬取勝。
+動作設計總則：全片是一條不中斷的連貫格鬥鏈，每一鏡的結束姿勢就是下一鏡的起始姿勢，人物站位、重心朝向、受力方向必須延續，不得瞬移、不得憑空換位、不得出現違反重心與關節活動範圍的動作。所有摔投與關節技必須符合真實柔術與摔跤的發力順序：先破壞對手重心，再借其慣性方向施加槓桿，絕不出現單手把大體重對手憑空舉起或拋飛的超能力表現。
+鏡頭 1
+時長：1.4秒
+景別：中近景
+攝影機角度：平視
+運鏡方式：橫向慢移 + 呼吸感微晃
+焦距與景深：中等景深
+光線：側逆光，高對比，暖橙+冷青
+畫面描述：雙方相距兩公尺，隔著一道斜射的光柱對峙。沈硯重心壓低、左腳在前呈斜身格鬥站架，雙手護在面頰與下顎之間，指節繃帶繃緊；陸豐雙腳開立、右手垂握鋼管使管身斜指地面，肩背隨呼吸起伏。碰撞點：無；衝擊波形態：無；介質層：光柱中塵埃緩慢翻滾，兩人呼出的白氣在逆光中可見；破壞層：地面水漬表面因腳掌輕微碾動泛起細紋；鏡頭回饋層：極緩橫移帶輕微呼吸浮動，全程實焦。
+背景音樂：低沉弦樂持續音，加一層緩慢的心跳低頻
+人聲/音效：兩人交錯的呼吸聲（中心），遠處滴水聲（環繞），鋼管管口摩擦地面的短促刮擦（右聲道）
+中文AI提示詞：寫實電影，中近景，廢棄工廠內一名亞洲女性格鬥者與一名高大亞洲男性持鋼管對峙，隔著側逆光光柱，塵埃浮動，高對比暖橙冷青，高畫質寫實攝影，8K，電影級光影
+鏡頭運動指令：由左向右極緩橫移，伴隨呼吸輕微上下浮動，尾影格停在兩人正對的構圖
+鏡頭 2
+時長：1.6秒
+景別：中景
+攝影機角度：平視偏右，略帶荷蘭角
+運鏡方式：急速推近 + 隨攻擊弧線小幅甩搖
+焦距與景深：淺景深
+光線：側逆光，硬光
+畫面描述：陸豐邁步壓上，鋼管由右上向左下猛劈。沈硯不作硬擋——她向左前方斜步切入，頭部隨之側偏，鋼管沿著她右耳側擦過並砸在身側的鏽蝕鐵桶上；同一瞬間她右手已經反手扣住陸豐持管的右手腕。碰撞點：鋼管與鐵桶桶壁；衝擊波形態：桶壁受擊處向內凹陷並向外擴散一圈可見的空氣漣漪；介質層：空氣波紋扭曲，桶內積存的灰塵從桶口噴出成一柱；破壞層：鐵桶被震得橫向彈跳半公尺，桶身留下新的凹坑，地面碎玻璃被震得跳起；鏡頭回饋層：撞擊影格畫面劇烈橫向抖動一次，失焦0.08秒，畫面邊緣出現輕微紫邊色散。
+背景音樂：打擊樂重音突入，弦樂由持續音轉為急促斷奏
+人聲/音效：鋼管砸中鐵桶的金屬巨響與嗡鳴餘振（中心），灰塵噴出的悶噗聲（左聲道），沈硯短促的吸氣（近場）
+寫實格鬥，中景，高大男子揮生鏽鋼管由上向下劈砍，亞洲女性側步閃避同時反手扣住其手腕，鋼管砸中鏽鐵桶迸發灰塵與凹坑，鏡頭抖動失焦，電影級光影，8K
+鏡頭運動指令：急速推近，隨鋼管下劈弧線小幅甩搖，撞擊瞬間劇烈橫抖後迅速穩定
+鏡頭 3
+時長：1.7秒
+景別：近景
+攝影機角度：略低角度仰拍
+運鏡方式：固定機位 + 順勢短促上抬
+焦距與景深：淺景深
+光線：側逆光，髒鏡微塵
+畫面描述：承接扣腕，沈硯左手掌根由下往上猛挫陸豐持管手的肘關節內側，同時右手向外擰轉他的手腕——這是一個標準的破械發力順序：先撬肘讓手臂失去支撐，再擰腕讓虎口打開。陸豐手指被迫鬆開，鋼管脫手向畫面左上方翻轉飛出，管身在光柱中翻滾了一圈半。碰撞點：掌根與肘窩、手腕關節；衝擊波形態：肘部受挫處一圈小幅氣浪；介質層：空氣中的塵埃被兩人手臂攪出亂流，陸豐前臂汗珠被震出成點狀；破壞層：陸豐整條右臂被頂得抬起，肩線歪斜，重心被迫前傾半步；鏡頭回饋層：隨挫肘動作短促上抬一次，鏡頭玻璃沾上細塵形成髒鏡，無失焦。
+背景音樂：鼓點密集連擊，加入低音提琴急速上行
+人聲/音效：掌根擊中肘窩的沉悶肉響（中心），手腕關節被擰的細微咯聲（近場左），鋼管脫手翻滾的金屬呼嘯（由中心甩向左上）
+寫實電影，近景，略低角度，亞洲女性以掌根上挫對手肘窩並擰腕奪械，生鏽鋼管脫手翻飛，汗珠飛散，髒鏡效果，電影級光影，8K
+固定機位，隨挫肘發力短促上抬，保持髒鏡，尾影格鋼管仍在半空
+鏡頭 4
+時長：1.8秒
+景別：中景
+攝影機角度：平視
+運鏡方式：貼身環繞跟拍（約九十度）
+焦距與景深：中等景深
+光線：側逆光，光柱穿過兩人之間
+畫面描述：不給對手回手時間。沈硯順著已經擰轉的方向把陸豐的右臂向他身體外側繼續壓轉，同時左腳插到他右腳外側絆住其支撐腿，右膝頂在他大腿外側發力——重心被從下方抽走，陸豐上身被迫向前下方傾倒，一隻手撐向地面的水漬。鏡頭貼著兩人身體繞行近九十度，把動作的空間關係交代清楚。碰撞點：膝蓋與大腿外側、腳踝與腳踝；衝擊波形態：無爆點，只有身體擠壓產生的衣物褶皺與氣流；介質層：兩人快速轉身帶起地面浮塵成環形，光柱被身體切斷閃動一次；破壞層：地面水漬被鞋底碾開成弧形水痕，碎玻璃被踢開劃出細響，陸豐撐地手掌壓出一個掌印；鏡頭回饋層：環繞過程中畫面保持穩定，僅在絆腿受力影格有一次極短的頓感。
+背景音樂：弦樂持續拉升，打擊樂改為切分節奏
+人聲/音效：兩人衣物摩擦與布料被扯緊的聲音（近場），鞋底在濕地上急促打滑的吱聲（下方），陸豐的怒吼（中心）
+：寫實格鬥，中景，環繞跟拍，亞洲女性反關節壓住對手手臂並以插腿絆腿破壞其重心，高大男子上身前傾單手撐地，地面水漬被碾出弧形水痕，浮塵環繞，電影級光影，8K
+貼身環繞跟拍約九十度，絆腿受力影格一次極短頓感，尾影格停在陸豐撐地、沈硯在其身側上方的姿勢
+鏡頭 5
+時長：1.9秒
+景別：中近景
+攝影機角度：平視轉略高
+運鏡方式：手持跟拍 + 劇烈晃動 + 短促後拉
+焦距與景深：淺景深
+光線：側逆光
+畫面描述：形勢反轉。陸豐不再顧及手臂，靠體重與蠻力硬生生撐起身體，反手抓住沈硯的左前臂，把她整個人向側後方猛甩，她的雙腳被拖離地面半步，後背重重撞上中景那根生鏽鐵柱。她借著撞擊的反彈力，雙腿順勢蹬柱、腰腹發力，整個人繞著仍被抓著的那條手臂旋轉半圈——這是借力而非跳躍，用被抓的手臂作軸。碰撞點：背部與鐵柱、雙腳腳掌與柱面；衝擊波形態：撞柱處向上下擴散的柱身震顫與灰塵環；介質層：柱身積灰被震落成一片下落的塵幕，空氣中細屑被逆光照亮；破壞層：鐵柱明顯震顫並簌簌落鏽屑，柱腳積水被震出漣漪，沈硯背部衣物被磨出灰痕；鏡頭回饋層：撞擊影格畫面劇烈震顫兩次，失焦0.12秒，隨即短促後拉以容納她的旋轉軌跡，髒鏡加重。
+背景音樂：音樂驟然抽空0.2秒，只留一記金屬泛音，隨後重音全樂器爆入
+人聲/音效：背部撞擊鐵柱的沉重悶響與柱身嗡鳴（中心），陸豐發力的低吼（右），沈硯被撞出的一聲悶哼（近場），鏽屑落地的細密沙沙（下方）
+寫實電影，中近景，高大男子抓住亞洲女性前臂將其甩撞到生鏽鐵柱上，她雙腳蹬柱借反彈力繞手臂旋轉半圈，柱身震落大量鏽屑與灰塵，逆光塵幕，鏡頭劇烈震顫失焦，髒鏡，電影級光影，8K
+手持跟拍劇烈晃動，撞柱影格震顫兩次並失焦，隨後短促後拉跟住旋轉，髒鏡保持
+鏡頭 6
+時長：2.1秒
+景別：中景
+攝影機角度：由平視緩降至略低角度
+運鏡方式：隨人體下墜同步下沉 + 小幅環繞
+焦距與景深：中等景深
+光線：側逆光，地面水漬反光
+畫面描述：旋轉到位的瞬間，沈硯的右臂已經從背後繞過陸豐的頸側扣住，雙腿從他腰後交疊鎖緊，全身重量掛在他背上向後下方墜——不是勒喉的靜態定格，而是用自身體重把對手的重心持續向後拽。陸豐踉蹌兩步、雙手向後抓撓，最終仰面倒地，重重砸在積水與碎玻璃的地面上，水花與玻璃碴同時向外炸開。鏡頭隨人體下墜一起下沉，機位落到接近地面的高度。碰撞點：陸豐背部與地面、後腦與積水；衝擊波形態：以落點為中心的圓形水花冠狀擴散，外加一圈扇形碎玻璃彈射；介質層：水花在逆光中呈金色顆粒，空氣被壓出一圈可見漣漪；破壞層：積水被砸開一個直徑一公尺五的水冠，碎玻璃向外彈射並劃出細小水線，地面浮塵被壓平後再向外翻捲；鏡頭回饋層：落地影格劇烈震動，失焦0.15秒，鏡頭玻璃濺上水滴形成明顯髒鏡。
+背景音樂：銅管一記壓頂長音落下，定音鼓連續兩擊
+人聲/音效：身體砸地的沉重悶響（中心），水花炸開的嘩然（全環繞），碎玻璃被彈開的清脆細響（左右），陸豐被壓住氣道的粗重掙扎喘息（近場）
+寫實格鬥，中景，亞洲女性從背後以手臂鎖住高大男子頸側並雙腿夾腰，用自身體重把對手向後拽倒，男子仰面砸進積水，水花與碎玻璃呈放射狀炸開，逆光金色水珠，機位隨之下沉，鏡頭濺水髒鏡，電影級光影，8K
+隨人體下墜同步下沉至近地機位，小幅環繞保持鎖頸關係可讀，落地影格劇烈震動並失焦，之後帶水滴髒鏡
+鏡頭 7
+時長：2.3秒
+景別：近景 → 中景
+攝影機角度：近地低角度
+運鏡方式：固定近地機位 + 擊中後急速小幅推近
+焦距與景深：淺景深
+光線：側逆光，地面反光打亮下顎
+畫面描述：地面纏鬥。陸豐用蠻力把手臂從頸側的鎖扣裡硬拽出來，翻身反壓，用體重壓在沈硯身上並抬起右拳；就在拳頭下落的瞬間，沈硯的左手在地面水漬裡摸到一塊碎玻璃，她並不刺出——而是用玻璃反射窗光，一道銳利的白色光斑直射陸豐眼睛。他本能閉眼偏頭、這一拳砸偏，砸進她耳側的積水裡。趁著這半秒，沈硯雙腿上抬夾住他的一條手臂與頸部，胯部向上一頂完成十字固的收緊動作，陸豐的肘關節被拉直到極限，整個人被迫翻側。碰撞點：拳頭與地面積水、腿部與肘關節；衝擊波形態：拳頭砸水的柱狀水花向上迸起；介質層：水花與光斑同時在空氣中形成散射光暈，塵埃被光斑照亮；破壞層：地面積水被砸出凹坑與放射水紋，碎玻璃被拳風推開，陸豐肘部皮膚被拉出緊繃褶皺；鏡頭回饋層：光斑掃過鏡頭時出現一道橫向鏡頭光暈與輕微眩光，拳頭砸水影格畫面震動一次並失焦0.1秒，隨後急速小幅推近到肘關節被鎖的細節。
+背景音樂：全部樂器收束為一支持續的高頻弦樂緊繃音，鼓點在拳落時一記重擊
+人聲/音效：拳頭砸進積水的鈍重水響（中心），玻璃反光時的一記高頻金屬泛音（象聲化處理，右），陸豐肘關節被拉緊的沉重咽氣與悶吼（近場），沈硯繃緊發力的短促呼氣（近場）
+寫實電影，近地低角度，地面纏鬥，高大男子反壓並揮拳，亞洲女性用碎玻璃反射窗光晃他眼睛使其揮空砸入積水，隨即雙腿夾臂完成十字固鎖死其肘關節，水花迸起，鏡頭光暈，淺景深，電影級光影，8K
+固定近地機位，光斑掃過時帶橫向鏡頭光暈，拳落影格震動失焦，隨後急速小幅推近到鎖肘細節
+鏡頭 8
+時長：2.2秒
+景別：全景
+攝影機角度：低角度仰拍 → 平視
+運鏡方式：急速後拉 + 緩慢旋轉回位
+焦距與景深：深景深
+光線：側逆光，地面水漬反射高光
+畫面描述：收束與閉環。陸豐在劇痛中用另一隻手把身體撐起、把沈硯整個人帶起，兩人一同起身；她借這股向上的力鬆開腿鎖、雙腳踩回地面，同時右腳精準側踹在地上那截鋼管的中段——鋼管被踹得在地面高速旋轉彈出，正好橫撞進他的小腿脛骨，他重心一失、側向撞進右後方那堆空玻璃瓶，玻璃瓶成片碎裂，碎片呈扇形高速飛濺，他倒地後又滑行了一公尺才停住。沈硯甩了甩發麻的左手，緩緩走回鏡頭1的原始站位，重新壓低重心、雙手抬起護在面前；尾影格她的姿勢、站位、重心高度與鏡頭1的首影格完全一致，塵土與最後幾片玻璃隨之沉降，完成循環預備。碰撞點：腳掌與鋼管、鋼管與脛骨、身體與玻璃瓶堆；衝擊波形態：鋼管彈射帶出一道低位氣流線，瓶堆碎裂呈扇形炸開；介質層：空氣帶動碎玻璃與塵埃向外擴散，逆光中形成一整片閃光的顆粒幕；破壞層：玻璃瓶全部碎裂並從木箱上傾瀉，地面被身體滑行劃出一道濕痕，鋼管彈開後在地面又彈跳兩下，遠處垂落的鐵鍊被氣流帶得輕輕搖晃；鏡頭回饋層：碎裂影格畫面劇烈震動，失焦0.18秒，隨後急速後拉並緩慢旋轉回到鏡頭1的機位與構圖，髒鏡隨最後一次呼吸淡出消失。
+背景音樂：全樂隊一記齊奏落幕重音，隨後迅速衰減為低音提琴的長尾餘響，最後只剩下環境底噪
+人聲/音效：鋼管彈射的高頻金屬嗡鳴（由中心甩向右），玻璃瓶成片碎裂（全環繞），身體倒地與滑行的悶響與摩擦（右），沈硯沉重而逐漸平穩的呼吸（近場），遠處滴水聲重新浮現（環繞）
+寫實電影，全景，低角度仰拍，亞洲女性側踹地面鋼管使其彈射橫撞對手小腿，高大男子失衡撞碎成堆空玻璃瓶，碎片扇形飛濺，隨後女子走回原始站位重新架起雙手，尾影格與首影格構圖重合，塵埃與玻璃沉降，電影級光影，8K
+鏡頭運動指令：碎裂影格劇烈震動並失焦，隨後急速後拉並緩慢旋轉回到鏡頭1的機位與構圖，穩定收尾，髒鏡淡出消失
+
+```
+
+<a id="image-reference-23"></a>
+### 42. 仙俠洞府傳信對話短劇
+
+`wan3.0-reference-video` · 15 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-23#image-reference-23)** · [官方原文](https://help.aliyun.com/zh/model-studio/wan3-video-generation-prompt-guide)
+
+15秒CG仙俠短劇，葉星辰收斂築基氣息開門聽取萬寶交易會傳信
+
+<table>
+<tr><th>圖1</th><th>圖2</th><th>圖3</th><th>圖4</th><th>成品</th></tr>
+<tr><td align="center"><img src="https://media.apiko.app/prompts/wan-3-0/image-reference-23-in-img1.webp" width="150" alt="圖1"></td><td align="center"><img src="https://media.apiko.app/prompts/wan-3-0/image-reference-23-in-img2.webp" width="150" alt="圖2"></td><td align="center"><img src="https://media.apiko.app/prompts/wan-3-0/image-reference-23-in-img3.webp" width="150" alt="圖3"></td><td align="center"><img src="https://media.apiko.app/prompts/wan-3-0/image-reference-23-in-img4.webp" width="150" alt="圖4"></td><td align="center"><a href="https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-23#image-reference-23"><img src="https://media.apiko.app/prompts/wan-3-0/image-reference-23-out.webp" width="360" alt="仙俠洞府傳信對話短劇"></a></td></tr>
+</table>
+
+**提示詞:**
+
+```text
+影片總時長：15秒
+畫幅比例：16:9
+畫風：CG電影風格
+核心劇情：
+承接上一段最後一影格，葉星辰回到自己的洞府後閉目調息，一夜過去。第二日清晨，宗門鐘聲悠遠，山間霧氣未散。葉星辰在洞府內睜開雙眼，築基氣息已經被壓回體內，外表仍像煉氣後期弟子。洞府外傳來敲門聲，一名女內門弟子前來傳話，說蘇師姐讓他明日辰時去山門前集合，聖地中心三年一度的萬寶交易會要開了。葉星辰表面平靜，心中微微一動。
+對白：
+女內門弟子：「葉師弟，蘇師姐讓你明日辰時去山門前集合。」
+葉星辰：「何事？」
+女內門弟子：「聖地中心三年一度的萬寶交易會要開了。」
+女內門弟子：「宗門這次帶幾名弟子過去見見世面，蘇師姐點了你的名。」
+圖片引用：
+圖1是葉星辰。
+圖2是女內門弟子。
+圖3是洞府外場景。
+圖4是洞府內場景。
+固定空間關係：
+開頭在洞府內景圖4，葉星辰盤膝坐在石室中央或石床前。中段轉到洞府門口，葉星辰站在門內偏左，女內門弟子站在門外偏右或臺階下，門外為洞府外場景圖3。兩人面對面說話，葉星辰在左側，女內門弟子在右側，服裝、髮型、臉型和氣質必須明顯不同。最後一影格停在葉星辰站在洞府門口，聽完消息後眼神微動。
+0-2秒：
+承接上一段最後一影格。葉星辰盤膝坐在洞府內景中，洞府陳設簡單，石床、石桌、清水池或修煉區域安靜可見。清晨微光從門縫或石窗透入，落在他的衣袖和側臉上。遠處宗門鐘聲悠遠響起，山間霧氣未散。
+2-4秒：
+葉星辰緩緩睜開雙眼。鏡頭給臉部近景，真實皮膚紋理、睫毛、眼神反光清晰。他呼吸平穩，肩頸放鬆，築基後的靈力波動已經完全收斂，外表仍像煉氣後期弟子。
+4-6秒：
+洞府外傳來輕輕敲門聲。葉星辰抬眼看向石門，起身整理衣袖和衣領。鏡頭給手部、袖口、腰間儲物袋特寫，表現他把異常氣息都藏好，動作克制安靜。
+6-8秒：
+鏡頭切到洞府門口。葉星辰打開石門，清晨山霧從門外緩緩流過。女內門弟子站在門外偏右，姿態恭敬。她拱手說道：「葉師弟，蘇師姐讓你明日辰時去山門前集合。」她的臉型柔和清秀，與葉星辰冷峻清瘦的臉完全不同。
+8-10秒：
+鏡頭切到葉星辰半身近景。他站在門內偏左，神色平靜，沒有露出太多情緒，只問：「何事？」晨風輕輕帶動他的衣袖，洞府石門和山間薄霧在背景中保持清晰。
+10-12秒：
+鏡頭回到女內門弟子半身。她微微點頭，繼續說道：「聖地中心三年一度的萬寶交易會要開了。」說話時嘴型自然，語速平穩，腰間小布袋輕輕晃動，衣袍和髮絲被晨風微微吹動。
+12-14秒：
+鏡頭仍停留在女內門弟子半身和洞府門口環境。她站在門外偏右，晨風吹動衣服，繼續補充：「宗門這次帶幾名弟子過去見見世面，蘇師姐點了你的名。」背景保持洞府門口和山間薄霧，不要切到宗門山門，不要出現聖地中心畫面，不要出現交易會場景。
+14-15秒：
+鏡頭回到洞府門口。葉星辰聽完後微微點頭，臉上仍平靜，眼神深處有一瞬間變化。最後一影格固定為：葉星辰站在洞府門內偏左，女內門弟子站在門外偏右，清晨山霧流動，葉星辰神色平靜但眼神微動。
+重要要求：
+葉星辰和女內門弟子必須是兩個不同人物。葉星辰用圖1；女內門弟子用圖2。兩人不能共用同一張臉，不能長得像雙胞胎。不要出現宗門山門、聖地中心、交易會場景。不要字幕、螢幕文字、背景音樂。
+
+```
+
+<a id="image-reference-24"></a>
+### 43. 主體角色結合內容生成影片
+
+`wan3.0-reference-video` · 15 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-24#image-reference-24)** · [官方原文](https://help.aliyun.com/zh/model-studio/wan3-video-generation-prompt-guide)
+
+以圖1為主體角色，結合圖2畫面內容生成電商廣告影片
+
+<table>
+<tr><th>圖1</th><th>圖2</th><th>成品</th></tr>
+<tr><td align="center"><img src="https://media.apiko.app/prompts/wan-3-0/image-reference-24-in-img1.webp" width="220" alt="圖1"></td><td align="center"><img src="https://media.apiko.app/prompts/wan-3-0/image-reference-24-in-img2.webp" width="220" alt="圖2"></td><td align="center"><a href="https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-24#image-reference-24"><img src="https://media.apiko.app/prompts/wan-3-0/image-reference-24-out.webp" width="360" alt="主體角色結合內容生成影片"></a></td></tr>
+</table>
+
+**提示詞:**
+
+```text
+圖1為主體角色，根據圖2內容生成影片
+```
+
+<a id="image-reference-25"></a>
+### 44. 叢林樹屋四次升級一鏡到底
+
+`wan3.0-reference-video` · 30 秒 · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-25#image-reference-25)** · [官方原文](https://help.aliyun.com/zh/model-studio/wan3-video-generation-prompt-guide)
+
+30秒直式皮克斯風一鏡拉升，配第一人稱旁白演繹樹屋四級進階
+
+<table>
+<tr><th>圖1</th><th>成品</th></tr>
+<tr><td align="center"><img src="https://media.apiko.app/prompts/wan-3-0/image-reference-25-in-img1.webp" width="220" alt="圖1"></td><td align="center"><a href="https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-25#image-reference-25"><img src="https://media.apiko.app/prompts/wan-3-0/image-reference-25-out.webp" width="360" alt="叢林樹屋四次升級一鏡到底"></a></td></tr>
+</table>
+
+**提示詞:**
+
+```text
+明亮清新的皮克斯風格3D動畫電影質感，光潔圓潤的造型，飽和通透的色彩，高調打光，藍天白雲，陽光穿透叢林樹冠灑下光斑，繁茂翠綠的樹葉，暖黃色窗光，愉快明亮如童話繪本。不要陰暗、不要灰暗、不要髒舊、不要恐怖、不要寫實風格。直式9:16畫面。
+主角是一個精神的卡通女孩：深棕色高馬尾，紅色格紋方巾綁在額頭，大而明亮的眼睛，石板藍色多口袋工作馬甲配白色短T恤，卡其色捲邊工作短褲，護膝，露指手套，腰間掛著工具腰帶。毒霧是柔和發光的薄荷綠色重氣體，沉在林地表面緩慢翻捲流動，喪屍是圓臉胖乎乎、薄荷綠皮膚、暴牙、伸著短手的呆萌卡通形象，一點也不恐怖。
+這是一個從頭到尾一個連續鏡頭拍完的30秒長鏡頭，絕對不許硬切、不許跳切、不許剪輯、不許換場景、不許加轉場特效。攝影機全程只做一件事：一路平滑地向上抬升並同時向後拉遠，從地面一直升到四百公尺高空，運動永不停止、永不換機位。所有的建造和變形都必須在畫面上真實演出可見的動畫過程，結構要一件件地物理生長、吊起、鋪開、滑出、展開、拼裝，不許直接跳到完成後的樣子。
+【聲音總要求】全片配一段年輕女聲的中文第一人稱旁白解說，標準清晰，聲音明亮乾淨、略帶一點沙啞的堅定感，像在講自己的親身經歷。開頭兩句語速偏快、帶喘息和緊張感，中間幾句轉為溫暖踏實，最後兩句自信上揚、越說越有底氣。旁白音量始終壓過環境音。同時配一段漸進推進的冒險感管樂加鼓點配樂，每一次樹屋升級的瞬間落一個重音，最後四秒推到最高點不再回落。畫面裡不要出現任何文字、字幕、數字、介面元素、浮水印。
+第0到3秒：從密林樹葉的縫隙向上仰望藍天，一架受損的白色客機拖著滾滾白煙斜穿畫面並輕微翻滾，碎片穿過樹冠灑落，經過時前景葉片顫動。音效是引擎的尖銳哀鳴、金屬撕裂聲和樹葉嘩啦響。第0.3秒起旁白說：「一場空難，把我丟進了這片毒霧森林。」
+第3到6秒：鏡頭下移，女孩在陽光斑駁的林間小道上全力狂奔並驚慌回頭，馬尾和方巾尾端甩動，身後一群呆萌薄荷綠喪屍伸著短手踉蹌追趕，其中一隻絆倒撲地，遠處是冒煙的飛機殘骸。音效是急促的腳步、喘息、喪屍低吼和樹枝斷裂聲。第3.2秒起旁白說：「吸一口毒霧就會變喪屍，我只能往上跑。」
+第6到8.5秒：女孩抓住垂落的藤蔓、蹬著樹皮凸起，攀爬一棵布滿苔蘚藤蔓的巨樹，藤蔓被拉動擺盪，苔蘚碎屑飄落，腳下的喪屍群在薄荷綠毒霧裡徒勞向上伸手，隨著鏡頭上升後拉逐漸變小沉入霧中。音效是攀爬摩擦聲、藤蔓吃力的吱呀聲，下方喪屍的嘶聲漸遠。第6.2秒起旁白說：「這棵大樹，成了我唯一的家。」
+第8.5到13秒，第一次建造：她坐上空蕩的樹叉喘氣，隨後一段白色飛機機身殘骸被吱呀作響的繩索滑輪從下方吊起來、晃晃悠悠卡進樹叉，落定的悶響震落一片樹葉；木板一塊塊遞上來在機身前方從中心向兩側自動鋪開成平臺；接著吊床在兩枝間張開，營火在鐵盆裡噗地點燃，第一盞燈籠掛上平臺邊緣亮起暖黃光，木梯沿樹幹向下展開；一隻毛絨小狗從機身洞口探出頭跑上平臺搖尾巴。音效是絞盤吱呀、木板落位的咚咚聲、釘錘敲擊、營火噗地點燃和小狗叫聲。第8.8秒起旁白說：「撿來一塊機身殘骸，這就是我的第一個家。」
+第13到17.5秒，第一次升級，包裹式生長：她拉動絞盤吊上一捆原木，原木一根根橫向自己碼疊、繞著樹幹和舊平臺壘成結實的原木牆，每根落位都震下木屑；飛機機身不消失，被新牆包進去成為小屋的一整面左牆，舷窗依然清晰可見；屋頂木瓦從屋脊向兩側一片片翻開鋪展，石砌煙囪從屋頂長出並立刻冒出白煙；窗框卡入、暖黃燈光在屋內亮起、陽臺欄杆圍出來、盆栽一個個擺上、曬衣繩拉開掛上彩色衣物、木樓梯繞著樹幹螺旋向下延伸；空氣裡滿是飛舞的木屑和逆光塵埃。音效是原木落位的連續悶響、木瓦翻鋪的嘩啦聲、砌石聲和窗扇吱呀。第13.2秒起旁白說：「打喪屍、搜物資，換來第一間真正的房子。」
+第17.5到22秒，第二次升級，澆築成型：木板模板一塊塊自己豎起來合攏圍住原木小屋形成高高的圓柱形模具，灰色混凝土從頂部灌入、漿液液面可見地一路往上爬滿模具，模板同時又向上接高兩層使塔身長高；隨後模板砰地整體向外爆開嘩啦散落，露出光潔的淺灰色混凝土圓塔，灰塵騰起；金屬管道破牆而出盤繞塔身，圓形氣密艙門自己旋進牆裡，輪盤鎖轉緊，探照燈從塔頂伸出並點亮光柱掃過下方霧面，混凝土樓梯沿側面一級級展開，綠色藤蔓從塔基迅速攀上塔身，小狗從艙門跑出趴在臺階上。音效是模板落位、混凝土灌注的嘩嘩聲、脫模的爆響、管道鑽出的金屬摩擦、輪盤鎖咔嗒鎖死和探照燈啟動的嗡鳴。第17.7秒起旁白說：「混凝土澆出來的塔，毒霧再也鑽不進來。」
+第22到26秒，第三次升級，鋼鐵搭升穿甲：鋼樑從混凝土塔頂一節節向上接高，像自動搭建的鷹架，螺栓在每個接頭自旋而入並閃光；多層鋼製甲板從中軸一層層向外展開、欄杆隨之圍起，鋼板從外側滑入貼附塔身如同穿甲，焊接弧光沿縫隙飛竄；太陽能板陣列展開轉向太陽，屋頂風車葉片裝上後由慢到快旋轉，貨運吊籠掛上鋼索開始沿塔升降；塔基一圈電網樁升起，明亮的藍白電弧一個接一個啪地點亮串成噼啪作響的光環，在下方薄荷綠毒霧上炸出一圈清晰的凹陷，幾隻呆萌喪屍無害地向後翻倒；全塔窗戶的暖黃燈光由下至上逐層點亮，女孩乘吊籠升上頂層回頭揮手。音效是鋼樑接合的當當聲、螺栓氣動旋緊、焊接的嘶啦聲、風車加速的呼呼聲、電網通電的轟鳴和電弧噼啪炸響。第22.2秒起旁白說：「通上電，架起砲，這片森林我說了算。」
+第26到30秒，最終升級，能量重構：一道藍色全息光柵從塔基向上掃過整座鋼鐵要塞，掃過之處結構化為發光的藍色線框；線框解體，鋼構件碎成數百個方塊向上懸浮並在空中旋轉，短暫露出仍矗立在核心的巨樹樹幹；方塊落定重組為流暢的白藍色碟形平臺，從中軸一層層旋轉展開撐開，共五層、越往上越小，每層展開時邊緣迸出一圈藍光；一道明亮的藍色能量光柱從樹根點亮直貫塔尖，透明的穹頂從邊緣向中心合攏封住屋頂花園，瀑布狀水幕從平臺邊緣垂落；最後一群小型無人機升空環繞塔身，穹頂內綠意和暖光透出，朦朧金色的地平線上另有兩三座同樣的巨構亮著燈；鏡頭極大幅後拉成為整座輝煌巨構的高空全景。音效是掃描的電子音、結構解體的嗡鳴、碟層展開的機械音、能量灌注的低頻轟鳴和無人機群的嗡嗡聲，音樂推到最高點。第26.2秒起旁白說：「從一塊殘骸，到一座城，你能蓋到多高？」
+全片始終能看見那棵巨樹的樹幹和藤蔓，建築只是纏繞生長在它身上，任何階段都要讀得出這是一座樹屋而不是一座塔。
+
+```
+
+<a id="image-reference-26"></a>
+### 45. 翠綠光粒匯聚Logo啟動動效
+
+`wan3.0-reference-video` · 5 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-26#image-reference-26)** · [官方原文](https://help.aliyun.com/zh/model-studio/wan3-video-generation-prompt-guide)
+
+5秒16:9對稱前推，翠綠像素光粒螺旋匯聚顯現QwenWork Logo並伴隨開機音效
+
+<table>
+<tr><th>圖1</th><th>成品</th></tr>
+<tr><td align="center"><img src="https://media.apiko.app/prompts/wan-3-0/image-reference-26-in-img1.webp" width="220" alt="圖1"></td><td align="center"><a href="https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=image-reference-26#image-reference-26"><img src="https://media.apiko.app/prompts/wan-3-0/image-reference-26-out.webp" width="360" alt="翠綠光粒匯聚Logo啟動動效"></a></td></tr>
+</table>
+
+**提示詞:**
+
+```text
+圖1作為核心視覺錨點與材質參考。深邃純黑背景中，翠綠色（類似Logo色值）的數位化光粒從畫面四周向中心區域極速匯聚。光點呈現像素化或低多邊形風格，拖著極細的綠色螢光拖尾，在黑色空間中劃出充滿科技感的軌跡。
+光點逐漸密集，在畫面中心交織成一股流動的能量旋渦，隱約折射出類似玻璃或金屬的冷冽光澤。懸浮的綠色微粒在空間中緩慢浮動，模擬資料流動的視覺效果。
+階段1（0-3秒）：畫面中心偏左位置，零散的青綠色光點從四面八方呈螺旋狀匯入，速度由慢轉快，拖尾隨光點移動方向呈現折線狀彎曲（呼應Logo的幾何感），光痕留存約0.3秒後消散。
+階段2（3-5秒）：光點匯聚加速，密集形成直徑約佔畫面三分之一的高亮光團，光團中心逐漸顯現出QwenWork Logo的輪廓剪影，內部開始出現全息投影般的掃描光澤，邊緣有強烈的綠色外發光，彷彿系統正在啟動。
+運鏡：緩慢前推，機位從中景向中心光團勻速推進，畫面構圖保持中心對稱，強調聚焦感。
+音效：《清脆的電子啟動音+資料流動的細微電流聲，結尾伴隨一聲低沉有力的重音（Boom）》
+時長：5秒，比例：16:9
+
+```
+
 <a id="video-reference"></a>
 ## 🎥 影片參考
 
-> 借用參考影片的運鏡或動作，換掉場景。 · 3 則
+> 借用參考影片的運鏡或動作，換掉場景。 · 10 則
 
 <a id="video-reference-01"></a>
-### 33. 滑板動作，換上新人物
+### 46. 滑板動作，換上新人物
 
-`wan3.0-reference-video` · 5 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-reference-01#video-reference-01)** · [手冊原文](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-reference-video` · 5 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-reference-01#video-reference-01)** · [官方原文](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 沿用參考影片的滑板動作與運動軌跡，只把人物替換為圖片中的女人和衣服
 
@@ -1938,9 +2452,9 @@ MG動畫不能使用光滑貝塞爾曲線、均勻描邊、純淨向量填色、
 ```
 
 <a id="video-reference-02"></a>
-### 34. 天台咖啡，借用參考運鏡
+### 47. 天台咖啡，借用參考運鏡
 
-`wan3.0-reference-video` · 5 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-reference-02#video-reference-02)** · [手冊原文](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-reference-video` · 5 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-reference-02#video-reference-02)** · [官方原文](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 借用參考影片的運鏡，把場景改為天台咖啡桌上的一杯咖啡
 
@@ -1956,9 +2470,9 @@ MG動畫不能使用光滑貝塞爾曲線、均勻描邊、純淨向量填色、
 ```
 
 <a id="video-reference-03"></a>
-### 35. 能量特效套到人物身上
+### 48. 能量特效套到人物身上
 
-`wan3.0-reference-video` · 5 秒 · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-reference-03#video-reference-03)** · [手冊原文](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-reference-video` · 5 秒 · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-reference-03#video-reference-03)** · [官方原文](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 把參考影片中的能量特效與動作套用到圖片中的人物身上
 
@@ -1973,15 +2487,156 @@ MG動畫不能使用光滑貝塞爾曲線、均勻描邊、純淨向量填色、
 圖片1人物參考影片1的能量特效，生成同樣的特效和動作。
 ```
 
+<a id="video-reference-04"></a>
+### 49. 純白白模寫實化重算圖
+
+`wan3.0-reference-video` · 15 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-reference-04#video-reference-04)** · [官方原文](https://help.aliyun.com/zh/model-studio/wan3-video-generation-prompt-guide)
+
+嚴格鎖定白模影片的運鏡與動作，替換為8K電影級真實材質光影
+
+<table>
+<tr><th>影片1</th><th>成品</th></tr>
+<tr><td align="center"><a href="https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-reference-04#video-reference-04"><img src="https://media.apiko.app/prompts/wan-3-0/video-reference-04-in-vid1.webp" width="220" alt="影片1"></a></td><td align="center"><a href="https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-reference-04#video-reference-04"><img src="https://media.apiko.app/prompts/wan-3-0/video-reference-04-out.webp" width="360" alt="純白白模寫實化重算圖"></a></td></tr>
+</table>
+
+**提示詞:**
+
+```text
+以影片1（我上傳的純白 clay render 白模動畫）作為唯一藍本，做一次寫實化重算圖：把畫面裡所有還是純白啞光素模的物體與角色，全部替換成真實世界的材質與顏色，算圖成寫實電影實拍質感的畫面，除了材質與顏色之外什麼都不許改。
+【絕對保持不變·最高優先級】鏡頭運動軌跡、每一次推拉搖移與環繞的速度和方向、景別切換的時刻、剪輯點、畫面比例、總時長、構圖與透視，全部與參考影片逐影格一致，一影格不增刪、一秒不錯位。場景裡每一件物體的位置、朝向、大小比例、數量與相互遮擋關係完全照搬，不許新增、不許刪減、不許移動。角色的骨相輪廓、髮型體塊、身材比例、服裝剪裁與全部動作、走路節奏、蹲下伸手與推門的時機，必須與白模影片完全一致，不許改動作、不許換人。陽光方向、投影角度與長度、每一影格的明暗分布照搬原片。唯一允許改變的只有材質、顏色、紋理，以及由此產生的真實光學表現。
+【寫實化轉換】原白模的卡通圓潤造型在寫實化後保留其體塊輪廓與比例，但表面全部換成真實物質：抹灰牆是真實水泥拉毛牆面，帶雨痕、泛鹼白霜與牆根苔跡；瓦頂是燒結陶土瓦，瓦面有色差、缺角與積灰，瓦縫裡有乾草與青苔；門窗是老實木，木紋清晰、漆面有磨損與裂紋，玻璃有真實折射、指紋與輕微污漬，反出天空與樹影；臺階是磨圓的花崗岩，邊角有踩踏磨光；木桶與木箱是有毛刺與釘孔的老松木，鐵箍與釘頭有真實紅褐鏽層與流鏽痕；三輪車是掉漆見底漆的舊藍鐵皮、鍍鋅件泛白鏽、橡膠輪胎有磨平的花紋與積泥；水井是砌縫不均的青石，麻繩有起毛與斷股，井臺被水浸出深色濕痕；樹皮有真實開裂溝壑與地衣斑塊，樹葉是真實葉片層疊、有蟲洞與透光的葉脈；地面石板有真實的碎裂、色斑與縫隙積土，草叢是真實草葉帶枯黃尖端；磚牆有真實燒結色差與灰縫空鼓。
+【人物寫實化】小女孩轉為真實兒童：真實的東亞兒童面孔與皮膚，皮膚有真實毛孔、絨毛與次表面散射，臉頰與耳廓有自然血色，眼睛是深棕虹膜帶真實紋理與濕潤反光，睫毛與眉毛是根根可辨的自然深棕，頭髮是真實髮絲，成束有毛躁與飛髮，髮梢在陽光下透出淺棕邊緣光；衣物是真實棉布，有織紋、洗舊感與真實重力垂墜的褶皺，鞋子是真實軟皮帶磨損與鞋底黏土。五官必須是端正的東亞長相，眼型偏細長、眉骨平緩、顴骨清晰、鼻樑挺直，不允許畫成歐美白人、混血或濃妝臉。小貓轉為真實短毛家貓，奶油白配橘黃斑紋，毛髮根根分明有蓬鬆邊緣光，鼻尖粉、瞳孔隨光收縮。
+【光影】完全沿用白模影片的燈光方向與投影：溫暖陽光從左後上方約四十五度斜射，投影邊緣略柔、方向統一，光柱裡有真實浮塵與輕微空氣透視；上色後帶明確的暖金色溫，陰影落在清透的天光冷藍裡，形成自然的暖冷對比；原白模的所有 AO 暗角保留為帶環境色溢色的通透暗部，暗部有顏色與細節，不許壓成死黑，高光不許過曝成白斑。
+【畫質】超高畫質 8K 寫實電影攝影質感，全片幅淺到中等景深、自然的鏡頭虛化與輕微色散，路徑追蹤級全域光照與真實接觸陰影，紋理解析度高、無拉伸無重複感，動態模糊自然，底片級色彩層次與柔和高光滾降。
+風格：寫實電影實拍質感、自然光生活片、真實材質與舊化細節。畫質：8K 超高畫質、全片幅淺景深、路徑追蹤全域光照、底片色彩層次。光影：左後上方暖陽主光配清透天光輔光，長投影方向統一，暗部通透帶環境色。
+禁止改變原影片的任何鏡頭運動、剪輯點、畫面比例、時長、構圖與物體擺放；禁止新增或刪減任何物體與角色；禁止改變角色骨相、髮型、服裝剪裁、身材比例與全部動作時機；禁止出現殘留的白模區域、局部未上色的純白物體、材質遺失的灰模塊與貼圖錯位；禁止出現卡通、動漫、插畫、塑膠玩具與 CG 假質感；禁止出現歐美白人臉、混血臉、濃妝臉、換臉與年齡突變；禁止出現線框網格線、座標軸、操作介面與任何 UI 元素；禁止出現文字、漢字、英文字母、數字、標註、字幕、浮水印、Logo 與平臺角標；禁止畫面閃爍、材質抖動、貼圖流動、穿模、肢體畸變、多餘手指、噪點與過曝丟結構。
+
+```
+
+<a id="video-reference-05"></a>
+### 50. 雨夜窗邊電話音色口型驅動
+
+`wan3.0-reference-video` · 15 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-reference-05#video-reference-05)** · [官方原文](https://help.aliyun.com/zh/model-studio/wan3-video-generation-prompt-guide)
+
+15秒慢推鏡替換圖1男主，提取音訊1音色精準驅動口型與雨窗光影
+
+<table>
+<tr><th>圖1</th><th>影片1</th><th>音訊1</th><th>成品</th></tr>
+<tr><td align="center"><img src="https://media.apiko.app/prompts/wan-3-0/video-reference-05-in-img1.webp" width="220" alt="圖1"></td><td align="center"><a href="https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-reference-05#video-reference-05"><img src="https://media.apiko.app/prompts/wan-3-0/video-reference-05-in-vid1.webp" width="220" alt="影片1"></a></td><td align="center"><a href="https://media.apiko.app/prompts/wan-3-0/video-reference-05-in-aud1.m4a">🎵 音訊1</a></td><td align="center"><a href="https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-reference-05#video-reference-05"><img src="https://media.apiko.app/prompts/wan-3-0/video-reference-05-out.webp" width="360" alt="雨夜窗邊電話音色口型驅動"></a></td></tr>
+</table>
+
+**提示詞:**
+
+```text
+將圖1的男性角色無縫替換至影片1的女生。角色坐在窗邊，手持手機貼耳說話。
+【音色與臺詞】提取音訊1中的音色特徵，並讓角色說出以下臺詞：「真的嗎？聽起來很棒！你什麼時候回來啊。我好想你啊。」
+【口型與神態】生成的語音需精準驅動角色的口型自然開合。說話時伴隨自然的眨眼、輕微的頭部點動和呼吸感，面部微表情需與臺詞中的關懷、回憶情緒完美契合。
+【光影與場景】人物面部需自然接收室內暖光與窗外霓虹冷光的混合照明。背景窗外雨滴持續緩慢滑落，桌上咖啡有輕微熱氣升騰，人物與場景邊緣融合自然，無去背痕跡。
+【鏡頭與畫質】15 秒長鏡頭，鏡頭極緩慢向前推進，畫面極度穩定，電影級光影，8K 解析度，照片級真實感。
+```
+
+<a id="video-reference-06"></a>
+### 51. 賽博唐人街動作復刻雙姝對戰
+
+`wan3.0-reference-video` · 14 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-reference-06#video-reference-06)** · [官方原文](https://help.aliyun.com/zh/model-studio/wan3-video-generation-prompt-guide)
+
+14秒動作復刻，圖1圖2雙女主在圖3賽博唐人街還原影片1全部打鬥節奏
+
+<table>
+<tr><th>圖1</th><th>圖2</th><th>圖3</th><th>影片1</th><th>成品</th></tr>
+<tr><td align="center"><img src="https://media.apiko.app/prompts/wan-3-0/video-reference-06-in-img1.webp" width="150" alt="圖1"></td><td align="center"><img src="https://media.apiko.app/prompts/wan-3-0/video-reference-06-in-img2.webp" width="150" alt="圖2"></td><td align="center"><img src="https://media.apiko.app/prompts/wan-3-0/video-reference-06-in-img3.webp" width="150" alt="圖3"></td><td align="center"><a href="https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-reference-06#video-reference-06"><img src="https://media.apiko.app/prompts/wan-3-0/video-reference-06-in-vid1.webp" width="150" alt="影片1"></a></td><td align="center"><a href="https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-reference-06#video-reference-06"><img src="https://media.apiko.app/prompts/wan-3-0/video-reference-06-out.webp" width="360" alt="賽博唐人街動作復刻雙姝對戰"></a></td></tr>
+</table>
+
+**提示詞:**
+
+```text
+參考圖1、圖2的人物角色，僅參考影片1的影片動作，生成14s的打鬥影片。人物的長相、髮型、體型和服裝參考提供的圖片，全程保持一致。人物復刻參考影片中的全部動作、姿態、節奏和停頓，動作順序、幅度、速度和發生時機保持一致，保留原影片的音樂不變；表情跟隨動作節奏自然變化。參考影片只用於動作控制，不繼承其人物外觀。最終畫面正常彩色，人物穩定，動作流暢，無字幕、無浮水印。人物面部穩定，身體結構正確，手指和四肢自然，無肢體穿插，無姿態錯亂，無畸形手勢，如果原影片手部肢體結構有明顯畸形，尤其是轉身的過程中，手部如果有畸形、不協調的問題，可以輕微調整動作。
+場景使用圖3的環境：賽博龐克風格的未來唐人街街道，中式牌樓與霓虹招牌、紅燈籠、全息廣告牌、石獅子、濕潤反光的柏油路面，遠處高聳的未來都市建築群與空中飛行器。兩人在這條街道上正面交手，環境的建築結構、招牌布局、光照氣氛和色調全程保持圖3的樣子，不要替換成其他場景。圖1角色（深色金花刺繡旗袍馬甲、白襯衫、長麻花辮的黑髮少女）與圖2角色（白色長髮、紅色勁裝配銀色護甲的少女）為打鬥雙方，兩人各自的外觀鎖定各自的參考圖，不要混淆、不要互換服裝髮色。
+```
+
+<a id="video-reference-07"></a>
+### 52. 吹風機內部拆解動態圖形
+
+`wan3.0-reference-video` · 4 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-reference-07#video-reference-07)** · [官方原文](https://help.aliyun.com/zh/model-studio/wan3-video-generation-prompt-guide)
+
+將影片1轉化為4K插畫風吹風機拆解圖動態圖形，展示環形晶片與馬達
+
+<table>
+<tr><th>圖1</th><th>圖2</th><th>影片1</th><th>成品</th></tr>
+<tr><td align="center"><img src="https://media.apiko.app/prompts/wan-3-0/video-reference-07-in-img1.webp" width="220" alt="圖1"></td><td align="center"><img src="https://media.apiko.app/prompts/wan-3-0/video-reference-07-in-img2.webp" width="220" alt="圖2"></td><td align="center"><a href="https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-reference-07#video-reference-07"><img src="https://media.apiko.app/prompts/wan-3-0/video-reference-07-in-vid1.webp" width="220" alt="影片1"></a></td><td align="center"><a href="https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-reference-07#video-reference-07"><img src="https://media.apiko.app/prompts/wan-3-0/video-reference-07-out.webp" width="360" alt="吹風機內部拆解動態圖形"></a></td></tr>
+</table>
+
+**提示詞:**
+
+```text
+把影片1改為圖片風格，吹風機拆解圖，細緻的內部零件，環形晶片，內部環形馬達模組，動態圖形，4K高畫質
+```
+
+<a id="video-reference-08"></a>
+### 53. MG風格LOGO生長動畫複刻
+
+`wan3.0-reference-video` · 3 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-reference-08#video-reference-08)** · [官方原文](https://help.aliyun.com/zh/model-studio/wan3-video-generation-prompt-guide)
+
+以圖1為首影格、圖2為尾影格，複刻影片1的Logo與文字MG動效
+
+<table>
+<tr><th>圖1</th><th>圖2</th><th>影片1</th><th>成品</th></tr>
+<tr><td align="center"><img src="https://media.apiko.app/prompts/wan-3-0/video-reference-08-in-img1.webp" width="220" alt="圖1"></td><td align="center"><img src="https://media.apiko.app/prompts/wan-3-0/video-reference-08-in-img2.webp" width="220" alt="圖2"></td><td align="center"><a href="https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-reference-08#video-reference-08"><img src="https://media.apiko.app/prompts/wan-3-0/video-reference-08-in-vid1.webp" width="220" alt="影片1"></a></td><td align="center"><a href="https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-reference-08#video-reference-08"><img src="https://media.apiko.app/prompts/wan-3-0/video-reference-08-out.webp" width="360" alt="MG風格LOGO生長動畫複刻"></a></td></tr>
+</table>
+
+**提示詞:**
+
+```text
+首影格：使用圖1作為影片開頭第一影格。
+尾影格：使用圖2作為影片結尾最後一影格。
+需複刻影片1中 logo出現的動畫特效 和 文字出現的動態效果，並生成專業的 MG動畫風格（Motion Graphics，動態圖形設計），整體視覺呈現「科技感、卡點節奏、乾淨俐落」的調性。
+```
+
+<a id="video-reference-09"></a>
+### 54. 好萊塢歌舞大片群舞動作複刻
+
+`wan3.0-reference-video` · 13 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-reference-09#video-reference-09)** · [官方原文](https://help.aliyun.com/zh/model-studio/wan3-video-generation-prompt-guide)
+
+圖1女主替代影片1男主C位，圖2作伴舞，還原群舞隊形與鏡頭節奏
+
+<table>
+<tr><th>圖1</th><th>圖2</th><th>影片1</th><th>成品</th></tr>
+<tr><td align="center"><img src="https://media.apiko.app/prompts/wan-3-0/video-reference-09-in-img1.webp" width="220" alt="圖1"></td><td align="center"><img src="https://media.apiko.app/prompts/wan-3-0/video-reference-09-in-img2.webp" width="220" alt="圖2"></td><td align="center"><a href="https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-reference-09#video-reference-09"><img src="https://media.apiko.app/prompts/wan-3-0/video-reference-09-in-vid1.webp" width="220" alt="影片1"></a></td><td align="center"><a href="https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-reference-09#video-reference-09"><img src="https://media.apiko.app/prompts/wan-3-0/video-reference-09-out.webp" width="360" alt="好萊塢歌舞大片群舞動作複刻"></a></td></tr>
+</table>
+
+**提示詞:**
+
+```text
+參考影片1的運鏡、景別、鏡頭節奏和舞蹈編排，使用圖1作為C位女主，替換原影片中的男主，完全參考原影片，人物從畫面右側進入。保持人物外貌、髮型、身材和氣質高度一致，高度還原原影片中男主的全部舞蹈動作與節奏；使用圖2作為周邊伴舞，匹配原影片伴舞的站位、隊形變化和同步動作。整體為超寫實影視質感，融合好萊塢歌舞動作大片的鏡頭語言，動作絲滑流暢，運鏡穩定順滑，節奏精準卡點。
+```
+
+<a id="video-reference-10"></a>
+### 55. 純白無影棚手機質感舞蹈複刻
+
+`wan3.0-reference-video` · 7 秒 · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-reference-10#video-reference-10)** · [官方原文](https://help.aliyun.com/zh/model-studio/wan3-video-generation-prompt-guide)
+
+參考圖1角色與影片1動作，生成純白棚一鏡到底真實手機拍攝質感舞蹈
+
+<table>
+<tr><th>圖1</th><th>影片1</th><th>成品</th></tr>
+<tr><td align="center"><img src="https://media.apiko.app/prompts/wan-3-0/video-reference-10-in-img1.webp" width="220" alt="圖1"></td><td align="center"><a href="https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-reference-10#video-reference-10"><img src="https://media.apiko.app/prompts/wan-3-0/video-reference-10-in-vid1.webp" width="220" alt="影片1"></a></td><td align="center"><a href="https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-reference-10#video-reference-10"><img src="https://media.apiko.app/prompts/wan-3-0/video-reference-10-out.webp" width="360" alt="純白無影棚手機質感舞蹈複刻"></a></td></tr>
+</table>
+
+**提示詞:**
+
+```text
+參考圖1的人物角色，僅參考影片1的影片動作，生成一段一鏡到底、真實手機拍攝質感的純白無影棚舞蹈影片，明亮均勻柔光，背景乾淨，鏡頭基本固定，無轉場、無切鏡。人物的長相、髮型、體型和服裝參考提供的圖片，全程保持一致。人物復刻參考影片中的全部動作、姿態、節奏和停頓，動作順序、幅度、速度和發生時機保持一致，保留原影片的音樂不變；表情跟隨動作節奏自然變化。參考影片只用於動作控制，不繼承其人物外觀。最終畫面正常彩色，人物穩定，動作流暢，無字幕、無浮水印。人物面部穩定，身體結構正確，手指和四肢自然，無肢體穿插，無姿態錯亂，無畸形手勢，如果原影片手部肢體結構有明顯畸形，尤其是轉身的過程中，手部如果有畸形、不協調的問題，可以輕微調整動作。
+```
+
 <a id="audio-reference"></a>
 ## 🎵 音訊參考
 
 > 用上傳的音訊決定音色、節拍與情緒。 · 3 則
 
 <a id="audio-reference-01"></a>
-### 36. 健身房裡的約練對話
+### 56. 健身房裡的約練對話
 
-`wan3.0-reference-video` · 15 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=audio-reference-01#audio-reference-01)** · [手冊原文](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-reference-video` · 15 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=audio-reference-01#audio-reference-01)** · [官方原文](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 兩人並排站在跑步機旁，以參考音色對白，畫面寫實明亮
 
@@ -1997,9 +2652,9 @@ MG動畫不能使用光滑貝塞爾曲線、均勻描邊、純淨向量填色、
 ```
 
 <a id="audio-reference-02"></a>
-### 37. 按音訊節拍跳偶像舞
+### 57. 按音訊節拍跳偶像舞
 
-`wan3.0-reference-video` · 15 秒 · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=audio-reference-02#audio-reference-02)** · [手冊原文](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-reference-video` · 15 秒 · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=audio-reference-02#audio-reference-02)** · [官方原文](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 豎屏固定機位，女生在廚房裡隨音訊節拍編排偶像舞，重拍處定格
 
@@ -2017,9 +2672,9 @@ MG動畫不能使用光滑貝塞爾曲線、均勻描邊、純淨向量填色、
 ```
 
 <a id="audio-reference-03"></a>
-### 38. 窗邊打電話的男人
+### 58. 窗邊打電話的男人
 
-`wan3.0-reference-video` · 15 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=audio-reference-03#audio-reference-03)** · [手冊原文](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-reference-video` · 15 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=audio-reference-03#audio-reference-03)** · [官方原文](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 把圖片中的男性替換進影片女生的位置，以參考音色說臺詞，窗邊通話15秒長鏡頭
 
@@ -2045,12 +2700,12 @@ MG動畫不能使用光滑貝塞爾曲線、均勻描邊、純淨向量填色、
 <a id="video-edit"></a>
 ## ✂️ 影片編輯
 
-> 只改既有影片中的一處，其餘原樣保留。 · 15 則
+> 只改既有影片中的一處，其餘原樣保留。 · 18 則
 
 <a id="video-edit-01"></a>
-### 39. 泳池雜物清除
+### 59. 泳池雜物清除
 
-`wan3.0-reference-video` · 5 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-edit-01#video-edit-01)** · [手冊原文](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-reference-video` · 5 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-edit-01#video-edit-01)** · [官方原文](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 刪除水面泳圈與池邊石板雜物，以周圍水面和地面自然填補，人物漂浮姿態不變
 
@@ -2066,9 +2721,9 @@ MG動畫不能使用光滑貝塞爾曲線、均勻描邊、純淨向量填色、
 ```
 
 <a id="video-edit-02"></a>
-### 40. 木桌上添一隻花瓶
+### 60. 木桌上添一隻花瓶
 
-`wan3.0-reference-video` · 5 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-edit-02#video-edit-02)** · [手冊原文](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-reference-video` · 5 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-edit-02#video-edit-02)** · [官方原文](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 按圖1在木桌空位新增花瓶，光影與窗光方向一致，人物動作不變
 
@@ -2084,9 +2739,9 @@ MG動畫不能使用光滑貝塞爾曲線、均勻描邊、純淨向量填色、
 ```
 
 <a id="video-edit-03"></a>
-### 41. 去掉左側的男人
+### 61. 去掉左側的男人
 
-`wan3.0-reference-video` · 5 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-edit-03#video-edit-03)** · [手冊原文](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-reference-video` · 5 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-edit-03#video-edit-03)** · [官方原文](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 移除左側男子，以背景自然補全，其餘人物與動作保持不變
 
@@ -2102,9 +2757,9 @@ MG動畫不能使用光滑貝塞爾曲線、均勻描邊、純淨向量填色、
 ```
 
 <a id="video-edit-04"></a>
-### 42. 小女孩換成年輕女人
+### 62. 小女孩換成年輕女人
 
-`wan3.0-reference-video` · 5 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-edit-04#video-edit-04)** · [手冊原文](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-reference-video` · 5 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-edit-04#video-edit-04)** · [官方原文](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 保留仰望動作與街景，人物改為二十歲左右的成年女性，換成修身長裙
 
@@ -2120,9 +2775,9 @@ MG動畫不能使用光滑貝塞爾曲線、均勻描邊、純淨向量填色、
 ```
 
 <a id="video-edit-05"></a>
-### 43. 放大的帆船
+### 63. 放大的帆船
 
-`wan3.0-reference-video` · 5 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-edit-05#video-edit-05)** · [手冊原文](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-reference-video` · 5 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-edit-05#video-edit-05)** · [官方原文](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 左側帆船等比放大，桅杆與船帆更突出，水面倒影同步匹配，其餘不變
 
@@ -2138,9 +2793,9 @@ MG動畫不能使用光滑貝塞爾曲線、均勻描邊、純淨向量填色、
 ```
 
 <a id="video-edit-06"></a>
-### 44. 去掉帽子，露出自然髮型
+### 64. 去掉帽子，露出自然髮型
 
-`wan3.0-reference-video` · 5 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-edit-06#video-edit-06)** · [手冊原文](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-reference-video` · 5 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-edit-06#video-edit-06)** · [官方原文](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 去掉女人頭上的帽子，露出自然髮型，動作與畫面其餘部分保持不變
 
@@ -2156,9 +2811,9 @@ MG動畫不能使用光滑貝塞爾曲線、均勻描邊、純淨向量填色、
 ```
 
 <a id="video-edit-07"></a>
-### 45. 沙灘上半埋的礁石
+### 65. 沙灘上半埋的礁石
 
-`wan3.0-reference-video` · 10 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-edit-07#video-edit-07)** · [手冊原文](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-reference-video` · 10 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-edit-07#video-edit-07)** · [官方原文](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 在沙灘上加入半埋溼沙的礁石，退潮時海水輕輕沒過其底部
 
@@ -2174,9 +2829,9 @@ MG動畫不能使用光滑貝塞爾曲線、均勻描邊、純淨向量填色、
 ```
 
 <a id="video-edit-08"></a>
-### 46. 滑板手換成短髮女生
+### 66. 滑板手換成短髮女生
 
-`wan3.0-reference-video` · 5 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-edit-08#video-edit-08)** · [手冊原文](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-reference-video` · 5 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-edit-08#video-edit-08)** · [官方原文](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 保留滑板動作與場地，把滑板手換成穿運動背心和工裝褲的短髮女性，護具不變
 
@@ -2192,9 +2847,9 @@ MG動畫不能使用光滑貝塞爾曲線、均勻描邊、純淨向量填色、
 ```
 
 <a id="video-edit-09"></a>
-### 47. 摘掉墨鏡，露出眼妝
+### 67. 摘掉墨鏡，露出眼妝
 
-`wan3.0-reference-video` · 5 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-edit-09#video-edit-09)** · [手冊原文](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-reference-video` · 5 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-edit-09#video-edit-09)** · [官方原文](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 去掉女人的墨鏡，露出自然眼妝與眼神，其餘畫面不變
 
@@ -2210,9 +2865,9 @@ MG動畫不能使用光滑貝塞爾曲線、均勻描邊、純淨向量填色、
 ```
 
 <a id="video-edit-10"></a>
-### 48. 美劇式三點布光提亮
+### 68. 美劇式三點布光提亮
 
-`wan3.0-reference-video` · 5 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-edit-10#video-edit-10)** · [手冊原文](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-reference-video` · 5 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-edit-10#video-edit-10)** · [官方原文](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 整體提亮並改為美劇式柔和三點布光，消除男人面部右側的硬陰影，動作不變
 
@@ -2228,9 +2883,9 @@ MG動畫不能使用光滑貝塞爾曲線、均勻描邊、純淨向量填色、
 ```
 
 <a id="video-edit-11"></a>
-### 49. 西裝男與鴕鳥互換位置
+### 69. 西裝男與鴕鳥互換位置
 
-`wan3.0-reference-video` · 5 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-edit-11#video-edit-11)** · [手冊原文](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-reference-video` · 5 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-edit-11#video-edit-11)** · [官方原文](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 西裝男與鴕鳥互換站位，兩者步伐節奏一致，街道背景不變
 
@@ -2246,9 +2901,9 @@ MG動畫不能使用光滑貝塞爾曲線、均勻描邊、純淨向量填色、
 ```
 
 <a id="video-edit-12"></a>
-### 50. 整段影片變成粘土動畫
+### 70. 整段影片變成粘土動畫
 
-`wan3.0-reference-video` · 15 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-edit-12#video-edit-12)** · [手冊原文](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-reference-video` · 15 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-edit-12#video-edit-12)** · [官方原文](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 把整段影片改成粘土動畫風格，保留原有畫面內容
 
@@ -2264,9 +2919,9 @@ MG動畫不能使用光滑貝塞爾曲線、均勻描邊、純淨向量填色、
 ```
 
 <a id="video-edit-13"></a>
-### 51. 臺詞改成英文
+### 71. 臺詞改成英文
 
-`wan3.0-reference-video` · 5 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-edit-13#video-edit-13)** · [手冊原文](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-reference-video` · 5 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-edit-13#video-edit-13)** · [官方原文](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 保留畫面與動作，把男生臺詞改成英文，講的是交易完成後離開
 
@@ -2282,9 +2937,9 @@ MG動畫不能使用光滑貝塞爾曲線、均勻描邊、純淨向量填色、
 ```
 
 <a id="video-edit-14"></a>
-### 52. 參考帽子與牛仔襯衫換裝
+### 72. 參考帽子與牛仔襯衫換裝
 
-`wan3.0-reference-video` · 5 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-edit-14#video-edit-14)** · [手冊原文](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-reference-video` · 5 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-edit-14#video-edit-14)** · [官方原文](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 給影片中兩人戴上參考帽子，男人襯衫換成藍色水洗牛仔襯衫，動作不變
 
@@ -2300,9 +2955,9 @@ MG動畫不能使用光滑貝塞爾曲線、均勻描邊、純淨向量填色、
 ```
 
 <a id="video-edit-15"></a>
-### 53. 男人拿起吉他演奏
+### 73. 男人拿起吉他演奏
 
-`wan3.0-reference-video` · 15 秒 · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-edit-15#video-edit-15)** · [手冊原文](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-reference-video` · 15 秒 · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-edit-15#video-edit-15)** · [官方原文](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 重寫劇情，男人直接拿起吉他，開始演奏一段音樂
 
@@ -2317,15 +2972,69 @@ MG動畫不能使用光滑貝塞爾曲線、均勻描邊、純淨向量填色、
 重塑@Video1 的劇情，讓男人直接拿起吉他開始演奏一段音樂
 ```
 
+<a id="video-edit-16"></a>
+### 74. 滑板人物與服裝替換
+
+`wan3.0-reference-video` · 5 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-edit-16#video-edit-16)** · [官方原文](https://help.aliyun.com/zh/model-studio/wan3-video-generation-prompt-guide)
+
+僅將影片1的滑板男士替換為圖1女士與服裝，保留軌跡與滑板場
+
+<table>
+<tr><th>圖1</th><th>編輯前影片</th><th>成品</th></tr>
+<tr><td align="center"><img src="https://media.apiko.app/prompts/wan-3-0/video-edit-16-in-img1.webp" width="220" alt="圖1"></td><td align="center"><a href="https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-edit-16#video-edit-16"><img src="https://media.apiko.app/prompts/wan-3-0/video-edit-16-in-vid1.webp" width="220" alt="編輯前影片"></a></td><td align="center"><a href="https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-edit-16#video-edit-16"><img src="https://media.apiko.app/prompts/wan-3-0/video-edit-16-out.webp" width="360" alt="滑板人物與服裝替換"></a></td></tr>
+</table>
+
+**提示詞:**
+
+```text
+參考影片，影片1中的滑板男人替換為圖片1中的女人和衣服，注意：只替換人物，保留原影片中滑板動作、運動軌跡和滑板場背景完全保持不變。
+```
+
+<a id="video-edit-17"></a>
+### 75. 影片轉黏土動畫風格
+
+`wan3.0-reference-video` · 15 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-edit-17#video-edit-17)** · [官方原文](https://help.aliyun.com/zh/model-studio/wan3-video-generation-prompt-guide)
+
+編輯原影片，將整體畫面風格轉換為黏土動畫質感
+
+<table>
+<tr><th>編輯前影片</th><th>成品</th></tr>
+<tr><td align="center"><a href="https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-edit-17#video-edit-17"><img src="https://media.apiko.app/prompts/wan-3-0/video-edit-17-in-vid1.webp" width="220" alt="編輯前影片"></a></td><td align="center"><a href="https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-edit-17#video-edit-17"><img src="https://media.apiko.app/prompts/wan-3-0/video-edit-17-out.webp" width="360" alt="影片轉黏土動畫風格"></a></td></tr>
+</table>
+
+**提示詞:**
+
+```text
+編輯影片，將影片風格變為黏土動畫風格。
+```
+
+<a id="video-edit-18"></a>
+### 76. 劇情重塑：男子拿起吉他演奏
+
+`wan3.0-reference-video` · 15 秒 · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-edit-18#video-edit-18)** · [官方原文](https://help.aliyun.com/zh/model-studio/wan3-video-generation-prompt-guide)
+
+重塑影片1劇情，讓男主角直接拿起吉他演奏一段音樂
+
+<table>
+<tr><th>編輯前影片</th><th>成品</th></tr>
+<tr><td align="center"><a href="https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-edit-18#video-edit-18"><img src="https://media.apiko.app/prompts/wan-3-0/video-edit-18-in-vid1.webp" width="220" alt="編輯前影片"></a></td><td align="center"><a href="https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-edit-18#video-edit-18"><img src="https://media.apiko.app/prompts/wan-3-0/video-edit-18-out.webp" width="360" alt="劇情重塑：男子拿起吉他演奏"></a></td></tr>
+</table>
+
+**提示詞:**
+
+```text
+重塑影片1的劇情，讓男人直接拿起吉他開始演奏一段音樂。
+```
+
 <a id="video-extend"></a>
 ## ⏩ 影片延長
 
 > 接著一段影片往下寫新的動作、對白與聲音。 · 3 則
 
 <a id="video-extend-01"></a>
-### 54. 茶館裡的貨期談判
+### 77. 茶館裡的貨期談判
 
-`wan3.0-reference-video` · 20 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-extend-01#video-extend-01)** · [手冊原文](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-reference-video` · 20 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-extend-01#video-extend-01)** · [官方原文](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 向後續寫15秒，兩名長衫男子在茶館裡以叩桌和舉蓋碗敲定月底交貨
 
@@ -2341,9 +3050,9 @@ MG動畫不能使用光滑貝塞爾曲線、均勻描邊、純淨向量填色、
 ```
 
 <a id="video-extend-02"></a>
-### 55. 舞廳裡的華爾茲邀約
+### 78. 舞廳裡的華爾茲邀約
 
-`wan3.0-reference-video` · 20 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-extend-02#video-extend-02)** · [手冊原文](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-reference-video` · 20 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-extend-02#video-extend-02)** · [官方原文](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 向前續寫15秒，舞廳裡男士伸手邀舞，兩人步入舞池開始華爾茲
 
@@ -2359,9 +3068,9 @@ MG動畫不能使用光滑貝塞爾曲線、均勻描邊、純淨向量填色、
 ```
 
 <a id="video-extend-03"></a>
-### 56. 雪林小徑的回眸笑
+### 79. 雪林小徑的回眸笑
 
-`wan3.0-reference-video` · 10 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-extend-03#video-extend-03)** · [手冊原文](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-reference-video` · 10 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=video-extend-03#video-extend-03)** · [官方原文](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 前後雙向續寫2秒與3秒：女孩走向鏡頭呼吸冷空氣，又接住飄雪綻放笑容
 
@@ -2379,12 +3088,12 @@ MG動畫不能使用光滑貝塞爾曲線、均勻描邊、純淨向量填色、
 <a id="first-last-frame"></a>
 ## 🎞️ 首尾幀
 
-> 指定首幀，或首尾兩幀，只描述中間發生什麼。 · 3 則
+> 指定首幀，或首尾兩幀，只描述中間發生什麼。 · 6 則
 
 <a id="first-last-frame-01"></a>
-### 57. 水墨竹林裡的刀客
+### 80. 水墨竹林裡的刀客
 
-`wan3.0-image-to-video` · 20 秒 · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=first-last-frame-01#first-last-frame-01)** · [手冊原文](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-image-to-video` · 20 秒 · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=first-last-frame-01#first-last-frame-01)** · [官方原文](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 水墨竹林中的刀客以五段節奏迎戰雙刺客，刀光如墨痕，結尾定格收刀
 
@@ -2435,9 +3144,9 @@ MG動畫不能使用光滑貝塞爾曲線、均勻描邊、純淨向量填色、
 ```
 
 <a id="first-last-frame-02"></a>
-### 58. 草帽女子的回憶
+### 81. 草帽女子的回憶
 
-`wan3.0-image-to-video` · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=first-last-frame-02#first-last-frame-02)** · [手冊原文](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-image-to-video` · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=first-last-frame-02#first-last-frame-02)** · [官方原文](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 兩張首尾幀銜接四段35mm膠片鏡頭，從玫瑰花牆到雨滴車窗，結尾淡出黑屏
 
@@ -2463,9 +3172,9 @@ MG動畫不能使用光滑貝塞爾曲線、均勻描邊、純淨向量填色、
 ```
 
 <a id="first-last-frame-03"></a>
-### 59. 西湖水神西子
+### 82. 西湖水神西子
 
-`wan3.0-image-to-video` · 15 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=first-last-frame-03#first-last-frame-03)** · [手冊原文](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
+`wan3.0-image-to-video` · 15 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=first-last-frame-03#first-last-frame-03)** · [官方原文](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)
 
 兩張首尾幀之間，西湖一滴水化作水神西子，一鏡到底，青藍與鎏金撞色
 
@@ -2490,6 +3199,101 @@ MG動畫不能使用光滑貝塞爾曲線、均勻描邊、純淨向量填色、
 她停下腳步，回眸看向鏡頭，鏡頭緩緩推近至半身特寫：晨光灑在她的臉上，湖水披帛在身側輕輕飄動，幾滴發光的水珠從髮梢滴落，在空中化作細碎光點。旁白接下半句："淡妝濃抹，總相宜。"她淺淺微笑，身後是晨光中的雷峰塔與朦朧的三潭印月。最後一秒畫面完全定格在她的回眸特寫，定格為完美的電影海報構圖。
 ```
 
+<a id="first-last-frame-04"></a>
+### 83. 水墨竹林刀客決鬥
+
+`wan3.0-image-to-video` · 20 秒 · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=first-last-frame-04#first-last-frame-04)** · [官方原文](https://help.aliyun.com/zh/model-studio/wan3-video-generation-prompt-guide)
+
+20秒首影格生影片水墨武俠，斗笠刀客竹林迎戰雙刺客並一招定勝
+
+<table>
+<tr><th>首幀</th><th>成品</th></tr>
+<tr><td align="center"><img src="https://media.apiko.app/prompts/wan-3-0/first-last-frame-04-in-img1.webp" width="220" alt="首幀"></td><td align="center"><a href="https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=first-last-frame-04#first-last-frame-04"><img src="https://media.apiko.app/prompts/wan-3-0/first-last-frame-04-out.webp" width="360" alt="水墨竹林刀客決鬥"></a></td></tr>
+</table>
+
+**提示詞:**
+
+```text
+（0:00-0:03）運鏡：中景。
+畫面：沿用圖1的水墨竹林場景。頭戴斗笠、身著墨色長袍的刀客，其剪影佇立在濃霧環繞、竹影婆娑的中心。
+動作：刀客左手輕按刀柄，竹葉隨風飄落。
+氛圍：寂靜，壓抑，水墨暈染的顆粒感清晰可見。
+（0:03-0:08）劇情引入，運鏡：特寫。
+劇情：刀客察覺殺氣。
+畫面：鏡頭快速推進到刀客斗笠下的特寫。
+細節：斗笠邊緣露出一雙凌厲、決絕的眼睛，眼神如刀。水墨暈染的汗珠從額頭滑落。
+動作：刀客右手緩緩握緊刀柄，指關節泛白。竹葉飄落的速度加快。
+（0:08-0:13）運鏡：快速環繞。
+畫面：鏡頭以刀客為中心快速環繞。
+劇情：兩名同樣是水墨剪影的刺客從竹林深處殺出，手持雙鉤和短刃。
+細節：刺客的動作也是水墨筆觸構成的，如墨跡流動。鏡頭快速掠過刺客的身影，強調速度感。
+（0:13-0:18）運鏡：手持感，高速捕捉。
+打鬥：刀客猛然拔刀，刀光是一道純白色的水墨裂痕。刺客雙鉤攻來。
+細節：一擊，刀客回身一斬，刀刃與刺客雙鉤碰撞，迸發出無數黑白相間、帶有書法感的火花和墨點；二擊，刀客虛晃一招，利用竹竿彈射，從高處劈下，刺客翻滾躲避，竹竿被打斷，化作飛散的墨痕；三擊，刀客刀尖直指另一刺客咽喉，刺客以短刃格擋，鏡頭捕捉刀刃與短刃摩擦時細微的墨跡崩裂細節。
+（0:18-0:20）運鏡：慢鏡頭至定格。
+畫面：刀客的刀停在刺客頸側，刺客凝固。
+細節：刀客的斗笠在打鬥中略微傾斜。竹林歸於平靜，更多竹葉飛舞。
+氛圍：鏡頭慢慢拉遠，回到中景，定格在刀客收刀、刺客倒地的畫面。
+文字（可選）：畫面下方顯現水墨風文字「江湖，不過一筆勾銷。」
+風格說明：整個過程保持圖1的高度黑白、水墨畫風格，動作必須有毛筆觸感，速度要快，細節要足（墨滴、火花、墨痕裂口）。
+
+```
+
+<a id="first-last-frame-05"></a>
+### 84. 35mm底片玫瑰花園與雨夜車窗
+
+`wan3.0-image-to-video` · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=first-last-frame-05#first-last-frame-05)** · [官方原文](https://help.aliyun.com/zh/model-studio/wan3-video-generation-prompt-guide)
+
+30秒首尾影格生影片，4個王家衛風鏡頭從陽光玫瑰園過渡到雨滴車窗
+
+<table>
+<tr><th>首幀</th><th>尾幀</th><th>成品</th></tr>
+<tr><td align="center"><img src="https://media.apiko.app/prompts/wan-3-0/first-last-frame-05-in-img1.webp" width="220" alt="首幀"></td><td align="center"><img src="https://media.apiko.app/prompts/wan-3-0/first-last-frame-05-in-img2.webp" width="220" alt="尾幀"></td><td align="center"><a href="https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=first-last-frame-05#first-last-frame-05"><img src="https://media.apiko.app/prompts/wan-3-0/first-last-frame-05-out.webp" width="360" alt="35mm底片玫瑰花園與雨夜車窗"></a></td></tr>
+</table>
+
+**提示詞:**
+
+```text
+鏡頭1（00:00-00:08）美好的過往：
+35mm 電影底片，復古陽光花園，一位戴草帽、黑色項鍊和白色衣裙的優雅女子，站在盛開的玫瑰花牆前。風吹拂著她的髮絲，她輕觸帽簷，眼神溫柔而帶有一絲沉思。鏡頭緩慢拉近，自然光斑，柔和暖色調，淺景深，極其細膩的動態，4K 高畫質。
+鏡頭2（00:08-00:15）情緒的轉折：
+電影特寫鏡頭，女子緩緩摘下頭上的草帽，低下頭，表情帶有淡淡的悵惘與眷戀。柔和的風掠過，畫面光影微變化，呈現出故事感與敘事氛圍，35mm 底片質感，深沉優雅，電影感光線。
+鏡頭3（00:15-00:23）回歸現實·車內：
+行駛的車內後座視角，同一個女子側顏，手枕在車門上，凝視著掛滿雨滴的車窗外。窗外模糊的綠植與光影迅速退後，車內光線陰沉而溫暖，側面輪廓精緻，極具電影情緒感，真實底片顆粒，慢速攝影，優雅憂鬱。
+鏡頭4（00:23-00:30）最後的凝望：
+極近面部特寫，女子在車窗旁緩緩閉上雙眼，流露出沉靜而釋懷的表情。雨滴在車窗玻璃上緩緩滑落，焦距逐漸轉移到玻璃雨滴上，背景人物虛化，畫面逐漸淡出黑屏，王家衛風格電影感，深情且流暢。
+
+```
+
+<a id="first-last-frame-06"></a>
+### 85. 冰雪蒸氣龐克村莊建造動畫
+
+`wan3.0-image-to-video` · 13 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=first-last-frame-06#first-last-frame-06)** · [官方原文](https://help.aliyun.com/zh/model-studio/wan3-video-generation-prompt-guide)
+
+固定俯視遊戲過場，雪原中央熔爐向外有序生長出蒸氣龐克村莊並迎火車進站
+
+<table>
+<tr><th>首幀</th><th>尾幀</th><th>成品</th></tr>
+<tr><td align="center"><img src="https://media.apiko.app/prompts/wan-3-0/first-last-frame-06-in-img1.webp" width="220" alt="首幀"></td><td align="center"><img src="https://media.apiko.app/prompts/wan-3-0/first-last-frame-06-in-img2.webp" width="220" alt="尾幀"></td><td align="center"><a href="https://apiko.app/zh-tw/wan-3-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-wan-3.0-prompts&utm_content=first-last-frame-06#first-last-frame-06"><img src="https://media.apiko.app/prompts/wan-3-0/first-last-frame-06-out.webp" width="360" alt="冰雪蒸氣龐克村莊建造動畫"></a></td></tr>
+</table>
+
+**提示詞:**
+
+```text
+冰雪蒸氣龐克建造動畫，固定俯視斜角鏡頭，保持參考圖1（首影格）與圖2（尾影格）的構圖、視角、鏡頭高度和地形範圍一致。畫面是一片極寒雪原，四周散落的雪松、岩石和遠處雪地紋理保持穩定不變。全片從空曠雪原中央的一座熔爐開始，到完整蒸氣龐克村莊建成並有火車進站結束。畫面風格為精緻遊戲過場動畫，雪地冷藍色環境光與熔爐橙紅色熱光形成強烈冷暖對比。整體運動是建築從無到有的生成過程，乾淨、有秩序、有機械感，不要混亂爆炸式生長。場景位於極寒雪原中的一片平整空地。
+開場只有熔爐立在畫面中央，熔爐是深色金屬圓柱結構，頂部煙囪冒出白色蒸氣，爐口內部有橙紅色火光。熔爐的熱量在雪地上形成一圈溫暖的圓形光暈，光暈邊緣逐漸過渡到冷藍色雪原。雪松和岩石分布在遠處與畫面邊緣，位置始終保持不變。後續所有建築都以熔爐為中心向外生成，最終形成一個矩形蒸氣龐克村莊。
+鏡頭01，固定俯視建立。攝影機保持高位斜俯視，廣角構圖，熔爐位於畫面中心。畫面開始時沒有其他建築，沒有圍牆，沒有鐵軌，沒有月臺，沒有火車。只有熔爐獨自燃燒，橙紅色熱光照亮周圍雪面。熔爐頂部持續冒出白色蒸氣，蒸氣緩慢向上飄散。雪面被火光照亮的區域呈現柔和暖色，遠處雪原仍是冷藍色。底層聲音是寒風、熔爐低沉燃燒聲、金屬爐體輕微震動聲和蒸氣洩壓聲。本鏡停留時間較短，只交代熔爐是整個村莊生成的核心。
+鏡頭02，第一圈建築生成。攝影機仍然固定不動，視角不變。熔爐周圍的雪地開始出現一圈淡淡的金色施工光紋，像機械藍圖一樣從熔爐底部向外擴散。靠近熔爐的木屋最先生成，地基先從雪地下浮現，隨後牆體快速拼接，屋頂落下，煙囪豎起。另一側的工坊以更慢的速度生成，先出現金屬框架，再出現磚牆、齒輪、管線和小型煙囪。倉庫生成速度較快，木樑、側牆和斜屋頂幾乎連續拼合完成。每個獨立建築的生成速度都不同，有的快速彈出成型，有的逐層搭建，有的先出框架再補細節。不要讓所有建築同步生成，不要像複製貼上一樣同時冒出來。生成過程要有清晰的先後關係和層次感。
+鏡頭03，第二圈建築擴展。以熔爐為中心，更多蒸氣龐克建築向外圈逐步生成。發電塔在一側緩慢升起，金屬支架一節一節向上鎖定，頂部藍色能量核心最後亮起。多個小型工坊與居住木屋在不同位置陸續出現，屋頂、窗框、門廊和煙囪依序補齊。蒸氣管道從熔爐底部向四周延伸，像金屬血管一樣連接到各個建築。有些管道先鋪到一半停頓片刻，再繼續接入對應建築。地面上的雪被生成中的建築擠開，露出木質平臺、石板路和金屬地基。建築生成時伴隨細小的金屬拼接聲、木板落位聲、齒輪咬合聲和蒸氣噴氣聲。整個村莊逐漸變得繁忙，但畫面仍然秩序清晰。
+鏡頭04，完整內部村莊成型。攝影機保持同一俯視角度，可以做極其輕微的緩慢拉遠，讓整個矩形村莊輪廓逐漸被看見。熔爐仍然是畫面中心和最亮的熱源。所有內部建築基本生成完成，木屋、工坊、倉庫、發電塔、蒸氣管道和道路圍繞熔爐形成緊湊布局。不同建築的窗戶陸續亮起暖光，有的煙囪開始冒煙，有的機器開始轉動。雪地上出現被踩實的道路紋理和木製平臺邊緣。不要改變雪松和岩石的位置，不要讓自然景物被建築吞掉。此時村莊內部已經完整，但外圍還沒有圍牆。
+鏡頭05，圍牆生成。矩形村莊邊緣開始生成圍牆。圍牆不是一次性出現，而是從四個角落和幾個門樓位置分段快速搭建。先出現角樓地基，再升起木質與金屬混合的牆體，隨後補上護欄、支撐柱和蒸氣燈。圍牆沿著矩形邊界向兩側延伸，最後在正面大門和兩側角樓處閉合。圍牆生成速度比內部建築更快，但仍能看出每一段牆體依序落位。圍牆閉合時，門樓上的燈一盞盞亮起，整個村莊的邊界變得清晰。底層聲音加入沉重木樁落地聲、金屬鉚釘鎖緊聲和門樓機械合攏聲。不要讓圍牆先於內部建築出現，必須是所有主要建築完成後再生成圍牆。
+鏡頭06，鐵軌與月臺生成。圍牆完成後，畫面上方外側的雪地開始出現兩條平行的暗色軌跡。鐵軌從畫面上方遠處向村莊側邊延伸，枕木一根一根落入雪地，鋼軌隨後貼合鎖緊。鐵軌旁邊的月臺開始生成，先出現木質平臺地基，再出現月臺邊緣、棚架、燈柱和小型蒸氣號誌燈。月臺與村莊入口形成清晰連接。雪地被鐵軌和月臺壓出真實凹痕，旁邊堆起少量被推開的積雪。鐵軌生成的速度比建築更線性，像一條路線從遠處鋪向村莊。不要讓火車提前出現，必須等鐵軌和月臺完整生成後再出現火車。
+鏡頭07，火車駛入。鐵軌和月臺完全成型後，畫面上方遠處出現一列蒸氣火車。火車沿鐵軌從畫面上方駛來，方向明確，逐漸靠近月臺。車頭冒出濃白蒸氣，車輪與連桿機械運動清晰，車身是深色金屬與木質車廂結合的蒸氣龐克風格。火車速度逐漸減慢，接近月臺時噴出一大團蒸氣。月臺燈光亮起，號誌燈從冷色轉為暖色。火車最終平穩停靠在月臺旁，車輪停止轉動，蒸氣向兩側擴散。熔爐仍在村莊中心燃燒，所有建築、圍牆、鐵軌、月臺和火車構成完整尾影格。
+畫面結束在完整村莊與停靠火車的穩定俯視構圖裡。
+全片物理效果需要清晰可見：熔爐橙紅熱光照亮雪面、白色蒸氣上升、雪地冷暖光過渡、建築地基從雪中浮現、木板與金屬框架拼接、煙囪逐個豎起、蒸氣管道逐段延伸、窗戶暖光逐個點亮、圍牆分段閉合、鐵軌枕木逐根落位、積雪被擠開形成邊緣堆雪、火車車輪轉動、蒸氣噴出並在冷空氣中擴散。光線前段以熔爐作為唯一暖色光源，周圍雪原保持冷藍色環境光。建築生成後，窗戶、蒸氣燈、號誌燈逐步加入新的暖色點光源。村莊完成後，中央熔爐光、建築窗光、圍牆燈光和月臺燈光共同形成溫暖核心。火車進站時，車頭燈在雪地上掃出一道暖光，蒸氣被燈光照亮。整體保持清晰俯視遊戲質感，高細節，建築邊緣銳利，雪地紋理乾淨。不要改變鏡頭視角和構圖。不要讓雪松、岩石和遠處自然地形漂移。不要讓所有建築同時生成。不要讓圍牆早於內部建築出現。不要讓鐵軌和月臺早於圍牆出現。不要讓火車早於鐵軌和月臺出現。不要建築互相穿模、重疊或漂浮。不要建築生成後又消失或位置跳動。不要火車脫軌、穿過建築或停在月臺外。不要畫面閃爍、跳影格、抖動或中途切換視角。不要出現人物近景。不要出現文字、浮水印、介面按鈕或遊戲UI。
+
+```
+
 <a id="faq"></a>
 ## ❓ 常見問題
 
@@ -2503,7 +3307,7 @@ MG動畫不能使用光滑貝塞爾曲線、均勻描邊、純淨向量填色、
 <details>
 <summary><b>提示詞一定要寫中文嗎？</b></summary>
 
-不必。Wan 3.0 支援中英文提示詞，最長 20,000 字元。官方原文是中文，英文、繁體中文與韓文版本是翻譯，「複製」會給出目前網站語言的版本。
+不必。Wan 3.0 支援中英文提示詞，最長 20,000 字元。官方原文是中文，英文、繁體中文、韓文與日文版本是翻譯，「複製」會給出目前網站語言的版本。
 
 </details>
 
@@ -2548,6 +3352,6 @@ MG動畫不能使用光滑貝塞爾曲線、均勻描邊、純淨向量填色、
 <a id="license"></a>
 ## 📄 授權與出處
 
-提示詞與範例影片來自阿里[《Wan3.0 影片創作者手冊》](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)，版權歸阿里所有，這裡註明出處、僅供參考。譯文、簡介與生成腳本採用 [CC BY 4.0](LICENSE) 授權。
+提示詞與範例影片來自阿里[《Wan3.0 影片創作者手冊》](https://alidocs.dingtalk.com/i/nodes/qnYMoO1rWxrkmoj2IjExdZLBJ47Z3je9)與[阿里雲官方提示詞指南](https://help.aliyun.com/zh/model-studio/wan3-video-generation-prompt-guide)，版權歸阿里所有，這裡註明出處、僅供參考。譯文、簡介與生成腳本採用 [CC BY 4.0](LICENSE) 授權。
 
 如果這份合集幫你省了時間，按個 ⭐ 能讓更多人看到。
